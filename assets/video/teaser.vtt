@@ -1,0 +1,365 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:06.305
+How well can π be approximated by a fraction a over b? Let's plot every fraction as
+
+2
+00:00:06.305 --> 00:00:12.610
+a point in the plane. The x-axis is log base ten of b, roughly the number of digits
+
+3
+00:00:12.610 --> 00:00:18.914
+of b. The y-axis is minus log base ten of the error, roughly the number of decimals
+
+4
+00:00:18.914 --> 00:00:21.193
+of π that a over b gets right.
+
+5
+00:00:21.733 --> 00:00:29.369
+3.14 is 314 over 100. It sits at x equal to 2 and gets two decimals right. 355 over
+
+6
+00:00:29.369 --> 00:00:36.728
+113 has almost the same x, but gets six decimals right. Cutting π after more and
+
+7
+00:00:36.728 --> 00:00:44.271
+more decimals gives points just above the diagonal, and the best fractions lie far
+
+8
+00:00:44.271 --> 00:00:45.099
+above it.
+
+9
+00:00:45.633 --> 00:00:51.611
+Draw a line of slope ν through the origin. A point above it misses π by less than b
+
+10
+00:00:51.611 --> 00:00:57.588
+to the minus ν. A steep enough line has only finitely many points above it, and the
+
+11
+00:00:57.588 --> 00:01:03.566
+line of slope 2 has infinitely many, by Dirichlet. μ(π) is the slope where one kind
+
+12
+00:01:03.566 --> 00:01:05.078
+turns into the other.
+
+13
+00:01:06.083 --> 00:01:11.646
+For almost every real number, μ is exactly 2. The line of slope 2 still has
+
+14
+00:01:11.646 --> 00:01:17.505
+infinitely many points above it, but every steeper line has only finitely many.
+
+15
+00:01:17.505 --> 00:01:23.661
+Rational numbers have 1, and Liouville's number has infinity. For π, 2 is expected,
+
+16
+00:01:23.661 --> 00:01:26.776
+but what has been proved are upper bounds.
+
+17
+00:01:27.317 --> 00:01:34.575
+Mahler proved the first, 42, in 1953. In 1993 Hata reached 8.016. In the
+
+18
+00:01:34.575 --> 00:01:42.741
+thirty-three years after that, the bound came down by less than one, to 7.1032 by
+
+19
+00:01:42.741 --> 00:01:50.907
+Zeilberger and Zudilin in 2020 and to 7.1018 in a preprint by Bai, the last bound
+
+20
+00:01:50.907 --> 00:01:59.073
+before this work first appeared. This work lowers it by more than one at once, to
+
+21
+00:01:59.073 --> 00:01:59.779
+6.0446.
+
+22
+00:02:06.717 --> 00:02:13.678
+Since Hata, every new bound has come from complex integrals whose values are small
+
+23
+00:02:13.678 --> 00:02:20.470
+linear forms in 1 and π. Here the integral is Jₙ, and its value is uₙ plus vₙ π,
+
+24
+00:02:20.470 --> 00:02:22.508
+with rational uₙ and vₙ.
+
+25
+00:02:24.450 --> 00:02:33.778
+f has zeros of order 5 at 1 and 2, of order 3 at the end points 1 ± i, and poles of
+
+26
+00:02:33.778 --> 00:02:36.138
+order 4 at 0 and ±√2.
+
+27
+00:02:36.683 --> 00:02:42.991
+The poles keep the denominators small. The numerator of f to the n has degree 16n,
+
+28
+00:02:42.991 --> 00:02:49.376
+and the partial fractions share it between the polynomial part and the three poles,
+
+29
+00:02:49.376 --> 00:02:55.761
+about 4n each. So integration divides only by numbers up to 4n. The prime 2 takes a
+
+30
+00:02:55.761 --> 00:02:57.146
+separate argument.
+
+31
+00:02:58.283 --> 00:03:05.677
+A pole at √2 could leave a logarithm in the primitive. The symmetry f of 2 over z
+
+32
+00:03:05.677 --> 00:03:13.345
+equals f of z rules that out. The map z ↦ 2/z fixes √2 and turns f to the n, dz over
+
+33
+00:03:13.345 --> 00:03:20.191
+z, into its own negative. So the residue at √2 equals its own negative, and
+
+34
+00:03:20.191 --> 00:03:21.013
+vanishes.
+
+35
+00:03:22.150 --> 00:03:32.442
+For n equal to 1, the integral is 7345 halves, times π minus 355/113. That's Zu
+
+36
+00:03:32.442 --> 00:03:35.048
+Chongzhi's fraction.
+
+37
+00:03:35.883 --> 00:03:43.580
+Clearing the denominators with Dₙ gives integers qₙ equal to Dₙvₙ and pₙ equal to
+
+38
+00:03:43.580 --> 00:03:51.561
+minus Dₙuₙ, and the forms qₙπ minus pₙ equal Dₙ Jₙ. If qₙ grows like e to the σn and
+
+39
+00:03:51.561 --> 00:03:59.352
+these forms shrink like e to the minus τn, then μ of π is at most 1 plus σ over τ.
+
+40
+00:04:01.400 --> 00:04:09.939
+Now the size of Jₙ. Draw log |f| as a landscape over the plane. The zeros of f are
+
+41
+00:04:09.939 --> 00:04:18.582
+pits and its poles are volcanoes, and since log |f| is harmonic, there are no other
+
+42
+00:04:18.582 --> 00:04:27.329
+peaks and no other hollows. The straight path from 1 minus i to 1 plus i climbs over
+
+43
+00:04:27.329 --> 00:04:34.931
+two ridges, up to minus 6.07, so |Jₙ| is at most 2 e to the minus 6.07 n.
+
+44
+00:04:35.483 --> 00:04:42.057
+But the integral has the same value along every path from 1 minus i to 1 plus i in
+
+45
+00:04:42.057 --> 00:04:48.551
+the right half-plane that avoids √2. Only our estimate depends on the path. It is
+
+46
+00:04:48.551 --> 00:04:54.805
+the length of the path times the maximum of |f| to the n on it. The teal route
+
+47
+00:04:54.805 --> 00:05:01.539
+crosses both ridges at their passes, at minus 6.53. That's almost half a unit lower,
+
+48
+00:05:01.539 --> 00:05:04.987
+and it moves the bound from 7.02 to 6.0446.
+
+49
+00:05:09.450 --> 00:05:16.053
+Seen from above, the passes are saddle points of |f|, at z₁ and its mirror image.
+
+50
+00:05:16.053 --> 00:05:22.494
+Flood the landscape, and the lakes around 1 minus i, 1 and 1 plus i first touch
+
+51
+00:05:22.494 --> 00:05:29.016
+exactly there. That's the heuristic. The proof only needs a polygon with corners
+
+52
+00:05:29.016 --> 00:05:30.564
+next to the passes.
+
+53
+00:05:31.700 --> 00:05:40.352
+On it, |f| stays below ρ, a number just above the value of |f| at the pass. On each
+
+54
+00:05:40.352 --> 00:05:48.796
+segment that's a polynomial inequality of degree 32 in one variable, and after at
+
+55
+00:05:48.796 --> 00:05:57.240
+most one subdivision, all its Bernstein coefficients are positive. These 99 exact
+
+56
+00:05:57.240 --> 00:06:05.788
+fractions, checked in Lean, give |Jₙ| at most 4ρⁿ, below 4 e to the minus 6.530134
+
+57
+00:06:05.788 --> 00:06:05.996
+n.
+
+58
+00:06:06.933 --> 00:06:14.741
+Next, the growth. The coefficient of π is half the constant term cₙ of f to the n.
+
+59
+00:06:14.741 --> 00:06:22.548
+After z ↦ −z no Laurent coefficient is negative, so cₙ is at most f of minus x, to
+
+60
+00:06:22.548 --> 00:06:30.545
+the n. The best x sits at another pass, on the negative axis, and a point next to it
+
+61
+00:06:30.545 --> 00:06:33.021
+gives r at most 10.540357.
+
+62
+00:06:34.867 --> 00:06:41.425
+The last rate is the multiplier Dₙ. The prime number theorem makes lcm of 1 up to 4n
+
+63
+00:06:41.425 --> 00:06:47.749
+about e to the 4n, but many primes cancel. The paper shows that a prime above the
+
+64
+00:06:47.749 --> 00:06:54.151
+square root of 4n is not needed in Dₙ when the fractional part of n over p lies in
+
+65
+00:06:54.151 --> 00:06:59.929
+one of two windows, a fifth to a quarter, or two thirds to three quarters.
+
+66
+00:07:01.467 --> 00:07:10.326
+For n equal to 500 these primes light up in bands. In the long run their logarithms
+
+67
+00:07:10.326 --> 00:07:19.186
+add up to ϖ times n, with ϖ about 0.294. So Dₙ grows at the rate C equal to 4 minus
+
+68
+00:07:19.186 --> 00:07:20.787
+ϖ, about 3.706.
+
+69
+00:07:22.633 --> 00:07:30.266
+Now combine. The coefficients grow at σ, r plus C, and the forms shrink at τ, s
+
+70
+00:07:30.266 --> 00:07:37.801
+minus C. For the bound of Zeilberger and Zudilin, σ over τ was 6.10. Here σ is
+
+71
+00:07:37.801 --> 00:07:45.916
+larger, but τ is about one and a half times as large, so σ over τ falls to 5.04, and
+
+72
+00:07:45.916 --> 00:07:48.332
+μ of π is at most 6.0446.
+
+73
+00:07:50.167 --> 00:07:58.935
+Without the removable primes, the bound would be about 6.75. Without the passes,
+
+74
+00:07:58.935 --> 00:08:03.101
+7.02, barely below the 7.1032 of 2020.
+
+75
+00:08:04.250 --> 00:08:10.442
+So far we don't know how large b₀ is. The prime number theorem, Fekete's lemma and
+
+76
+00:08:10.442 --> 00:08:16.785
+Hata's lemma speak only about limits. So the paper makes every constant explicit and
+
+77
+00:08:16.785 --> 00:08:20.334
+proves two more theorems, each with a known b₀.
+
+78
+00:08:20.883 --> 00:08:29.620
+Here are all three. The main theorem gives the exponent 6.0446, but only from some
+
+79
+00:08:29.620 --> 00:08:38.464
+unknown b₀ on. Theorem E2 gives b₀ in closed form, and with it, 6.0446 holds from e
+
+80
+00:08:38.464 --> 00:08:46.882
+to the 4.87 times 10 to the 36 on. Theorem E1 takes a slightly larger exponent,
+
+81
+00:08:46.882 --> 00:08:50.930
+6.0455, and holds for all b from 2 on.
+
+82
+00:08:51.467 --> 00:08:58.602
+E1 is proved in pieces. Up to 39 million digits, the continued fraction of π does
+
+83
+00:08:58.602 --> 00:09:05.737
+it. Up to about 123 trillion digits, an exact table of primes in ball arithmetic.
+
+84
+00:09:05.737 --> 00:09:13.136
+Beyond that, a theorem in Lean. As far as the authors know, the last exponent proved
+
+85
+00:09:13.136 --> 00:09:17.541
+for all b at least 2 was Mignotte's 20.6, in 1974.
+
+86
+00:09:19.483 --> 00:09:25.995
+The main theorem is formalised in Lean 4 with Mathlib. Its only hypothesis is the
+
+87
+00:09:25.995 --> 00:09:32.667
+prime number theorem, which isn't in Mathlib yet. Print axioms lists only the three
+
+88
+00:09:32.667 --> 00:09:38.776
+standard axioms. Theorem E2 is machine-checked in full, under four published
+
+89
+00:09:38.776 --> 00:09:45.448
+estimates for Chebyshev's functions. For E1, Lean proves the range beyond about 123
+
+90
+00:09:45.448 --> 00:09:50.593
+trillion digits, and certified computations cover the smaller b.
+
+91
+00:09:52.333 --> 00:09:55.823
+The paper, the Lean proof and all the programs are public.

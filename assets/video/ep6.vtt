@@ -1,0 +1,1950 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:06.459
+Previously: the whole proof came down to
+two speeds. The whole numbers qₙ grow by a
+
+2
+00:00:06.459 --> 00:00:12.606
+factor of about e to the 14.25 per step:
+the pass on the negative axis plus the
+
+3
+00:00:12.606 --> 00:00:18.987
+primes. The forms shrink by about e to the
+2.82 per step: the two passes minus the
+
+4
+00:00:18.987 --> 00:00:25.135
+primes. So the primes count twice: they
+lengthen one bar and shorten the other.
+
+5
+00:00:25.800 --> 00:00:33.135
+Hata's lemma turns the two speeds into a
+bound: μ of π is at most 1, plus how many
+
+6
+00:00:33.135 --> 00:00:40.381
+times the short bar fits into the long
+one. It fits five times, plus a sliver, so
+
+7
+00:00:40.381 --> 00:00:47.805
+the bound is just under 6.0446. In the
+language of episode 1: draw a ceiling at any
+
+8
+00:00:47.805 --> 00:00:53.888
+height above 6.0446, and only finitely
+many fractions ever break it.
+
+9
+00:01:00.933 --> 00:01:06.863
+This is the last episode. We have built
+the whole proof of 6.0446. Two big things
+
+10
+00:01:06.863 --> 00:01:12.938
+are left: to turn 'eventually' into a
+statement about every single fraction, and to
+
+11
+00:01:12.938 --> 00:01:16.525
+ask how we can be sure
+that all of this is right.
+
+12
+00:01:22.567 --> 00:01:30.205
+Let's read the definition from episode 1
+once more. μ of π at most 6.0446 means: for
+
+13
+00:01:30.205 --> 00:01:37.662
+every ν above 6.0446 there is a denominator
+b₀, such that the distance from π to a
+
+14
+00:01:37.662 --> 00:01:45.210
+over b is bigger than b to the minus ν, for
+every integer a and every b from b₀ on.
+
+15
+00:01:45.750 --> 00:01:52.426
+Here's the question. Our proof shows that
+such a b₀ exists. Does it tell us what b₀
+
+16
+00:01:52.426 --> 00:01:58.941
+is? No, as we saw at the end of episode
+5: no value of b₀ appears anywhere in the
+
+17
+00:01:58.941 --> 00:02:05.698
+proof. A proof like that, which shows that
+something exists without producing it, is
+
+18
+00:02:05.698 --> 00:02:07.226
+called ineffective.
+
+19
+00:02:09.600 --> 00:02:15.349
+Why does that matter? 'Eventually' allows
+any finite number of exceptions, anywhere.
+
+20
+00:02:15.349 --> 00:02:21.030
+As far as the theorem goes, a fraction with
+a hundred-digit denominator might score
+
+21
+00:02:21.030 --> 00:02:26.779
+10. Or one with a million digits. The theorem
+only promises that the exceptions stop
+
+22
+00:02:26.779 --> 00:02:32.049
+somewhere, and doesn't say where. So it
+tells us nothing about any particular
+
+23
+00:02:32.049 --> 00:02:34.033
+fraction we might write down.
+
+24
+00:02:36.167 --> 00:02:42.288
+Where did the number get lost? Think back
+over the whole proof: which steps only
+
+25
+00:02:42.288 --> 00:02:48.256
+told us what happens in the long run?
+There are three. First, the prime number
+
+26
+00:02:48.256 --> 00:02:54.454
+theorem. In the form we used, it only says
+that ψ of N over N tends to 1, not how
+
+27
+00:02:54.454 --> 00:02:57.438
+fast: we used it without an error term.
+
+28
+00:02:57.983 --> 00:03:05.082
+And a limit without a speed is a weak
+promise. One over n and one over log log n
+
+29
+00:03:05.082 --> 00:03:12.358
+both tend to 0. The first is below 0.1 from
+n equals 11 on. The second only once n
+
+30
+00:03:12.358 --> 00:03:19.634
+has more than 9,500 digits. Both are
+'eventually'; only a speed turns 'eventually'
+
+31
+00:03:19.634 --> 00:03:20.876
+into a number.
+
+32
+00:03:21.417 --> 00:03:28.949
+Second, Fekete's lemma: one over n times
+log cₙ converges to r. Again, not how fast:
+
+33
+00:03:28.949 --> 00:03:36.482
+the values creep up towards r, ever more
+slowly. From which n on do they stay within
+
+34
+00:03:36.482 --> 00:03:39.800
+0.001 of it? A limit alone can't say.
+
+35
+00:03:40.350 --> 00:03:46.291
+Third, Hata's lemma itself. It takes
+limits as input, how fast things grow and
+
+36
+00:03:46.291 --> 00:03:52.689
+shrink in the long run, and it gives
+'eventually' as output. Even if we knew σ and τ
+
+37
+00:03:52.689 --> 00:03:58.706
+to every digit, the lemma would not name
+a b₀: its input says nothing about any
+
+38
+00:03:58.706 --> 00:03:59.392
+single n.
+
+39
+00:03:59.933 --> 00:04:06.352
+Here's the plan. The rest of the proof is
+already explicit, for every single n. We
+
+40
+00:04:06.352 --> 00:04:12.301
+replace the three limits by explicit
+numbers and add a fourth tool for small
+
+41
+00:04:12.301 --> 00:04:18.094
+denominators: the continued fraction.
+At the end comes a statement with no
+
+42
+00:04:18.094 --> 00:04:24.356
+exceptions at all: the distance from π to
+a over b is bigger than b to the minus
+
+43
+00:04:24.356 --> 00:04:26.705
+6.0455, for every b from 2 on.
+
+44
+00:04:29.250 --> 00:04:34.548
+Here's the road for this episode: Lemma
+E and the explicit ingredients, then
+
+45
+00:04:34.548 --> 00:04:40.404
+continued fractions, then the three ranges.
+After that, how anyone can trust a proof
+
+46
+00:04:40.404 --> 00:04:44.099
+this long, and finally, where
+the integral came from.
+
+47
+00:04:50.133 --> 00:04:56.733
+First, Hata's lemma; the other two ingredients
+plug into it. Recall the shield from
+
+48
+00:04:56.733 --> 00:05:03.014
+episode 2: if b times the size of the
+form qπ minus p is at most one half, then
+
+49
+00:05:03.014 --> 00:05:09.614
+every fraction a over b, except the shield's
+own fraction p over q, is at least one
+
+50
+00:05:09.614 --> 00:05:11.443
+over 2 q b away from π.
+
+51
+00:05:12.783 --> 00:05:18.888
+Hata's lemma packed a relay of shields into
+two rates and a limit. Now we unpack it
+
+52
+00:05:18.888 --> 00:05:24.625
+and keep every constant. Instead of rates,
+for each single n: a number Eₙ that
+
+53
+00:05:24.625 --> 00:05:30.435
+bounds the size of the n-th form from
+above, and two numbers that bound qₙ from
+
+54
+00:05:30.435 --> 00:05:31.980
+above and from below.
+
+55
+00:05:33.283 --> 00:05:40.327
+Now fix one denominator b. Step one: which
+shield covers it? Take the first n for
+
+56
+00:05:40.327 --> 00:05:47.545
+which 2b times Eₙ is at most 1, that is, b
+times Eₙ at most one half. Call it N₁ of
+
+57
+00:05:47.545 --> 00:05:53.111
+b. It's the first shield of the
+relay whose roof reaches over b.
+
+58
+00:05:55.350 --> 00:06:02.301
+A number first. Take the made-up relay of
+episode 2, our toy: shield n has q about
+
+59
+00:06:02.301 --> 00:06:09.167
+10 to the 2n, and reaches every denominator
+up to 10 to the n. A denominator with
+
+60
+00:06:09.167 --> 00:06:14.931
+100 digits, say b equals 7 times 10
+to the 99, waits for shield 100.
+
+61
+00:06:16.667 --> 00:06:22.856
+If a over b is not that shield's own fraction,
+we're done: the distance from π to a
+
+62
+00:06:22.856 --> 00:06:28.747
+over b is at least one over the product
+of 2b and our upper bound for q at that
+
+63
+00:06:28.747 --> 00:06:33.892
+step. In the toy that's about b to
+the minus 3, just as in episode 2.
+
+64
+00:06:35.633 --> 00:06:41.758
+But what if a over b is the shield's own
+fraction? Then the whole number qₙ a minus
+
+65
+00:06:41.758 --> 00:06:47.810
+pₙ b is zero: the zero case, where the
+shield can't judge it. Episode 2 stepped on
+
+66
+00:06:47.810 --> 00:06:54.009
+to later shields and let a limit do the
+rest. Now we need a number: how far might we
+
+67
+00:06:54.009 --> 00:06:54.968
+have to step?
+
+68
+00:06:57.217 --> 00:07:04.256
+Before we go on, keep our three bounds in
+view. Eₙ caps the size of the form, and Q
+
+69
+00:07:04.256 --> 00:07:11.379
+plus and Q minus pin qₙ from above and from
+below. In the toy, Eₙ is 0.5 times 10 to
+
+70
+00:07:11.379 --> 00:07:15.789
+the minus n, and both bounds
+for q are 10 to the 2n.
+
+71
+00:07:16.933 --> 00:07:23.515
+Now the key observation: a shield's own
+fraction is no ordinary fraction, it sits
+
+72
+00:07:23.515 --> 00:07:30.259
+extremely close to π. Its distance from π
+is the form, divided by q. So if a over b
+
+73
+00:07:30.259 --> 00:07:36.922
+is shield n minus 1's own fraction, its
+distance is at most E of n minus 1, over Q
+
+74
+00:07:36.922 --> 00:07:40.335
+minus of n minus 1. Call that the ceiling.
+
+75
+00:07:40.883 --> 00:07:46.929
+And if the next shield, number n, can judge
+a over b, its distance is at least one
+
+76
+00:07:46.929 --> 00:07:53.048
+over 2b times Q plus of n. Call that the
+floor. Both at once can only happen if the
+
+77
+00:07:53.048 --> 00:07:58.578
+floor lies below the ceiling: an
+inequality between b and our bounds alone.
+
+78
+00:08:00.117 --> 00:08:06.269
+Call step n open when that holds: the floor
+lies below the ceiling, and a window is
+
+79
+00:08:06.269 --> 00:08:12.420
+left between them. Now mark each step after
+N₁ of b open or shut. That takes only b
+
+80
+00:08:12.420 --> 00:08:15.089
+and our bounds, not the numerator a.
+
+81
+00:08:16.133 --> 00:08:22.149
+Now the real question: which shield can
+judge a over b? Some shield can, since the
+
+82
+00:08:22.149 --> 00:08:28.164
+zero case happens only finitely often.
+Let's call the first one that can the first
+
+83
+00:08:28.164 --> 00:08:34.253
+working shield; which one it is depends on
+the numerator a. We want a step it never
+
+84
+00:08:34.253 --> 00:08:40.268
+passes, found from b and our bounds alone.
+Its floor is then a guarantee for every
+
+85
+00:08:40.268 --> 00:08:40.415
+a.
+
+86
+00:08:41.450 --> 00:08:47.540
+If shield N₁ of b can judge it, that is
+the first working shield. If not, call the
+
+87
+00:08:47.540 --> 00:08:53.704
+first working shield n: then shield n minus
+1, just before it, is in the zero case.
+
+88
+00:08:53.704 --> 00:08:59.571
+So the distance lies between the floor
+and the ceiling at step n, and step n is
+
+89
+00:08:59.571 --> 00:09:05.736
+open. So the first working shield is N₁ of
+b itself, or an open step: those are the
+
+90
+00:09:05.736 --> 00:09:06.552
+candidates.
+
+91
+00:09:07.700 --> 00:09:13.868
+The last candidate is called n-hat of b:
+the last open step, or N₁ of b itself if no
+
+92
+00:09:13.868 --> 00:09:20.036
+step is open. Either way, the first working
+shield comes at n-hat at the latest, and
+
+93
+00:09:20.036 --> 00:09:26.204
+n-hat needs only b and our bounds. And the
+open steps don't go on forever: with good
+
+94
+00:09:26.204 --> 00:09:32.224
+bounds for q, the ceiling sinks faster than
+the floor, since the form on top keeps
+
+95
+00:09:32.224 --> 00:09:35.382
+shrinking. From some
+step on, all are shut.
+
+96
+00:09:36.717 --> 00:09:45.001
+In our toy, the ceiling sinks 3 digits per
+step, 1 for the form and 2 for q, and the
+
+97
+00:09:45.001 --> 00:09:53.186
+floor only 2: the window loses one digit
+per step. At step 101, just after N₁ of b,
+
+98
+00:09:53.186 --> 00:10:01.372
+it is 1.85 digits wide, about the 2 digits
+q gains per step. Then 0.85 at step 102,
+
+99
+00:10:01.372 --> 00:10:06.106
+and from 103 on it's shut.
+So n-hat of b is 102.
+
+100
+00:10:08.450 --> 00:10:14.921
+So for every integer a, the distance from
+π to a over b is at least one over the
+
+101
+00:10:14.921 --> 00:10:21.553
+product of 2b and the upper bound for q at
+step n-hat, since the upper bounds only
+
+102
+00:10:21.553 --> 00:10:27.943
+grow. That's Lemma E: Hata's argument for
+one denominator at a time, with every
+
+103
+00:10:27.943 --> 00:10:34.252
+constant kept. The output is no longer
+'eventually': it's a number for each b.
+
+104
+00:10:36.700 --> 00:10:43.285
+Back to the toy, where the form loses one
+digit per step and q gains two. n-hat is
+
+105
+00:10:43.285 --> 00:10:49.951
+102, just two steps after 100: the few extra
+steps that episode 2 promised. And the
+
+106
+00:10:49.951 --> 00:10:53.083
+guarantee stays about b to the minus 3.
+
+107
+00:10:54.817 --> 00:11:01.839
+Now make the lower bound sloppy: say we
+can only prove that qₙ has at least 1.5 n
+
+108
+00:11:01.839 --> 00:11:08.775
+digits, not 2 n. Then the ceiling sinks
+only 2.5 digits per step, n-hat jumps to
+
+109
+00:11:08.775 --> 00:11:14.758
+204, twice as far, and the guarantee
+drops to about b to the minus 5.
+
+110
+00:11:17.100 --> 00:11:24.100
+In general, call the decay rate of the form
+bound τ, and the growth rates of our two
+
+111
+00:11:24.100 --> 00:11:31.099
+bounds for qₙ σ plus and σ minus. The ceiling,
+form bound over lower bound, sinks at
+
+112
+00:11:31.099 --> 00:11:37.849
+σ minus plus τ; the floor, with the upper
+bound, at σ plus. The window narrows by
+
+113
+00:11:37.849 --> 00:11:44.849
+the difference: τ, minus the gap between σ
+plus and σ minus. In the toy, 1 minus one
+
+114
+00:11:44.849 --> 00:11:48.015
+half: half the speed, twice the steps.
+
+115
+00:11:49.750 --> 00:11:56.806
+Following the window to its end, Lemma E
+gives the exponent 1 plus σ plus, over τ
+
+116
+00:11:56.806 --> 00:12:04.036
+minus the gap. In the toy, q gains σ plus,
+2 digits per step, and the form loses τ,
+
+117
+00:12:04.036 --> 00:12:11.004
+1: 1 plus 2 over 1 gives 3 with exact
+bounds, and 1 plus 2 over one half gives 5
+
+118
+00:12:11.004 --> 00:12:17.015
+with sloppy ones. A sloppy lower
+bound costs as much as slower decay.
+
+119
+00:12:19.450 --> 00:12:27.071
+Now the real numbers: episode 4 gave us cₙ
+at least 7345 to the n, explicit but too
+
+120
+00:12:27.071 --> 00:12:34.691
+slow, about 1.64 short of the true rate r
+per step. And Lemma E cuts that shortfall
+
+121
+00:12:34.691 --> 00:12:42.312
+straight off τ: what's left of τ fits about
+twelve times into σ, so the bound jumps
+
+122
+00:12:42.312 --> 00:12:48.830
+from 6.04 to about 13. We need a lower
+bound at exactly the right rate.
+
+123
+00:12:51.167 --> 00:12:57.776
+And there is one. Like the Fibonacci
+numbers, where each is the sum of the two
+
+124
+00:12:57.776 --> 00:13:04.894
+before, the cₙ obey a recurrence: each is
+fixed by the three before it, through four
+
+125
+00:13:04.894 --> 00:13:12.012
+polynomials in n of degree 15. P₀ of n times
+cₙ, plus P₁ of n times the next c, plus
+
+126
+00:13:12.012 --> 00:13:18.451
+P₂ of n times the one after, plus P₃ of
+n times the one after that, is zero.
+
+127
+00:13:20.750 --> 00:13:28.386
+Check it: set n to 0, put in c₀, c₁ and
+c₂, and out comes c₃, exactly the constant
+
+128
+00:13:28.386 --> 00:13:29.876
+term of f cubed.
+
+129
+00:13:32.717 --> 00:13:38.362
+How is it proved for every n? By a
+certificate: an explicit function whose
+
+130
+00:13:38.362 --> 00:13:44.617
+derivative is exactly that combination of
+powers of f, each divided by z. It's too
+
+131
+00:13:44.617 --> 00:13:48.584
+long to print; computers
+check it, and so does Lean.
+
+132
+00:13:50.133 --> 00:13:56.792
+Why does that prove it? Differentiate powers
+of z: z squared gives 2z, z gives 1, a
+
+133
+00:13:56.792 --> 00:14:03.210
+constant gives 0, one over z gives minus
+one over z squared. Each power drops by
+
+134
+00:14:03.210 --> 00:14:09.708
+one, so one over z could only come from a
+constant, which gives 0: the right side
+
+135
+00:14:09.708 --> 00:14:16.367
+has no one over z term. On the left, the
+one over z coefficients are the c's, as in
+
+136
+00:14:16.367 --> 00:14:19.576
+episode 3. So their combination is zero.
+
+137
+00:14:22.017 --> 00:14:29.098
+What does the recurrence buy us? For
+large n, each of the four polynomials is
+
+138
+00:14:29.098 --> 00:14:36.638
+dominated by its top term. If cₙ grew
+exactly like λ to the n, the top terms would
+
+139
+00:14:36.638 --> 00:14:43.903
+have to cancel: a cubic equation for λ.
+Its only real root is λ₃, 37810.99, the
+
+140
+00:14:43.903 --> 00:14:49.789
+value of f at the pass on the
+negative real axis from episode 4.
+
+141
+00:14:52.233 --> 00:14:58.287
+The other two roots are the values of f
+at the two passes our path crosses; every
+
+142
+00:14:58.287 --> 00:15:04.416
+other pass is a twin of one of these three,
+with the same value. So the recurrence
+
+143
+00:15:04.416 --> 00:15:10.469
+suggests that the ratio of consecutive c's
+tends to λ₃, and that r is exactly log
+
+144
+00:15:10.469 --> 00:15:12.936
+λ₃. Here's what the paper proves.
+
+145
+00:15:15.083 --> 00:15:23.022
+From the recurrence, by induction: log cₙ
+equals r n, minus one half log n, minus a
+
+146
+00:15:23.022 --> 00:15:30.866
+correction that stays inside a thin band,
+about 0.012 wide, for every n from 1 on.
+
+147
+00:15:30.866 --> 00:15:38.614
+So the lower bound has exactly the rate
+r. And the question from the start of the
+
+148
+00:15:38.614 --> 00:15:46.648
+episode has its answer: one over n times
+log cₙ stays within 0.001 of r from about n
+
+149
+00:15:46.648 --> 00:15:48.083
+equals 6000 on.
+
+150
+00:15:50.517 --> 00:15:57.303
+The third ingredient: the size of Dₙ.
+Episode 5 showed a few values of one over n
+
+151
+00:15:57.303 --> 00:16:04.256
+times log Dₙ, all close to 3.706. Here is
+the whole picture: how far it strays from
+
+152
+00:16:04.256 --> 00:16:11.126
+the limit. It wobbles, and the wobbles die
+down slowly: each time n grows tenfold,
+
+153
+00:16:11.126 --> 00:16:18.163
+the peaks shrink, on average, only about
+threefold, roughly like one over the square
+
+154
+00:16:18.163 --> 00:16:19.001
+root of n.
+
+155
+00:16:20.733 --> 00:16:27.149
+To pin the wobbles down, the paper uses two
+sources. For n from 10 million up to 10
+
+156
+00:16:27.149 --> 00:16:33.643
+to the 14, an exact table of more than 15
+billion primes gives log Dₙ a lower and an
+
+157
+00:16:33.643 --> 00:16:35.807
+upper bound, block by block.
+
+158
+00:16:37.417 --> 00:16:42.640
+Where the table can't reach, explicit
+versions of the prime number theorem take
+
+159
+00:16:42.640 --> 00:16:48.061
+over: theorems with every constant written
+out, like this one by Büthe. Statements
+
+160
+00:16:48.061 --> 00:16:50.904
+like these turn
+'eventually' into 'always'.
+
+161
+00:16:53.350 --> 00:16:59.640
+So all three ingredients are explicit now.
+For huge denominators they give exponents
+
+162
+00:16:59.640 --> 00:17:05.855
+close to 6.04; for small ones the wobbles
+and the constants spoil them, and we need
+
+163
+00:17:05.855 --> 00:17:07.128
+a different tool.
+
+164
+00:17:13.267 --> 00:17:19.392
+Now the small denominators. Here 'small'
+means up to 39 million digits: far too many
+
+165
+00:17:19.392 --> 00:17:25.444
+denominators to check one at a time. What
+we need is a way to know in advance which
+
+166
+00:17:25.444 --> 00:17:31.350
+fractions could possibly score high. That
+is exactly what continued fractions do.
+
+167
+00:17:31.350 --> 00:17:34.048
+Let's build one, for π, from scratch.
+
+168
+00:17:35.483 --> 00:17:43.033
+Start with a rectangle, π wide and 1 tall.
+How many 1 by 1 squares fit in? Three.
+
+169
+00:17:43.033 --> 00:17:50.582
+What's left is a thin strip, as wide as
+the rest of π after the 3: 0.14159 and so
+
+170
+00:17:50.582 --> 00:17:50.861
+on.
+
+171
+00:17:51.400 --> 00:17:57.582
+Now turn the strip and ask the same question:
+how many squares as wide as the strip
+
+172
+00:17:57.582 --> 00:18:03.764
+fit along it? Seven, with a little left
+over. So seven and a bit widths make 1: the
+
+173
+00:18:03.764 --> 00:18:09.648
+width is one over 7 and a bit, and π is
+3 plus one over 7 and a bit. A fraction
+
+174
+00:18:09.648 --> 00:18:14.340
+inside a fraction: that's why
+it's called a continued fraction.
+
+175
+00:18:14.883 --> 00:18:20.528
+Keep going with each new leftover. Fifteen
+squares fit, then just one, because the
+
+176
+00:18:20.528 --> 00:18:25.829
+next rectangle is almost a square. And
+what's left after that one square is a
+
+177
+00:18:25.829 --> 00:18:28.651
+sliver, far thinner than anything before.
+
+178
+00:18:29.683 --> 00:18:36.681
+Pause and think. How many squares as wide
+as that sliver fit along it, and what does
+
+179
+00:18:36.681 --> 00:18:43.346
+that say about the fraction we get if we
+stop just before? 292 of them. Stopping
+
+180
+00:18:43.346 --> 00:18:50.177
+there means ignoring the sliver, which is
+tiny: so that fraction must be extremely
+
+181
+00:18:50.177 --> 00:18:50.926
+accurate.
+
+182
+00:18:51.467 --> 00:19:02.627
+The counts, 3, 7, 15, 1, 292, and on and
+on with no known pattern, are the partial
+
+183
+00:19:02.627 --> 00:19:13.651
+quotients of π. Cutting the list off gives
+fractions, called the convergents. For
+
+184
+00:19:13.651 --> 00:19:23.451
+example, 3 plus one over 7 is 22/7.
+In order: 3, 22/7, 333/106, 355/113,
+
+185
+00:19:23.451 --> 00:19:25.220
+103993/33102.
+
+186
+00:19:25.767 --> 00:19:33.622
+There they are: Archimedes' 22/7 and Zu
+Chongzhi's 355/113, produced by a mechanical
+
+187
+00:19:33.622 --> 00:19:41.477
+rule. And 355/113 is the convergent just
+before the big 292. In episode 1 we met the
+
+188
+00:19:41.477 --> 00:19:49.331
+convergents as fractions closer to π than
+every fraction with a smaller denominator;
+
+189
+00:19:49.331 --> 00:19:52.417
+now we know where they come from.
+
+190
+00:19:54.267 --> 00:20:01.030
+To score the convergents, we first need
+their errors: how close does each one come
+
+191
+00:20:01.030 --> 00:20:07.959
+to π? Let's put them on the ruler of episode
+1. 3 is too small, by 0.14. 22/7 is too
+
+192
+00:20:07.959 --> 00:20:14.887
+big, by just over a thousandth: to see that
+gap at all, we have to zoom in a hundred
+
+193
+00:20:14.887 --> 00:20:15.382
+times.
+
+194
+00:20:16.500 --> 00:20:24.180
+Zoom in twenty times more, and 333/106
+comes into view: too small again, by less
+
+195
+00:20:24.180 --> 00:20:31.763
+than a ten-thousandth. Two hundred times
+more: 355/113, too big, by less than a
+
+196
+00:20:31.763 --> 00:20:39.827
+millionth. Episode 2's form, 113π minus 355,
+about 3 parts in a hundred thousand, is
+
+197
+00:20:39.827 --> 00:20:47.890
+just 113 times this error. The convergents
+hop from side to side, and each one lands
+
+198
+00:20:47.890 --> 00:20:54.706
+much closer than the one before. So
+π always sits between the last two.
+
+199
+00:20:55.250 --> 00:21:00.895
+How far apart are two neighbours? Recall
+the integer principle from episode 1: two
+
+200
+00:21:00.895 --> 00:21:06.540
+different fractions are at least one over
+the product of their denominators apart,
+
+201
+00:21:06.540 --> 00:21:11.703
+because the top of their difference is
+a nonzero whole number. Neighbouring
+
+202
+00:21:11.703 --> 00:21:17.486
+convergents sit exactly at that minimum:
+the top is 1. We'll take on trust that this
+
+203
+00:21:17.486 --> 00:21:18.381
+always holds.
+
+204
+00:21:18.917 --> 00:21:27.340
+Now the pair that matters: 355/113 and the
+next convergent, 103993/33102, exactly
+
+205
+00:21:27.340 --> 00:21:35.763
+one over the product of 113 and 33102
+apart. π lies between them, so close to the
+
+206
+00:21:35.763 --> 00:21:44.290
+new one that only a further zoom shows them
+apart. So the error of 355/113 is just
+
+207
+00:21:44.290 --> 00:21:53.025
+under that gap. The same holds for every
+convergent: its error is just under the gap
+
+208
+00:21:53.025 --> 00:21:59.992
+to the next convergent, one over
+the product of their denominators.
+
+209
+00:22:01.733 --> 00:22:08.969
+The further away the next denominator, the
+better the convergent; so how far away is
+
+210
+00:22:08.969 --> 00:22:16.032
+it? By a simple rule: the next denominator
+is the next partial quotient times this
+
+211
+00:22:16.032 --> 00:22:22.751
+one, plus the one before, as in 33102,
+which is 292 times 113, plus 106. A big
+
+212
+00:22:22.751 --> 00:22:29.986
+partial quotient means a big jump, a tiny
+gap and a tiny error. We'll take this rule
+
+213
+00:22:29.986 --> 00:22:31.106
+on trust too.
+
+214
+00:22:32.950 --> 00:22:38.096
+Put the two facts together. The error
+is about one over the product of this
+
+215
+00:22:38.096 --> 00:22:43.860
+denominator and the next, and the next is
+about the partial quotient times this one.
+
+216
+00:22:43.860 --> 00:22:49.006
+So the error is about one over the
+product of the partial quotient and this
+
+217
+00:22:49.006 --> 00:22:54.632
+denominator squared. That's Dirichlet's
+one over b squared from episode 1, divided
+
+218
+00:22:54.632 --> 00:22:57.308
+once more by the next partial quotient.
+
+219
+00:22:57.850 --> 00:23:04.743
+In score language: a convergent scores
+about 2, plus log of the next partial
+
+220
+00:23:04.743 --> 00:23:12.181
+quotient over log of its denominator. So
+the convergents sit near height 2, except
+
+221
+00:23:12.181 --> 00:23:19.709
+right before a big partial quotient: 22/7
+before the 15, and 355/113, at about 3.2,
+
+222
+00:23:19.709 --> 00:23:27.147
+before the 292. A convergent scores well
+above 2 only when a huge partial quotient
+
+223
+00:23:27.147 --> 00:23:28.144
+follows it.
+
+224
+00:23:30.483 --> 00:23:36.705
+But what about fractions that are not
+convergents? Could one of them sneak in with a
+
+225
+00:23:36.705 --> 00:23:42.779
+high score? A classical theorem says no.
+Legendre's criterion: if a fraction comes
+
+226
+00:23:42.779 --> 00:23:48.704
+closer to π than one over twice b squared,
+it is a convergent. We won't prove it
+
+227
+00:23:48.704 --> 00:23:54.704
+here. Turned around: every other fraction
+in lowest terms stays at least one over
+
+228
+00:23:54.704 --> 00:23:56.259
+twice b squared away.
+
+229
+00:23:56.800 --> 00:24:02.818
+In score language: such a fraction scores
+at most 2 plus log 2 over log b, and
+
+230
+00:24:02.818 --> 00:24:08.991
+that's at most 3, for every b from 2 on.
+So above height 3, only convergents can
+
+231
+00:24:08.991 --> 00:24:13.158
+appear. And the convergents
+can be listed, one by one.
+
+232
+00:24:15.400 --> 00:24:21.413
+That's what the paper does. It traps π
+between two fractions, computed to extreme
+
+233
+00:24:21.413 --> 00:24:27.574
+precision, and runs the continued fraction
+on both. As long as the two agree, every
+
+234
+00:24:27.574 --> 00:24:33.587
+number in between, π included, starts with
+the same partial quotients. They agree
+
+235
+00:24:33.587 --> 00:24:39.822
+for almost 76 million partial quotients,
+and an independent second computation gives
+
+236
+00:24:39.822 --> 00:24:40.861
+the same list.
+
+237
+00:24:42.800 --> 00:24:49.446
+The last convergent has a denominator with
+about 39 million digits. Below it, the
+
+238
+00:24:49.446 --> 00:24:56.173
+highest score of any fraction is 3.43, from
+22/7, and every other convergent stays
+
+239
+00:24:56.173 --> 00:25:02.737
+lower still. So for every denominator up
+to 39 million digits, the bound we want
+
+240
+00:25:02.737 --> 00:25:05.444
+holds with lots of room to spare.
+
+241
+00:25:11.983 --> 00:25:18.832
+Now we can cover every denominator. Put
+the number of digits of b on a line, on a
+
+242
+00:25:18.832 --> 00:25:25.427
+logarithmic scale. Three ranges. First,
+up to 39 million digits: the continued
+
+243
+00:25:25.427 --> 00:25:30.754
+fraction. There, as we just saw,
+no fraction scores above 3.43.
+
+244
+00:25:31.300 --> 00:25:36.978
+Second, from there to where the prime table
+ends: the shields of Lemma E, fed with
+
+245
+00:25:36.978 --> 00:25:42.448
+the bounds for cₙ and the prime table.
+Here every inequality is checked in ball
+
+246
+00:25:42.448 --> 00:25:48.196
+arithmetic: each number is stored with a
+guaranteed error radius, a small ball that
+
+247
+00:25:48.196 --> 00:25:53.804
+surely contains the true value, and an
+inequality only counts if it holds for the
+
+248
+00:25:53.804 --> 00:25:54.566
+whole ball.
+
+249
+00:25:55.100 --> 00:26:02.086
+Third, beyond that: a theorem proved in
+Lean, from four published estimates for the
+
+250
+00:26:02.086 --> 00:26:09.156
+primes. Shield n reaches denominators with
+about 1.23 times n digits, so the table's
+
+251
+00:26:09.156 --> 00:26:13.953
+last step, 10 to the 14, means
+about 123 trillion digits.
+
+252
+00:26:15.500 --> 00:26:21.659
+Why not use shields for everything? For
+smaller n the primes wobble too much: the
+
+253
+00:26:21.659 --> 00:26:27.969
+shields alone would give only 6.089, from
+about 12,000 digits on, and worse before.
+
+254
+00:26:27.969 --> 00:26:33.216
+The continued fraction takes over
+exactly where the shields are weak.
+
+255
+00:26:35.050 --> 00:26:40.772
+What does the computer do in the middle
+range? For each step n it takes the explicit
+
+256
+00:26:40.772 --> 00:26:46.494
+bounds, and bounds the exponent that Lemma
+E gives to every denominator whose n-hat,
+
+257
+00:26:46.494 --> 00:26:52.011
+the last step with an open window, is n:
+all of them at once, in ball arithmetic.
+
+258
+00:26:54.900 --> 00:27:01.482
+Here is the certified exponent in the
+middle range, step by step. It is highest
+
+259
+00:27:01.482 --> 00:27:08.481
+right after the hand-over, near step 42
+million, where the primes still wobble: just
+
+260
+00:27:08.481 --> 00:27:15.230
+under 6.0455, by less than a ten-thousandth.
+Further out it creeps down towards a
+
+261
+00:27:15.230 --> 00:27:20.313
+floor just under 6.0446: the
+best these bounds can ever give.
+
+262
+00:27:22.150 --> 00:27:29.284
+So in all three ranges the exponent stays
+below 6.0455: far below in the first
+
+263
+00:27:29.284 --> 00:27:36.601
+range, just below in the second, and below
+in the third, where one Lean exponent
+
+264
+00:27:36.601 --> 00:27:44.010
+covers everything. So here is Theorem E1
+of the paper. For all integers a and all
+
+265
+00:27:44.010 --> 00:27:51.418
+integers b of at least 2, the distance
+from π to a over b is bigger than b to the
+
+266
+00:27:51.418 --> 00:27:52.607
+minus 6.0455.
+
+267
+00:27:55.350 --> 00:28:03.493
+In the language of episode 1: a fraction
+whose denominator has d digits gets at most
+
+268
+00:28:03.493 --> 00:28:11.055
+about 6 times d correct decimals of π,
+whatever the fraction. 22/7 gets 2, and
+
+269
+00:28:11.055 --> 00:28:14.254
+355/113 gets 6 from its 3 digits.
+
+270
+00:28:16.100 --> 00:28:24.684
+No threshold, no 'eventually'. As far as
+the authors know, only two such exponents
+
+271
+00:28:24.684 --> 00:28:33.268
+had been proved before: Mahler's 42, in
+1953, and Mignotte's 20.6, in 1974. Now it
+
+272
+00:28:33.268 --> 00:28:34.315
+is 6.0455.
+
+273
+00:28:34.850 --> 00:28:41.017
+Mignotte's proof used the same three kinds
+of input as this one: explicit estimates
+
+274
+00:28:41.017 --> 00:28:47.035
+for Mahler's construction, explicit prime
+estimates by Rosser and Schoenfeld, and
+
+275
+00:28:47.035 --> 00:28:50.007
+the first 21,000 partial quotients of π.
+
+276
+00:28:52.150 --> 00:28:59.159
+And the 'eventually' version now has its
+threshold. Take any ceiling ν above a
+
+277
+00:28:59.159 --> 00:29:06.527
+number just under 6.0446. Divide a constant
+of about 1.4 times 10 to the 31 by the
+
+278
+00:29:06.527 --> 00:29:13.716
+gap between ν and that number, and raise
+e to the result. From that b₀ on, every
+
+279
+00:29:13.716 --> 00:29:18.029
+fraction obeys the ceiling
+ν: that's Theorem E2.
+
+280
+00:29:18.567 --> 00:29:25.561
+For ν equal to 6.0446 the gap is under 3
+millionths, and b₀ becomes a number with
+
+281
+00:29:25.561 --> 00:29:31.606
+about 2 times 10 to the 36 digits:
+way out here on our line of digits.
+
+282
+00:29:32.150 --> 00:29:39.491
+Going range by range with the tables does
+much better: for 6.0446, b₀ has about 4
+
+283
+00:29:39.491 --> 00:29:45.654
+billion billion digits, back here.
+Still astronomical, but explicit.
+
+284
+00:29:46.200 --> 00:29:52.686
+Could we have 6.0446 for every b, with no
+threshold? By this route, the continued
+
+285
+00:29:52.686 --> 00:29:59.093
+fraction would have to reach that far:
+denominators with about 4 billion billion
+
+286
+00:29:59.093 --> 00:30:05.819
+digits, 100 billion times our 39 million.
+Finding them needs π itself to about twice
+
+287
+00:30:05.819 --> 00:30:12.385
+as many digits, 8 billion billion. The
+largest computations of π so far have a few
+
+288
+00:30:12.385 --> 00:30:18.712
+hundred trillion digits, tens of thousands
+of times fewer. That's out of reach.
+
+289
+00:30:19.250 --> 00:30:28.208
+So: 6.0455 for every fraction, and 6.0446
+from an explicit, astronomically large
+
+290
+00:30:28.208 --> 00:30:29.888
+denominator on.
+
+291
+00:30:36.933 --> 00:30:42.848
+A proof with this many moving parts deserves
+suspicion: dozens of lemmas, thousands
+
+292
+00:30:42.848 --> 00:30:48.691
+of numbers, a table of more than 15 billion
+primes. How do we know it's right? Two
+
+293
+00:30:48.691 --> 00:30:54.392
+answers: a machine that checks proofs,
+and recomputing everything independently.
+
+294
+00:30:57.133 --> 00:31:02.592
+First, the machine. A proof assistant is
+a program that checks proofs. You write
+
+295
+00:31:02.592 --> 00:31:08.051
+every step in a precise language, and the
+program accepts the proof only if each
+
+296
+00:31:08.051 --> 00:31:13.510
+step follows from the rules of logic and
+from results already proved. It doesn't
+
+297
+00:31:13.510 --> 00:31:18.082
+need to understand the idea. It
+just never lets a gap slip through.
+
+298
+00:31:21.700 --> 00:31:29.895
+A tiny example from episode 3: the claim
+that 7345 equals 65 times 113 is accepted,
+
+299
+00:31:29.895 --> 00:31:38.188
+by computation. The claim that it equals 65
+times 112 is rejected. The real proof is
+
+300
+00:31:38.188 --> 00:31:44.210
+thousands of steps like these,
+most of them far less trivial.
+
+301
+00:31:46.350 --> 00:31:52.748
+The main theorem was formalized in Lean 4,
+a proof assistant, on top of Mathlib, its
+
+302
+00:31:52.748 --> 00:31:58.766
+library of formalized mathematics. About
+6,200 lines: the linear forms, the odd
+
+303
+00:31:58.766 --> 00:32:05.012
+primes and the prime 2, the removable
+primes, the growth, the 99 Bernstein numbers
+
+304
+00:32:05.012 --> 00:32:09.201
+of the mountain pass, the
+multiplier, and Hata's lemma.
+
+305
+00:32:11.933 --> 00:32:19.592
+Here's the final theorem in Lean. In words:
+if Chebyshev's function θ of x, divided
+
+306
+00:32:19.592 --> 00:32:27.343
+by x, tends to 1, then for every ceiling ν
+above 6.0446 there is a b₀, such that the
+
+307
+00:32:27.343 --> 00:32:35.094
+distance from π to a over b is bigger than
+b to the minus ν, for every integer a and
+
+308
+00:32:35.094 --> 00:32:42.291
+every b from b₀ on. It's the definition
+from episode 1, written for a machine.
+
+309
+00:32:44.333 --> 00:32:50.632
+The hypothesis is the prime number theorem,
+in this form: θ of x, the sum of log p
+
+310
+00:32:50.632 --> 00:32:56.623
+over all primes p up to x, divided by x,
+tends to 1. It's a classical theorem,
+
+311
+00:32:56.623 --> 00:33:02.922
+proved in 1896 by Hadamard and de la Vallée
+Poussin. It just isn't in Mathlib yet,
+
+312
+00:33:02.922 --> 00:33:08.836
+so it enters as an assumption, in one
+place only: the size of the multiplier.
+
+313
+00:33:11.783 --> 00:33:17.437
+Notice the 'there is a b₀': no value. The
+ineffectiveness of the main theorem is
+
+314
+00:33:17.437 --> 00:33:23.374
+right there in the code. Apart from that
+hypothesis, nothing is missing: there is no
+
+315
+00:33:23.374 --> 00:33:29.239
+'sorry', Lean's placeholder for a missing
+proof, and the command print axioms lists
+
+316
+00:33:29.239 --> 00:33:33.550
+only the three standard axioms
+on which all of Mathlib rests.
+
+317
+00:33:36.100 --> 00:33:41.588
+Lean checks the main theorem, not every
+sentence of the paper. A few statements that
+
+318
+00:33:41.588 --> 00:33:47.011
+the main theorem doesn't need, such as the
+exact values of the three rates, are not
+
+319
+00:33:47.011 --> 00:33:49.429
+formalized, and the paper lists them.
+
+320
+00:33:51.967 --> 00:33:58.342
+The effective version adds about 5,300
+more lines. There the 'there is' becomes a
+
+321
+00:33:58.342 --> 00:34:04.245
+formula: Lean proves Theorem E2 exactly
+as stated, and Theorem E1 for every
+
+322
+00:34:04.245 --> 00:34:10.464
+denominator in the third range. Its
+hypotheses are four published estimates for
+
+323
+00:34:10.464 --> 00:34:12.195
+Chebyshev's functions.
+
+324
+00:34:16.100 --> 00:34:21.554
+The smaller denominators rest on recorded
+computations instead: the continued
+
+325
+00:34:21.554 --> 00:34:27.363
+fraction, and the prime tables, which also
+use a few more published estimates. The
+
+326
+00:34:27.363 --> 00:34:32.959
+assembly runs in ball arithmetic, where
+every number carries a guaranteed error
+
+327
+00:34:32.959 --> 00:34:38.413
+radius, so rounding can never fool the
+check. The programs and their logs are
+
+328
+00:34:38.413 --> 00:34:38.909
+public.
+
+329
+00:34:41.750 --> 00:34:47.455
+And even without the prime tables, the
+machine-checked theorems together with the
+
+330
+00:34:47.455 --> 00:34:52.948
+continued fraction still give an exponent
+just above 6.132 for every fraction.
+
+331
+00:34:56.083 --> 00:35:01.353
+Second, recomputation. Every number in
+the paper was recomputed by separate
+
+332
+00:35:01.353 --> 00:35:06.693
+programs, with exact arithmetic wherever
+possible: the linear forms in three
+
+333
+00:35:06.693 --> 00:35:12.244
+different ways, the prime tables against
+each other and against known counts of
+
+334
+00:35:12.244 --> 00:35:17.795
+primes, and Lemma E directly on the exact
+forms, for thousands of denominators.
+
+335
+00:35:17.795 --> 00:35:19.059
+Everything agrees.
+
+336
+00:35:21.1000 --> 00:35:27.470
+And a word on how this was found. The
+discovery of the integrand, and the first
+
+337
+00:35:27.470 --> 00:35:33.079
+preprint, put on GitHub on October 3, were
+largely the work of an AI agent, under
+
+338
+00:35:33.079 --> 00:35:38.757
+human supervision: one more reason why the
+machine check matters. Then the authors
+
+339
+00:35:38.757 --> 00:35:44.504
+spent months taking the proof apart and
+checking it, rewriting the paper to make it
+
+340
+00:35:44.504 --> 00:35:50.182
+easier to read, collecting feedback from
+leading experts, and adding the effective
+
+341
+00:35:50.182 --> 00:35:50.666
+bounds.
+
+342
+00:35:51.200 --> 00:35:56.841
+The main goal is human understanding, and
+this series is meant to make the result
+
+343
+00:35:56.841 --> 00:36:02.482
+accessible to more people. The paper is
+new, so careful reading by experts is the
+
+344
+00:36:02.482 --> 00:36:03.178
+next test.
+
+345
+00:36:10.417 --> 00:36:17.772
+One last question: where does an integral
+like ours come from? It has ancestors. In
+
+346
+00:36:17.772 --> 00:36:24.951
+1993, Hata integrated powers of a function
+with zeros at 1, 2 and 1 plus i, and a
+
+347
+00:36:24.951 --> 00:36:32.218
+pole only at 0, and reached 8.016. Salikhov,
+and then Zeilberger and Zudilin, used
+
+348
+00:36:32.218 --> 00:36:37.623
+integrals with another symmetry,
+and reached 7.606 and 7.103.
+
+349
+00:36:38.167 --> 00:36:44.572
+Our integrand keeps Hata's zeros, adds the
+mirror zero 1 minus i and the poles at
+
+350
+00:36:44.572 --> 00:36:51.057
+plus and minus √2, and organizes everything
+around the symmetry that swaps z and 2
+
+351
+00:36:51.057 --> 00:36:53.430
+over z, the hero of episode 3.
+
+352
+00:36:55.867 --> 00:37:02.986
+The paper finds that our f is not alone.
+It is one member of a whole family with
+
+353
+00:37:02.986 --> 00:37:10.461
+three exponents: e₁ on the product of z
+minus 1 and z minus 2, e₂ on z squared minus
+
+354
+00:37:10.461 --> 00:37:17.757
+2z plus 2, and d on z squared minus 2.
+Every member has the same symmetry, up to a
+
+355
+00:37:17.757 --> 00:37:20.783
+sign. Our f is the member 5, 3, 4.
+
+356
+00:37:23.617 --> 00:37:32.397
+Small members recover old friends. Take n
+equal to 1. The member 2, 2, 2 produces
+
+357
+00:37:32.397 --> 00:37:40.201
+Archimedes' 22/7, and our member 5,
+3, 4 produces Zu Chongzhi's 355/113.
+
+358
+00:37:40.750 --> 00:37:48.228
+In between, the member 3, 3, 2 produces
+2818/897. And its linear forms appear to be
+
+359
+00:37:48.228 --> 00:37:55.165
+the same, up to rational factors, as
+those of Zeilberger and Zudilin's record
+
+360
+00:37:55.165 --> 00:38:02.463
+integrals. That's an observation, checked
+numerically for n up to 6, not a proof.
+
+361
+00:38:04.1000 --> 00:38:12.271
+From 3, 3, 2 to 5, 3, 4, the two pairs of
+zeros got different exponents, and the
+
+362
+00:38:12.271 --> 00:38:19.360
+poles a larger one. Other members might
+do better still: numerical experiments
+
+363
+00:38:19.360 --> 00:38:26.904
+suggest that the best of them reach about
+6.037. That's not proved. But it suggests
+
+364
+00:38:26.904 --> 00:38:33.448
+that 6.0446 is within 0.008 of what
+this method can be expected to give.
+
+365
+00:38:36.183 --> 00:38:41.397
+Why aren't those members proved? The arguments
+for the odd primes and the removable
+
+366
+00:38:41.397 --> 00:38:46.485
+primes should carry over. But the prime 2
+and the mountain path have to be worked
+
+367
+00:38:46.485 --> 00:38:51.761
+out, and certified, for each member separately,
+and the authors haven't carried that
+
+368
+00:38:51.761 --> 00:38:52.012
+out.
+
+369
+00:38:54.550 --> 00:39:00.968
+The true value? Almost every number has μ
+equal to 2, and so does every irrational
+
+370
+00:39:00.968 --> 00:39:07.307
+algebraic number, like √2, and mathematicians
+have long expected the same of π. A
+
+371
+00:39:07.307 --> 00:39:13.334
+few days after the paper we followed
+appeared, a preprint released by OpenAI,
+
+372
+00:39:13.334 --> 00:39:19.830
+without named authors, claimed exactly that:
+μ of π equals 2, from some denominator
+
+373
+00:39:19.830 --> 00:39:21.786
+on, without saying which.
+
+374
+00:39:23.533 --> 00:39:29.922
+Both results are new, and both still need
+careful checking by experts. The paper we
+
+375
+00:39:29.922 --> 00:39:36.311
+followed claims 6.0446 from an explicit
+denominator on. The preprint claims 2, from
+
+376
+00:39:36.311 --> 00:39:42.777
+a denominator it doesn't name. Remember the
+start of this episode: without a b₀, the
+
+377
+00:39:42.777 --> 00:39:49.089
+exceptions stop somewhere, but we aren't
+told where. The last one could lie beyond
+
+378
+00:39:49.089 --> 00:39:52.476
+any denominator anyone
+will ever write down.
+
+379
+00:39:53.033 --> 00:39:59.431
+Naming b₀ is what turns 'eventually' into
+a statement about actual fractions: beyond
+
+380
+00:39:59.431 --> 00:40:04.915
+it, none scores above the ceiling. If
+the preprint's claim holds up, the
+
+381
+00:40:04.915 --> 00:40:10.855
+'eventually' question for π is settled,
+by a different route. For every single
+
+382
+00:40:10.855 --> 00:40:17.177
+fraction, the best exponent is, as far as
+we know, still the 6.0455 of this series.
+
+383
+00:40:17.177 --> 00:40:21.214
+Bringing that one down towards
+2 will need new ideas.
+
+384
+00:40:24.150 --> 00:40:29.250
+We began this series with a question
+that sounded like a puzzle for a rainy
+
+385
+00:40:29.250 --> 00:40:34.758
+afternoon: how well can fractions approximate
+π? The answer had to be a statement
+
+386
+00:40:34.758 --> 00:40:40.403
+about all fractions at once, which no
+computer could ever check one by one. And yet
+
+387
+00:40:40.403 --> 00:40:42.171
+here it is, with a number.
+
+388
+00:40:45.383 --> 00:40:51.324
+Let's look back at the whole road. One:
+to judge a fraction fairly, measure its
+
+389
+00:40:51.324 --> 00:40:57.416
+error in powers of its denominator, its
+score; μ is the height where the ceilings
+
+390
+00:40:57.416 --> 00:41:03.281
+start to hold, and for π it is at least
+2. Two: a small linear form qπ minus p
+
+391
+00:41:03.281 --> 00:41:09.448
+shields a stretch of denominators, and a
+relay of shields gives μ at most 1 plus σ
+
+392
+00:41:09.448 --> 00:41:09.974
+over τ.
+
+393
+00:41:10.517 --> 00:41:17.360
+Three: an integral with the symmetry that
+swaps z and 2 over z produces such forms,
+
+394
+00:41:17.360 --> 00:41:23.708
+starting with 355/113. Four: two mountain
+passes bound how fast the integrals
+
+395
+00:41:23.708 --> 00:41:30.386
+shrink, and a third, on the negative real
+axis, how fast their coefficients grow.
+
+396
+00:41:30.933 --> 00:41:37.421
+Five: the primes set the denominators,
+and the removable primes cut them down:
+
+397
+00:41:37.421 --> 00:41:44.324
+together, 6.0446. Six: with every constant
+explicit, and the continued fraction for
+
+398
+00:41:44.324 --> 00:41:50.978
+small denominators, every fraction obeys
+6.0455, and Lean checks the main proof,
+
+399
+00:41:50.978 --> 00:41:53.806
+assuming the prime number theorem.
+
+400
+00:41:59.267 --> 00:42:04.448
+The paper, the Lean proof, and all the
+programs are public, so you can check every
+
+401
+00:42:04.448 --> 00:42:08.303
+step yourself. Thank you for
+watching, and for your patience.

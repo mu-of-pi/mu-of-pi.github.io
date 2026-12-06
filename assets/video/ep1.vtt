@@ -1,0 +1,2189 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:08.306
+π equals 3.1415926535, and on and on. Its
+digits never end, and they never settle
+
+2
+00:00:08.306 --> 00:00:10.870
+into a repeating pattern.
+
+3
+00:00:11.417 --> 00:00:17.188
+That's because π is irrational: it is not
+equal to any fraction, any whole number
+
+4
+00:00:17.188 --> 00:00:21.747
+divided by another. But some
+fractions come astonishingly close.
+
+5
+00:00:22.283 --> 00:00:30.407
+Around 250 BC, Archimedes squeezed a circle
+between two polygons with 96 sides, and
+
+6
+00:00:30.407 --> 00:00:38.335
+showed that π is a little less than 22/7.
+22/7 gets the first two decimals right.
+
+7
+00:00:38.883 --> 00:00:46.482
+About seven hundred years later, in
+fifth-century China, Zu Chongzhi found 355/113.
+
+8
+00:00:46.482 --> 00:00:53.348
+Its denominator has just three digits,
+yet it gets six decimals of π right.
+
+9
+00:00:54.483 --> 00:01:00.409
+So here's the question of this whole series:
+how well can fractions approximate π?
+
+10
+00:01:00.409 --> 00:01:06.262
+It sounds like a puzzle for a rainy
+afternoon. In fact, it has been a famous open
+
+11
+00:01:06.262 --> 00:01:11.826
+problem for decades, and the answers
+need a surprising amount of mathematics:
+
+12
+00:01:11.826 --> 00:01:16.668
+calculus, complex numbers, and prime
+numbers, all working together.
+
+13
+00:01:17.216 --> 00:01:23.043
+Why would anyone care? Because how close
+fractions can get to a number is one of the
+
+14
+00:01:23.043 --> 00:01:28.177
+most basic things you can ask about
+it. It separates rational numbers from
+
+15
+00:01:28.177 --> 00:01:34.004
+irrational ones, and, as we'll see, it even
+ranks the irrational ones: some are easy
+
+16
+00:01:34.004 --> 00:01:39.346
+to approximate, some are hard. Mathematicians
+put the question like this: how
+
+17
+00:01:39.346 --> 00:01:40.456
+irrational is π?
+
+18
+00:01:46.999 --> 00:01:53.911
+The answer is a single number, called the
+irrationality exponent of π, and written μ
+
+19
+00:01:53.911 --> 00:02:00.823
+of π. Mathematicians have long expected it
+to be 2. For decades, what could actually
+
+20
+00:02:00.823 --> 00:02:07.653
+be proved were upper bounds, coming down
+step by step. This series is about a paper
+
+21
+00:02:07.653 --> 00:02:12.178
+first released on October 3,
+2026, which proved 6.0446.
+
+22
+00:02:13.315 --> 00:02:19.507
+A few days later, OpenAI released a preprint,
+without named authors, that claims μ
+
+23
+00:02:19.507 --> 00:02:25.321
+of π is exactly 2. That claim holds only
+from some unknown denominator on: it
+
+24
+00:02:25.321 --> 00:02:30.530
+doesn't say from which. We won't
+follow that approach in this series.
+
+25
+00:02:31.071 --> 00:02:37.298
+The October 3 paper proves something that
+claim does not: a bound for every fraction
+
+26
+00:02:37.298 --> 00:02:43.303
+with denominator 2 or more, with no unknown
+starting point. As far as the authors
+
+27
+00:02:43.303 --> 00:02:49.530
+know, no bound of that kind had been proved
+since 1974. That proof, from scratch, is
+
+28
+00:02:49.530 --> 00:02:51.679
+what this series takes apart.
+
+29
+00:02:53.828 --> 00:02:59.667
+Here's the plan, in six episodes. In this
+first one, we find out what μ measures,
+
+30
+00:02:59.667 --> 00:03:02.190
+and why it's defined the way it is.
+
+31
+00:03:02.728 --> 00:03:09.902
+In episode 2, we learn how to keep every
+fraction away from π at the same time, with
+
+32
+00:03:09.902 --> 00:03:16.906
+a tool we'll call a shield. In episode 3,
+we build shields out of an integral, one
+
+33
+00:03:16.906 --> 00:03:21.775
+that produces π, and Zu
+Chongzhi's 355/113 along with it.
+
+34
+00:03:22.319 --> 00:03:28.166
+Episode 4 measures how small that integral
+is, by walking over mountain passes in
+
+35
+00:03:28.166 --> 00:03:34.013
+the complex plane. Episode 5 counts the
+prime numbers hiding in its denominators.
+
+36
+00:03:34.013 --> 00:03:40.077
+And episode 6 turns 'eventually', a word
+we'll meet at the end of this episode, into
+
+37
+00:03:40.077 --> 00:03:44.553
+'always', and asks how we can be
+sure that all of it is right.
+
+38
+00:03:45.102 --> 00:03:50.757
+You'll need some calculus, a little patience,
+and nothing else. Every symbol will be
+
+39
+00:03:50.757 --> 00:03:55.940
+introduced before we use it, every claim
+checked on actual numbers first, and
+
+40
+00:03:55.940 --> 00:04:01.460
+whenever we skip a detail, we'll say so.
+Let's begin with the simplest question of
+
+41
+00:04:01.460 --> 00:04:01.729
+all.
+
+42
+00:04:07.517 --> 00:04:12.840
+Here's a question that sounds almost too
+simple. What makes a fraction a good
+
+43
+00:04:12.840 --> 00:04:16.920
+approximation of π? The obvious
+answer: it should be close.
+
+44
+00:04:17.467 --> 00:04:27.329
+Let's test that answer. The fraction
+3141592653 over one billion misses π by less
+
+45
+00:04:27.329 --> 00:04:32.808
+than one billionth. Is
+that a great fraction?
+
+46
+00:04:33.350 --> 00:04:39.237
+Not really. It's just the decimal expansion
+of π, cut off after nine decimals. With
+
+47
+00:04:39.237 --> 00:04:45.124
+a denominator that big, you could get that
+close to any number at all. So closeness
+
+48
+00:04:45.124 --> 00:04:51.012
+alone can't be the point. We have to take
+the size of the denominator into account.
+
+49
+00:04:52.650 --> 00:04:58.853
+So let's be careful, and give things names.
+A fraction is a whole number on top, the
+
+50
+00:04:58.853 --> 00:05:04.539
+numerator, over a positive whole number
+below, the denominator. We'll write a
+
+51
+00:05:04.539 --> 00:05:10.595
+fraction as a over b, and always call the
+denominator b. Now pick one denominator,
+
+52
+00:05:10.595 --> 00:05:11.703
+say b equals 7.
+
+53
+00:05:13.250 --> 00:05:19.540
+The fractions with denominator 7 are 20
+sevenths, 21 sevenths, 22 sevenths, and so
+
+54
+00:05:19.540 --> 00:05:25.447
+on. On the number line they sit like the
+marks of a ruler, one seventh apart.
+
+55
+00:05:25.983 --> 00:05:33.528
+π sits somewhere between two marks, here
+between 21 sevenths, which is 3, and 22
+
+56
+00:05:33.528 --> 00:05:40.790
+sevenths. The best fraction with denominator
+7 is simply the nearest mark: 22
+
+57
+00:05:40.790 --> 00:05:43.431
+sevenths, only 0.00126 away.
+
+58
+00:05:43.967 --> 00:05:50.154
+Now: how far can π be from the nearest
+mark? Never more than half a gap. If π were
+
+59
+00:05:50.154 --> 00:05:56.491
+more than half a gap from one mark, it would
+be less than half a gap from the other.
+
+60
+00:05:57.633 --> 00:06:03.480
+The marks are one seventh apart, so half
+a gap is one fourteenth. And there's
+
+61
+00:06:03.480 --> 00:06:09.554
+nothing special about 7. With denominator
+b, the marks are one over b apart, and
+
+62
+00:06:09.554 --> 00:06:11.528
+half a gap is one over 2b.
+
+63
+00:06:12.067 --> 00:06:18.483
+Let's write that down, one piece at a time.
+On the left goes the distance from π to
+
+64
+00:06:18.483 --> 00:06:24.899
+the fraction a over b. We write it with two
+vertical bars, as the absolute value of
+
+65
+00:06:24.899 --> 00:06:29.846
+π minus a over b. The bars mean:
+forget the sign, keep the size.
+
+66
+00:06:30.383 --> 00:06:37.087
+On the right goes half a gap: one over 2b.
+And between them, at most. The distance
+
+67
+00:06:37.087 --> 00:06:43.055
+from π to the nearest fraction with
+denominator b is at most one over 2b.
+
+68
+00:06:44.200 --> 00:06:52.416
+Let's check it on our example. For b equals
+7, it promises a distance of at most one
+
+69
+00:06:52.416 --> 00:07:00.242
+fourteenth, about 0.0714. 22/7 actually
+misses by 0.00126: more than fifty times
+
+70
+00:07:00.242 --> 00:07:06.404
+better than promised. Keep that
+in mind; we'll come back to it.
+
+71
+00:07:06.950 --> 00:07:12.887
+Notice that the argument never used anything
+about π. It works for any number at
+
+72
+00:07:12.887 --> 00:07:18.453
+all, so let's give a general number a
+name: θ. For every number θ and every
+
+73
+00:07:18.453 --> 00:07:24.688
+denominator b, the nearest fraction is within
+one over 2b. We'll call this the ruler
+
+74
+00:07:24.688 --> 00:07:25.133
+bound.
+
+75
+00:07:26.667 --> 00:07:32.557
+The ruler bound is free: it takes no
+cleverness at all. But it teaches us something
+
+76
+00:07:32.557 --> 00:07:36.461
+important. Watch what happens
+as the denominator grows.
+
+77
+00:07:37.000 --> 00:07:44.769
+With b equals 1, the marks are the whole
+numbers, and the nearest one is 3, about
+
+78
+00:07:44.769 --> 00:07:52.635
+0.14 away. With b equals 7, π almost lands
+on a mark, as we saw. And with b equals
+
+79
+00:07:52.635 --> 00:07:57.335
+8, it's worse again: 25
+eighths misses by 0.0165.
+
+80
+00:07:57.883 --> 00:08:03.502
+So two things happen at once. The distance
+to the nearest mark jumps around:
+
+81
+00:08:03.502 --> 00:08:09.417
+sometimes tiny, sometimes not. But the
+half-gap only shrinks, steadily, like one
+
+82
+00:08:09.417 --> 00:08:13.631
+over 2b. The guarantee gets
+better and better as b grows.
+
+83
+00:08:15.867 --> 00:08:21.488
+That explains our fraction from the start.
+A denominator of one billion is a ruler
+
+84
+00:08:21.488 --> 00:08:27.178
+with a billion marks between each whole
+number and the next. Every number lies less
+
+85
+00:08:27.178 --> 00:08:32.526
+than a billionth above one of these marks:
+just cut off its decimals after the
+
+86
+00:08:32.526 --> 00:08:37.393
+ninth. That's all our fraction is.
+Nothing special about π: it's cheap.
+
+87
+00:08:38.869 --> 00:08:44.938
+In fact, every cut-off decimal is a mark
+on a ruler. One decimal uses tenths, two
+
+88
+00:08:44.938 --> 00:08:50.931
+decimals use hundredths, three use
+thousandths, and so on. Cutting off picks the
+
+89
+00:08:50.931 --> 00:08:56.925
+mark just below π, so the error is always
+less than one whole gap: less than one
+
+90
+00:08:56.925 --> 00:08:57.449
+over b.
+
+91
+00:08:57.988 --> 00:09:03.888
+Each extra digit in the denominator buys
+about one more correct decimal. You get
+
+92
+00:09:03.888 --> 00:09:05.142
+what you pay for.
+
+93
+00:09:06.588 --> 00:09:12.294
+So here's a fair way to judge a fraction.
+Don't just ask how close it is. Ask how
+
+94
+00:09:12.294 --> 00:09:17.930
+its closeness compares with what its ruler
+guarantees anyway: fix b, and ask how
+
+95
+00:09:17.930 --> 00:09:21.452
+much better than the ruler
+the best fraction does.
+
+96
+00:09:22.788 --> 00:09:28.966
+Here are the distances of the nearest
+fractions for every b from 1 to 20, drawn as
+
+97
+00:09:28.966 --> 00:09:34.842
+bars, with the ruler bound, one over 2b,
+as a curve. Every bar stays under the
+
+98
+00:09:34.842 --> 00:09:41.020
+curve, as promised, and most reach at least
+a quarter of the way up. But at 7, and
+
+99
+00:09:41.020 --> 00:09:43.808
+again at 14, the bar almost vanishes.
+
+100
+00:09:44.355 --> 00:09:50.971
+At 14, the nearest fraction is 44 fourteenths,
+which is just 22 sevenths again. So
+
+101
+00:09:50.971 --> 00:09:57.505
+22/7 beats its ruler by a wide margin. The
+ruler alone guarantees every number an
+
+102
+00:09:57.505 --> 00:10:03.878
+error of at most one over 2b: roughly,
+one over b to the power 1. Remember that
+
+103
+00:10:03.878 --> 00:10:08.880
+power 1: it's the first step of
+a ladder we're about to climb.
+
+104
+00:10:10.217 --> 00:10:15.859
+So, the answer to our question: a fraction
+isn't good just because it's close. It's
+
+105
+00:10:15.859 --> 00:10:21.500
+good when it's much closer than its denominator
+alone would guarantee. Next: how do
+
+106
+00:10:21.500 --> 00:10:23.200
+we measure 'much closer'?
+
+107
+00:10:29.150 --> 00:10:38.994
+So far: closeness alone means little, because
+a finer ruler makes it cheap. Now take
+
+108
+00:10:38.994 --> 00:10:48.370
+our two famous fractions. 22/7 misses π
+by about 0.00126. 355/113 is almost five
+
+109
+00:10:48.370 --> 00:10:55.050
+thousand times closer. So is
+355/113 the better fraction?
+
+110
+00:10:55.600 --> 00:11:02.813
+It's closer, but it also uses a much finer
+ruler: marks one over 113 apart, instead
+
+111
+00:11:02.813 --> 00:11:09.852
+of one seventh. And we've just learned
+that finer rulers make closeness cheap. So
+
+112
+00:11:09.852 --> 00:11:12.807
+how would you compare them fairly?
+
+113
+00:11:13.350 --> 00:11:19.601
+Here's a first idea. Measure each error in
+units of its own ruler's gap. The gap is
+
+114
+00:11:19.601 --> 00:11:25.927
+one over b, so the error in gaps is b times
+the error. And the ruler bound says this
+
+115
+00:11:25.927 --> 00:11:31.425
+is never more than one half: the nearest
+mark is at most half a gap away.
+
+116
+00:11:31.967 --> 00:11:39.222
+So stretch both rulers until a gap is
+equally wide, and zoom in. On the ruler of
+
+117
+00:11:39.222 --> 00:11:46.295
+sevenths, π sits less than a hundredth
+of a gap from 22/7. On the finer ruler,
+
+118
+00:11:46.295 --> 00:11:51.465
+355/113 is about three
+hundred-thousandths of a gap away.
+
+119
+00:11:51.1000 --> 00:11:58.212
+Now let's do this for every denominator
+at once. Going right: b, from 1 to 200.
+
+120
+00:11:58.212 --> 00:12:03.873
+Going up: b times the error of the
+nearest fraction, from 0 to one half.
+
+121
+00:12:04.417 --> 00:12:12.946
+Most denominators land somewhere between 0
+and one half, scattered up and down, just
+
+122
+00:12:12.946 --> 00:12:21.373
+as the ruler allows. But a few plunge towards
+zero: 7, and its double, 14, which is
+
+123
+00:12:21.373 --> 00:12:29.800
+22/7 again; then a whole cluster from 99
+to 127. Zoom in, and the deepest by far is
+
+124
+00:12:29.800 --> 00:12:31.628
+113, with 355/113.
+
+125
+00:12:32.167 --> 00:12:39.451
+Notice that the dots line up in slanted
+rows. Moving 7 to the right adds 7π, almost
+
+126
+00:12:39.451 --> 00:12:46.647
+exactly 22, so b times the error barely
+changes: denominators 7 apart share a row.
+
+127
+00:12:46.647 --> 00:12:53.580
+The row that starts at 1 dives all the
+way down, in sixteen steps of 7, to 113.
+
+128
+00:12:54.117 --> 00:13:00.550
+And the best dips get deeper as b grows.
+Out at denominator 33102, a fraction sits
+
+129
+00:13:00.550 --> 00:13:07.061
+about two hundred-thousandths of a gap from
+π, deeper still. Later in this episode,
+
+130
+00:13:07.061 --> 00:13:13.651
+we'll prove that for every irrational number
+the dips go on forever, and get as deep
+
+131
+00:13:13.651 --> 00:13:14.593
+as you like.
+
+132
+00:13:15.133 --> 00:13:21.013
+That's the trouble with this yardstick.
+Multiplying by b once is too gentle: the
+
+133
+00:13:21.013 --> 00:13:27.040
+really good fractions all sink towards zero
+and pile up at the bottom. So multiply
+
+134
+00:13:27.040 --> 00:13:33.140
+by b twice, or three times. Asking whether
+b squared times the error stays small is
+
+135
+00:13:33.140 --> 00:13:39.167
+the same as comparing the error with one
+over b squared. Powers of b are the steps
+
+136
+00:13:39.167 --> 00:13:40.196
+of our ladder.
+
+137
+00:13:40.733 --> 00:13:47.502
+Think of the denominator as what a fraction
+costs. Then the fair question is how
+
+138
+00:13:47.502 --> 00:13:54.187
+close it gets, measured in powers of its
+cost. Take 22/7, which costs 7. Is its
+
+139
+00:13:54.187 --> 00:14:01.210
+error smaller than one over 7? Yes. Than
+one over 7 squared? Yes. One over 7 cubed?
+
+140
+00:14:01.210 --> 00:14:08.317
+Still yes. One over 7 to the fourth? No. In
+fact, the error of 22/7 is one over 7 to
+
+141
+00:14:08.317 --> 00:14:15.256
+the power of about 3.43. Keep an eye on
+this number: numbers like it are what this
+
+142
+00:14:15.256 --> 00:14:17.117
+whole series is about.
+
+143
+00:14:17.667 --> 00:14:26.577
+355/113 is far closer to π, but it costs
+113, and its steps shrink much faster, 113
+
+144
+00:14:26.577 --> 00:14:35.595
+times each. It climbs to about 3.20, a little
+lower than 22/7. And the fraction with
+
+145
+00:14:35.595 --> 00:14:44.612
+denominator 33102 climbs to just over 2.
+Measured against what they cost, the oldest
+
+146
+00:14:44.612 --> 00:14:49.229
+of the three, 22/7, is
+the most impressive!
+
+147
+00:14:49.767 --> 00:14:57.034
+To see all fractions at once, we need a
+better picture. Let's build it with four of
+
+148
+00:14:57.034 --> 00:15:04.038
+them: 3, 22/7, 355/113, and the decimal
+3.14159. Their errors range from about a
+
+149
+00:15:04.038 --> 00:15:10.955
+tenth down to less than a millionth. On
+an ordinary axis, all but the first are
+
+150
+00:15:10.955 --> 00:15:18.135
+squashed onto zero. So instead of the error
+itself, let's plot where it starts: in
+
+151
+00:15:18.135 --> 00:15:22.425
+which decimal place its
+first nonzero digit sits.
+
+152
+00:15:22.967 --> 00:15:29.570
+The tool for this is the logarithm in base
+10: the power you must raise 10 to, to
+
+153
+00:15:29.570 --> 00:15:36.336
+get the number. One thousandth is 10 to the
+minus 3, so its log is minus 3. Now put
+
+154
+00:15:36.336 --> 00:15:42.939
+our axis on a log scale. It's the same
+axis, in the same order, just stretched at
+
+155
+00:15:42.939 --> 00:15:49.705
+the bottom: every factor of 10 gets the
+same room, and the three errors piled up at
+
+156
+00:15:49.705 --> 00:15:56.227
+zero spread out. Their logs are negative,
+and the smallest errors sit lowest. So
+
+157
+00:15:56.227 --> 00:16:02.748
+flip the axis over, and take minus the
+log: now one thousandth sits at 3, and up
+
+158
+00:16:02.748 --> 00:16:09.596
+means a smaller error. 0.00126 is a bit
+bigger than one thousandth, so minus its log
+
+159
+00:16:09.596 --> 00:16:12.205
+is a bit less than 3: about 2.9.
+
+160
+00:16:12.750 --> 00:16:18.762
+So minus the log of the error says in which
+decimal place the error starts. That's
+
+161
+00:16:18.762 --> 00:16:24.773
+roughly how many decimals the fraction gets
+right, give or take one: 22/7 gets two
+
+162
+00:16:24.773 --> 00:16:28.219
+right, and its error
+starts in the third place.
+
+163
+00:16:28.767 --> 00:16:36.763
+For the denominator, we take the log of b
+itself, and move each dot to the right by
+
+164
+00:16:36.763 --> 00:16:44.856
+that much. 3 is 3 over 1, and the log of 1
+is 0, so it stays on the axis. The log of
+
+165
+00:16:44.856 --> 00:16:52.081
+7 is about 0.85, and the log of 113
+about 2.05. And the decimal 3.14159 has
+
+166
+00:16:52.081 --> 00:16:59.885
+denominator 100000, a 1 with five zeros:
+its log is exactly 5. That's roughly the
+
+167
+00:16:59.885 --> 00:17:04.317
+number of digits of b,
+again give or take one.
+
+168
+00:17:04.867 --> 00:17:11.752
+So here's our new picture. Going right: the
+log of b, roughly its number of digits.
+
+169
+00:17:11.752 --> 00:17:18.638
+The further right, the more a fraction
+costs. Going up: minus the log of the error,
+
+170
+00:17:18.638 --> 00:17:25.026
+roughly the number of correct decimals.
+Up means better. So 355/113 beats our
+
+171
+00:17:25.026 --> 00:17:29.921
+decimal both ways: it's closer
+to π, and it costs far less.
+
+172
+00:17:30.467 --> 00:17:37.742
+In this picture, every power of b becomes
+a straight line through the corner, where
+
+173
+00:17:37.742 --> 00:17:44.842
+b is 1 and the error is 1. If the error
+were exactly one over b squared, it would
+
+174
+00:17:44.842 --> 00:17:52.205
+have twice as many correct decimals as b
+has digits: slope 2. One over b is the line
+
+175
+00:17:52.205 --> 00:17:59.130
+with slope 1. One over b cubed: slope 3.
+One over b to the fourth: slope 4. Our
+
+176
+00:17:59.130 --> 00:18:06.055
+decimal sits just above slope 1, while
+22/7 and 355/113 both sit above slope 3.
+
+177
+00:18:06.600 --> 00:18:13.677
+Now the dots: for every denominator from
+2 up to 1000, its nearest fraction. Their
+
+178
+00:18:13.677 --> 00:18:20.755
+logs go up to 3, so let's zoom in. We leave
+out the ones that cancel down, like 44
+
+179
+00:18:20.755 --> 00:18:25.415
+over 14, which is just 22/7
+again. Where do they fall?
+
+180
+00:18:25.950 --> 00:18:32.177
+First, the dashed line just above the line
+of slope 1: that's the ruler bound, one
+
+181
+00:18:32.177 --> 00:18:38.023
+over 2b. It's parallel to the line of
+one over b, but it doesn't start at the
+
+182
+00:18:38.023 --> 00:18:44.326
+corner: at b equals 1 it allows an error
+of one half, so it starts a little higher,
+
+183
+00:18:44.326 --> 00:18:49.793
+at the log of 2, about 0.3. Every
+single dot lies above it, as promised.
+
+184
+00:18:50.333 --> 00:18:58.701
+Almost all the dots sit between the lines
+of slope 1 and slope 2. Only four rise
+
+185
+00:18:58.701 --> 00:19:04.976
+above slope 2, and only two
+above slope 3: 22/7 and 355/113.
+
+186
+00:19:05.517 --> 00:19:12.293
+So here's the fair comparison, for all
+fractions at once: what counts is how steep a
+
+187
+00:19:12.293 --> 00:19:18.988
+line a fraction can beat. Both famous
+fractions beat slope 3. And look closely: the
+
+188
+00:19:18.988 --> 00:19:25.684
+line from the corner to 22/7 is a bit steeper
+than the one to 355/113, just as 22/7
+
+189
+00:19:25.684 --> 00:19:32.137
+climbed higher on its ladder. In the next
+part, we'll see that the slope of that
+
+190
+00:19:32.137 --> 00:19:36.494
+line and the height on the
+ladder are the same number.
+
+191
+00:19:42.333 --> 00:19:48.973
+Let's turn steepness into a number. Take
+22/7 again: its dot lies between the lines
+
+192
+00:19:48.973 --> 00:19:55.453
+of one over b cubed and one over b to the
+fourth, just as on its ladder. So which
+
+193
+00:19:55.453 --> 00:19:58.093
+power of 7 is its error, exactly?
+
+194
+00:19:58.633 --> 00:20:06.546
+Powers in between work just the same: the
+line of slope 3.5 is the line of one over
+
+195
+00:20:06.546 --> 00:20:14.364
+b to the 3.5. So turn a line from slope 3
+until it hits the dot: that happens at a
+
+196
+00:20:14.364 --> 00:20:22.277
+slope of about 3.43, the height 22/7 reached
+on its ladder. So the error of 22/7 is
+
+197
+00:20:22.277 --> 00:20:24.756
+about 7 to the minus 3.43.
+
+198
+00:20:25.300 --> 00:20:32.329
+That exponent, about 3.43, is the score of
+22/7. In general, the score of a fraction
+
+199
+00:20:32.329 --> 00:20:39.190
+is the power of its denominator that matches
+its error: the error is one over b to
+
+200
+00:20:39.190 --> 00:20:45.633
+the power score. The distance from π to
+a over b equals b to the minus score.
+
+201
+00:20:46.500 --> 00:20:52.775
+To compute it, take the logarithm of both
+sides; a logarithm turns a power into a
+
+202
+00:20:52.775 --> 00:20:59.049
+product. The left side becomes the log of
+the error. The right side becomes minus
+
+203
+00:20:59.049 --> 00:21:05.556
+the score, times the log of b. Solve for
+the score: it's minus the log of the error,
+
+204
+00:21:05.556 --> 00:21:07.415
+divided by the log of b.
+
+205
+00:21:07.950 --> 00:21:13.891
+Any base of logarithm gives the same score:
+switching the base multiplies top and
+
+206
+00:21:13.891 --> 00:21:19.978
+bottom by the same number. With base 10,
+the formula reads like a sentence. The top
+
+207
+00:21:19.978 --> 00:21:25.698
+is roughly the number of correct decimals.
+The bottom is roughly the number of
+
+208
+00:21:25.698 --> 00:21:26.578
+digits of b.
+
+209
+00:21:27.117 --> 00:21:32.826
+So, for large denominators, the score is
+roughly: correct decimals per digit of the
+
+210
+00:21:32.826 --> 00:21:38.536
+denominator. And it's exactly the steepness
+from before: the slope of the line from
+
+211
+00:21:38.536 --> 00:21:40.806
+the corner to the fraction's dot.
+
+212
+00:21:41.350 --> 00:21:47.634
+Let's score some fractions by their slopes.
+The cut-off decimals all sit just above
+
+213
+00:21:47.634 --> 00:21:53.540
+the line of slope 1: our billion fraction
+scores about 1.03. About one correct
+
+214
+00:21:53.540 --> 00:21:59.824
+decimal per digit: you get what you pay
+for. Cut-off decimals always score at least
+
+215
+00:21:59.824 --> 00:22:03.383
+1, because their error
+is less than one over b.
+
+216
+00:22:03.917 --> 00:22:12.457
+Our two famous fractions sit far above,
+at the heights they reached on their
+
+217
+00:22:12.457 --> 00:22:21.784
+ladders: 22/7 scores about 3.43, and 355/113
+about 3.20. And 333 over 106 sits just
+
+218
+00:22:21.784 --> 00:22:25.493
+above slope 2: it scores about 2.
+
+219
+00:22:26.033 --> 00:22:33.276
+Notice that counting whole digits can't
+see the difference. 22/7 gets 2 decimals
+
+220
+00:22:33.276 --> 00:22:40.608
+right with 1 digit, 355/113 gets 6 with
+3: counted that way, both sit on slope 2.
+
+221
+00:22:40.608 --> 00:22:48.031
+The logarithms measure finer than whole
+digits: they lift both dots above slope 3,
+
+222
+00:22:48.031 --> 00:22:52.105
+and the line to 22/7
+comes out a bit steeper.
+
+223
+00:22:52.650 --> 00:22:59.451
+And the ruler bound, in this language? The
+nearest fraction is within one over 2b:
+
+224
+00:22:59.451 --> 00:23:06.170
+half a gap, half of one over b. Take logs:
+minus the log of the error is at least
+
+225
+00:23:06.170 --> 00:23:13.054
+log b plus log 2. Divide by log b: the score
+is at least 1 plus log 2 over log b. A
+
+226
+00:23:13.054 --> 00:23:14.962
+little above 1, always.
+
+227
+00:23:15.500 --> 00:23:21.670
+Now let's redraw our picture with the score
+itself going up. The digits of b still
+
+228
+00:23:21.670 --> 00:23:27.766
+go right. Watch the slanted lines: each
+one turns into a horizontal line. Slope 1
+
+229
+00:23:27.766 --> 00:23:34.011
+becomes height 1, slope 2 height 2, slope
+3 height 3. And the ruler line bends into
+
+230
+00:23:34.011 --> 00:23:36.194
+a curve that sinks towards 1.
+
+231
+00:23:36.733 --> 00:23:44.780
+This is the score plot, and it will come
+back in later episodes. Here are the same
+
+232
+00:23:44.780 --> 00:23:52.729
+fractions, all denominators up to 1000.
+Most scores lie between 1 and 2, and only
+
+233
+00:23:52.729 --> 00:23:55.968
+22/7 and 355/113 climb far above.
+
+234
+00:23:56.517 --> 00:24:02.357
+What happens farther out? Plotting every
+denominator becomes hopeless, so let's keep
+
+235
+00:24:02.357 --> 00:24:08.058
+only the most important fractions, called
+the convergents of π. Each one is closer
+
+236
+00:24:08.058 --> 00:24:13.481
+to π than every fraction with a smaller
+denominator. Where they come from, and
+
+237
+00:24:13.481 --> 00:24:17.444
+exactly which fractions they
+are, we'll see in episode 6.
+
+238
+00:24:17.983 --> 00:24:23.829
+Here they are, all the way out to denominators
+with 1000 digits. After the first
+
+239
+00:24:23.829 --> 00:24:29.893
+few, they hug the height 2: a little above,
+then a little more, then back down, but
+
+240
+00:24:29.893 --> 00:24:34.424
+never far. Beyond three digits,
+none of them scores above 2.2.
+
+241
+00:24:34.967 --> 00:24:42.069
+One warning before we go on. Small
+denominators can score high by accident. The
+
+242
+00:24:42.069 --> 00:24:49.532
+nearest fraction with denominator 2 is six
+halves: just 3 in disguise, which is why
+
+243
+00:24:49.532 --> 00:24:57.084
+it wasn't among our dots. It misses π by
+0.14, a terrible approximation. But 2 is so
+
+244
+00:24:57.084 --> 00:25:02.658
+small that 0.14 is about 2 to
+the minus 2.82: a score of 2.82!
+
+245
+00:25:03.200 --> 00:25:09.158
+And denominator 1 has no score at all:
+the log of 1 is 0, and we can't divide by
+
+246
+00:25:09.158 --> 00:25:15.265
+zero. So a single score, especially for a
+small denominator, tells us very little.
+
+247
+00:25:15.265 --> 00:25:21.223
+What matters is the long run: which heights
+keep being reached, again and again,
+
+248
+00:25:21.223 --> 00:25:21.819
+forever?
+
+249
+00:25:22.583 --> 00:25:28.136
+That question has two sides. Is there a
+height that the scores keep climbing above,
+
+250
+00:25:28.136 --> 00:25:33.756
+again and again, forever, even though most
+of them stay below it? Call that a floor.
+
+251
+00:25:33.756 --> 00:25:39.175
+And is there a height that they climb above
+only finitely often? A ceiling? Let's
+
+252
+00:25:39.175 --> 00:25:40.580
+start with the floor.
+
+253
+00:25:46.417 --> 00:25:51.959
+To find the floor, let's start at the
+opposite extreme. What if the target isn't
+
+254
+00:25:51.959 --> 00:25:57.293
+irrational at all, but a fraction itself?
+Say, one third. How close can other
+
+255
+00:25:57.293 --> 00:25:59.164
+fractions get to one third?
+
+256
+00:25:59.700 --> 00:26:05.870
+Let's try, and measure each distance in
+gaps of its own ruler. With denominator 2,
+
+257
+00:26:05.870 --> 00:26:11.890
+the nearest is one half: a third of a gap
+away. With 3, the nearest is one third
+
+258
+00:26:11.890 --> 00:26:18.061
+itself, but that's the target, so it doesn't
+count. With 4, 5 and 7: again a third
+
+259
+00:26:18.061 --> 00:26:18.738
+of a gap.
+
+260
+00:26:19.283 --> 00:26:25.045
+Do you see a pattern? Split every gap
+into thirds: one third always lands on a
+
+261
+00:26:25.045 --> 00:26:31.103
+split, so it's never closer than a third
+of a gap to another mark. That's one over
+
+262
+00:26:31.103 --> 00:26:31.694
+3b. Why?
+
+263
+00:26:32.283 --> 00:26:39.562
+Let's find out, with a general rational
+target: p over q, where p and q are whole
+
+264
+00:26:39.562 --> 00:26:47.110
+numbers. Take any other fraction a over b,
+and subtract. Over the common denominator
+
+265
+00:26:47.110 --> 00:26:52.501
+q b: a over b minus p over q
+equals q a minus p b, over q b.
+
+266
+00:26:53.050 --> 00:26:58.861
+Now look at the top: q a minus p b. Whole
+numbers times whole numbers, subtracted:
+
+267
+00:26:58.861 --> 00:27:04.672
+that's a whole number. And it isn't zero,
+because the two fractions are different.
+
+268
+00:27:04.672 --> 00:27:08.287
+If the top were zero, the
+fractions would be equal.
+
+269
+00:27:08.833 --> 00:27:16.432
+And now the key fact, so simple it's almost
+embarrassing. A whole number that isn't
+
+270
+00:27:16.432 --> 00:27:23.940
+zero is at least 1 in size. It can be 1,
+or minus 1, or 7, or minus 300, but never
+
+271
+00:27:23.940 --> 00:27:31.264
+0.4, never 0.001. There's nothing in
+between. Whole numbers like these, negative
+
+272
+00:27:31.264 --> 00:27:34.469
+ones included, are called integers.
+
+273
+00:27:35.017 --> 00:27:42.301
+So the top has size at least 1, and the
+distance between the two fractions is at
+
+274
+00:27:42.301 --> 00:27:49.677
+least one over q b. For the target one
+third, q is 3, so the distance is at least
+
+275
+00:27:49.677 --> 00:27:57.326
+one over 3b: exactly the pattern we saw.
+And a target like 355/113 keeps every other
+
+276
+00:27:57.326 --> 00:28:00.786
+fraction at least one over 113 b away.
+
+277
+00:28:02.133 --> 00:28:08.178
+Here's what that does to scores. Take the
+target 22/7, a fraction like any other,
+
+278
+00:28:08.178 --> 00:28:13.998
+and score its nearest other fractions,
+for every denominator up to 1000. Their
+
+279
+00:28:13.998 --> 00:28:20.192
+scores sink towards 1, the bottom of the
+scale. A rational number keeps every other
+
+280
+00:28:20.192 --> 00:28:22.058
+fraction at arm's length.
+
+281
+00:28:22.600 --> 00:28:28.709
+Remember this trick: a nonzero whole number
+is at least 1. Let's call it the integer
+
+282
+00:28:28.709 --> 00:28:34.817
+principle. It looks like nothing. But the
+entire proof we're going to build, all six
+
+283
+00:28:34.817 --> 00:28:38.889
+episodes of it, is this one
+trick, played very cleverly.
+
+284
+00:28:39.433 --> 00:28:45.697
+Now compare with π. Most of its dots sink
+towards 1 as well, but not all of them:
+
+285
+00:28:45.697 --> 00:28:51.960
+some keep popping up above 2. Is that
+special to π? No. Irrational numbers always
+
+286
+00:28:51.960 --> 00:28:57.991
+let fractions come closer. In 1842,
+Dirichlet proved that for every irrational
+
+287
+00:28:57.991 --> 00:29:03.945
+number θ, there are infinitely many
+fractions closer than one over b squared.
+
+288
+00:29:04.483 --> 00:29:09.939
+In score language: every irrational number
+has infinitely many scores above 2.
+
+289
+00:29:09.939 --> 00:29:15.745
+That's a floor: a height the scores climb
+above again and again, forever. The proof
+
+290
+00:29:15.745 --> 00:29:21.550
+is one of the most charming in mathematics,
+and it takes just a few lines. Let's do
+
+291
+00:29:21.550 --> 00:29:22.250
+it with π.
+
+292
+00:29:22.783 --> 00:29:30.096
+First, one piece of notation. The fractional
+part of a number is what's left when
+
+293
+00:29:30.096 --> 00:29:37.590
+you remove its whole-number part. π is
+3.14159 and so on, so its fractional part is
+
+294
+00:29:37.590 --> 00:29:43.729
+0.14159 and so on. We write the
+fractional part with curly brackets.
+
+295
+00:29:44.267 --> 00:29:51.667
+Now take nine multiples of π: 0 times π,
+1 times π, 2 times π, and so on, up to 8
+
+296
+00:29:51.667 --> 00:29:57.515
+times π. Mark their fractional
+parts on the stretch from 0 to 1.
+
+297
+00:29:59.567 --> 00:30:06.198
+Now cut the stretch into 8 boxes, each one
+eighth wide. Here's the question: must
+
+298
+00:30:06.198 --> 00:30:12.665
+two of the nine points land in the same
+box? Yes! If every box held at most one
+
+299
+00:30:12.665 --> 00:30:18.395
+point, the eight boxes could hold
+only eight points. But we have nine.
+
+300
+00:30:18.983 --> 00:30:24.888
+That's the pigeonhole principle: put nine
+pigeons into eight holes, and some hole
+
+301
+00:30:24.888 --> 00:30:30.866
+gets at least two. Here, the crowded box
+is the second one, from one eighth to two
+
+302
+00:30:30.866 --> 00:30:35.021
+eighths. It holds the points
+for 1 times π and 8 times π.
+
+303
+00:30:35.567 --> 00:30:42.517
+Two points in one box are less than one
+eighth apart. So the fractional parts of 8π
+
+304
+00:30:42.517 --> 00:30:49.217
+and of π differ by less than one eighth.
+Now subtract the numbers themselves: 8π
+
+305
+00:30:49.217 --> 00:30:56.000
+minus π is 7π. The whole-number parts, 25
+and 3, differ by 22, and the fractional
+
+306
+00:30:56.000 --> 00:30:57.675
+parts almost cancel.
+
+307
+00:30:58.217 --> 00:31:07.944
+So 7π is within one eighth of the whole
+number 22. In fact, 7π is 21.99 and so on:
+
+308
+00:31:07.944 --> 00:31:17.670
+very close indeed. Now divide by 7. One
+eighth, divided by 7, is one over 56: so π
+
+309
+00:31:17.670 --> 00:31:21.229
+is within one over 56 of 22/7.
+
+310
+00:31:21.767 --> 00:31:28.672
+And one over 56 is smaller than one over
+49, which is one over 7 squared. So 22/7
+
+311
+00:31:28.672 --> 00:31:35.663
+beats one over b squared. The pigeonhole
+principle, knowing nothing about π beyond
+
+312
+00:31:35.663 --> 00:31:40.864
+nine fractional parts, has
+rediscovered Archimedes' fraction!
+
+313
+00:31:43.400 --> 00:31:50.184
+Now let's do the same for any irrational
+number θ, and any number of boxes, N. Take
+
+314
+00:31:50.184 --> 00:31:56.804
+the N plus 1 multiples, from 0 times θ up
+to N times θ, and mark their fractional
+
+315
+00:31:56.804 --> 00:32:03.669
+parts. With N boxes of width one over N,
+two of the points must share a box: say the
+
+316
+00:32:03.669 --> 00:32:08.328
+points for k times θ and j
+times θ, with k bigger than j.
+
+317
+00:32:08.872 --> 00:32:15.589
+Their fractional parts are less than one
+over N apart. Call the difference of the
+
+318
+00:32:15.589 --> 00:32:22.389
+multipliers b: b is k minus j, a whole
+number from 1 to N. In our example, 8 minus
+
+319
+00:32:22.389 --> 00:32:23.550
+1, which is 7.
+
+320
+00:32:24.095 --> 00:32:30.214
+Then b times θ is within one over N of
+a whole number: the difference of the
+
+321
+00:32:30.214 --> 00:32:36.735
+whole-number parts, just like 25 minus 3
+was 22. Call that integer a. Measured in
+
+322
+00:32:36.735 --> 00:32:41.967
+gaps of the ruler, the error of a
+over b is less than one over N.
+
+323
+00:32:42.505 --> 00:32:49.307
+Divide by b: θ is within one over b N of
+a over b. And since b is at most N, one
+
+324
+00:32:49.307 --> 00:32:56.110
+over b N is at most one over b squared.
+That's a fraction closer than one over b
+
+325
+00:32:56.110 --> 00:32:59.086
+squared, for any irrational number.
+
+326
+00:32:59.627 --> 00:33:05.646
+Why infinitely many? Because θ is irrational,
+no fraction hits it exactly: every
+
+327
+00:33:05.646 --> 00:33:11.892
+fraction found so far has some error, however
+small. So take so many boxes that one
+
+328
+00:33:11.892 --> 00:33:17.760
+over N is smaller than all those errors.
+The argument then delivers a fraction
+
+329
+00:33:17.760 --> 00:33:24.081
+closer than one over N, so it must be a new
+one. More boxes, deeper dips: as deep as
+
+330
+00:33:24.081 --> 00:33:24.683
+we like.
+
+331
+00:33:26.029 --> 00:33:33.678
+So the fractions never run out. Every
+irrational number has infinitely many
+
+332
+00:33:33.678 --> 00:33:42.041
+fractions that score above 2. For π we've
+met some of them already: 22/7, 333 over
+
+333
+00:33:42.041 --> 00:33:49.894
+106, 355/113, and the convergents that
+hug the height 2. That's the floor: 2.
+
+334
+00:33:50.429 --> 00:33:56.440
+So here's where we stand. Rational numbers:
+the scores of other fractions sink to 1.
+
+335
+00:33:56.440 --> 00:34:02.236
+Irrational numbers: scores above 2, again
+and again, forever. But how much higher
+
+336
+00:34:02.236 --> 00:34:06.100
+can the scores keep going?
+For that, we need ceilings.
+
+337
+00:34:11.683 --> 00:34:16.790
+Let's draw a ceiling. On the score plot,
+put a horizontal dashed line at some
+
+338
+00:34:16.790 --> 00:34:21.830
+height, and call that height ν. A fraction
+whose score is above ν breaks the
+
+339
+00:34:21.830 --> 00:34:22.361
+ceiling.
+
+340
+00:34:22.900 --> 00:34:29.674
+Without logarithms: a score above ν means
+an error smaller than b to the minus ν.
+
+341
+00:34:29.674 --> 00:34:34.859
+The distance from θ to a over b
+is less than b to the minus ν.
+
+342
+00:34:35.400 --> 00:34:43.151
+For π, put the ceiling at 3. Of all the
+fractions in our picture, only two break it:
+
+343
+00:34:43.151 --> 00:34:50.718
+22/7 and 355/113. Lower it to 2, and
+Dirichlet says that infinitely many break it.
+
+344
+00:34:50.718 --> 00:34:56.624
+In fact, every ceiling at 2 or
+below is broken infinitely often.
+
+345
+00:34:58.067 --> 00:35:04.040
+So there are two kinds of ceilings. Some
+are broken again and again, forever. Others
+
+346
+00:35:04.040 --> 00:35:09.871
+are broken only finitely often: beyond some
+denominator, no fraction pokes through
+
+347
+00:35:09.871 --> 00:35:13.142
+again. We say such a
+ceiling eventually holds.
+
+348
+00:35:13.683 --> 00:35:19.237
+Raising a ceiling only makes it harder
+to break: a fraction that breaks a high
+
+349
+00:35:19.237 --> 00:35:25.217
+ceiling breaks every lower one too. So once
+a ceiling eventually holds, every higher
+
+350
+00:35:25.217 --> 00:35:31.055
+one eventually holds as well. The irrationality
+exponent μ is the height where one
+
+351
+00:35:31.055 --> 00:35:36.893
+kind turns into the other: every ceiling
+below μ is broken infinitely often; every
+
+352
+00:35:36.893 --> 00:35:39.243
+ceiling above μ eventually holds.
+
+353
+00:35:39.783 --> 00:35:45.168
+Exactly at μ, it can go either way. By
+Dirichlet, μ is at least 2 for every
+
+354
+00:35:45.168 --> 00:35:50.983
+irrational number. A rational number is a
+special case: the target itself and its
+
+355
+00:35:50.983 --> 00:35:56.798
+copies, like 2 over 6 for one third, break
+every ceiling. That's why the official
+
+356
+00:35:56.798 --> 00:36:02.828
+definition is made for irrational numbers.
+Leave the copies out, and the scores sink
+
+357
+00:36:02.828 --> 00:36:05.628
+to 1: in that sense, its exponent is 1.
+
+358
+00:36:06.967 --> 00:36:14.643
+Let's meet some famous numbers. The golden
+ratio, φ, is 1 plus √5, over 2: 1.618 and
+
+359
+00:36:14.643 --> 00:36:22.137
+so on. Its best fractions are ratios of
+Fibonacci numbers, each the sum of the two
+
+360
+00:36:22.137 --> 00:36:29.723
+before: 3 over 2, 5 over 3, 8 over 5, 13
+over 8. Their scores start high, then sink
+
+361
+00:36:29.723 --> 00:36:30.637
+towards 2.
+
+362
+00:36:31.180 --> 00:36:37.318
+Every ceiling above 2 eventually holds, a
+classical fact we won't prove here, so the
+
+363
+00:36:37.318 --> 00:36:43.164
+golden ratio has exponent exactly 2. In
+a precise sense, no irrational number is
+
+364
+00:36:43.164 --> 00:36:46.379
+harder to approximate
+than the golden ratio.
+
+365
+00:36:48.413 --> 00:36:54.946
+At the other extreme is Liouville's number.
+It has a 1 in the decimal places 1, 2,
+
+366
+00:36:54.946 --> 00:37:01.558
+6, 24, 120, and so on, each place the one
+before times the next whole number, and 0
+
+367
+00:37:01.558 --> 00:37:08.250
+everywhere else. Cut it off just after one
+of its ones: that gives a fraction over a
+
+368
+00:37:08.250 --> 00:37:13.269
+power of 10, and right after the
+cut comes a huge run of zeros.
+
+369
+00:37:13.879 --> 00:37:20.285
+Those runs make the scores explode: just
+under 2, then just under 3, and on without
+
+370
+00:37:20.285 --> 00:37:26.460
+bound. Every ceiling is broken infinitely
+often: Liouville's number has exponent
+
+371
+00:37:26.460 --> 00:37:27.155
+infinity.
+
+372
+00:37:29.195 --> 00:37:35.331
+Most numbers are nowhere near that extreme.
+Khinchin showed that almost every number
+
+373
+00:37:35.331 --> 00:37:41.466
+has exponent exactly 2: pick a number at
+random, and with probability 1 its exponent
+
+374
+00:37:41.466 --> 00:37:43.438
+is 2. So does the number e.
+
+375
+00:37:43.979 --> 00:37:50.175
+And so does every irrational algebraic
+number, a solution of a polynomial equation
+
+376
+00:37:50.175 --> 00:37:56.295
+with whole-number coefficients, like the
+cube root of 2. That's Roth's theorem of
+
+377
+00:37:56.295 --> 00:37:59.317
+1955, which earned him the Fields Medal.
+
+378
+00:38:00.759 --> 00:38:07.686
+Now, a puzzle. Why 'eventually holds',
+and not simply 'holds'? Why not ask for a
+
+379
+00:38:07.686 --> 00:38:14.786
+ceiling that no fraction ever breaks? Look
+at denominator 1. Without logarithms, b
+
+380
+00:38:14.786 --> 00:38:22.059
+to the minus ν is 1, whatever ν is. And π
+is only 0.14 away from the whole number 3.
+
+381
+00:38:22.593 --> 00:38:28.867
+So the fraction 3 over 1 breaks every
+ceiling, however high! And small denominators
+
+382
+00:38:28.867 --> 00:38:34.914
+can score high by accident, like six halves
+with its 2.82. A sensible definition
+
+383
+00:38:34.914 --> 00:38:40.357
+must forgive finitely many fractions,
+and that's what 'eventually' does.
+
+384
+00:38:40.906 --> 00:38:46.599
+That word, 'eventually', hides a question
+that will haunt us in episode 6: from
+
+385
+00:38:46.599 --> 00:38:51.788
+which denominator on? Now, the official
+definition, one piece at a time.
+
+386
+00:38:52.322 --> 00:38:59.022
+Start in the middle: the distance from θ
+to a over b is more than b to the minus ν.
+
+387
+00:38:59.022 --> 00:39:04.026
+That says: the fraction a over
+b does not break the ceiling ν.
+
+388
+00:39:04.563 --> 00:39:11.215
+Around it: for all integers a, and all
+denominators b from b₀ on. And in front:
+
+389
+00:39:11.215 --> 00:39:17.783
+there is such a b₀. Together: from some
+denominator on, no fraction breaks the
+
+390
+00:39:17.783 --> 00:39:21.152
+ceiling. The ceiling ν eventually holds.
+
+391
+00:39:21.696 --> 00:39:27.160
+Now collect every height ν with this
+property: the set of all ceilings that
+
+392
+00:39:27.160 --> 00:39:33.206
+eventually hold. For an irrational number
+θ, as in the paper, μ of θ is the infimum
+
+393
+00:39:33.206 --> 00:39:35.245
+of that set, its lower edge.
+
+394
+00:39:35.780 --> 00:39:41.685
+Why the infimum, and not simply the lowest
+such ν? Because there may be no lowest
+
+395
+00:39:41.685 --> 00:39:47.809
+one. For the golden ratio, every ceiling
+above 2 eventually holds, but 2 itself does
+
+396
+00:39:47.809 --> 00:39:53.860
+not. The set of good ceilings is everything
+above 2: no lowest element, but a lower
+
+397
+00:39:53.860 --> 00:39:55.901
+edge, 2. That's its infimum.
+
+398
+00:39:56.446 --> 00:40:03.675
+So, all at once: μ of an irrational number
+θ is the infimum of all heights ν such
+
+399
+00:40:03.675 --> 00:40:10.993
+that, from some denominator b₀ on, every
+fraction a over b misses θ by more than b
+
+400
+00:40:10.993 --> 00:40:18.222
+to the minus ν. In plain words: μ is the
+height where the ceilings start to hold.
+
+401
+00:40:20.663 --> 00:40:26.782
+And π? Dirichlet gives at least 2, and
+mathematicians have long expected exactly 2,
+
+402
+00:40:26.782 --> 00:40:32.533
+like almost every number. For decades,
+what could be proved were upper bounds:
+
+403
+00:40:32.533 --> 00:40:34.745
+ceilings that eventually hold.
+
+404
+00:40:35.291 --> 00:40:42.452
+The first came in 1953, when Kurt Mahler
+proved that μ of π is at most 42. Then the
+
+405
+00:40:42.452 --> 00:40:49.354
+ceiling came down, mostly in big steps:
+by 1993, Hata had brought it to about 8.
+
+406
+00:40:49.891 --> 00:40:58.325
+After that came three decades of small steps:
+Salikhov, then Zeilberger and Zudilin,
+
+407
+00:40:58.325 --> 00:41:06.056
+with 7.103 in 2020. And a 2026 preprint
+by Bai, a paper not yet reviewed by a
+
+408
+00:41:06.056 --> 00:41:09.068
+journal, brought it to 7.1018.
+
+409
+00:41:09.608 --> 00:41:16.569
+The paper this series is about, by Michael
+Moor and Bastian Rieck, proves that μ of
+
+410
+00:41:16.569 --> 00:41:23.446
+π is at most 6.0446. That's below 2π, and
+it's a bigger step than all the progress
+
+411
+00:41:23.446 --> 00:41:25.123
+since 1993 combined.
+
+412
+00:41:28.759 --> 00:41:35.840
+In ceiling language: put the ceiling anywhere
+above 6.0446, and only finitely many
+
+413
+00:41:35.840 --> 00:41:42.057
+fractions will ever break it. The same
+paper also proves a bound with no
+
+414
+00:41:42.057 --> 00:41:48.966
+'eventually' at all: for every fraction
+with denominator 2 or more, the distance
+
+415
+00:41:48.966 --> 00:41:53.629
+from π to a over b is more
+than b to the minus 6.0455.
+
+416
+00:41:54.168 --> 00:42:00.772
+Denominator 1 is left out, for the reason
+we just saw. As far as the authors know,
+
+417
+00:42:00.772 --> 00:42:07.215
+the previous guarantee of this kind with
+a proof was Mignotte's 20.6, from 1974.
+
+418
+00:42:07.759 --> 00:42:14.580
+One more piece of news. A few days after
+that paper appeared, a preprint released by
+
+419
+00:42:14.580 --> 00:42:21.238
+OpenAI, without named authors, claimed to
+go all the way down: μ of π equals 2. If
+
+420
+00:42:21.238 --> 00:42:28.059
+it holds up, that settles the value of μ of
+π, but not from which denominator on. So
+
+421
+00:42:28.059 --> 00:42:34.474
+for every fraction with denominator 2 or
+more, the best guarantee, as far as we
+
+422
+00:42:34.474 --> 00:42:38.453
+know, is still the 6.0455
+of the October 3 paper.
+
+423
+00:42:38.989 --> 00:42:46.158
+Why is an upper bound so hard? Look at
+π's picture again, with the ceiling at 3.
+
+424
+00:42:46.158 --> 00:42:53.507
+Only 22/7 and 355/113 break it, and after
+them, no dot comes anywhere near. So why
+
+425
+00:42:53.507 --> 00:43:00.946
+not just read off the answer: the ceiling
+3 eventually holds, and μ of π is at most
+
+426
+00:43:00.946 --> 00:43:01.125
+3?
+
+427
+00:43:01.672 --> 00:43:07.253
+Because the picture stops, but the fractions
+go on forever. Remember why we said
+
+428
+00:43:07.253 --> 00:43:13.112
+'eventually': to forgive the first few
+fractions, like 3 over 1. But it forgives any
+
+429
+00:43:13.112 --> 00:43:18.833
+first stretch, however long, even every
+fraction a computer could ever check. So μ
+
+430
+00:43:18.833 --> 00:43:22.320
+is decided further out,
+where no computer reaches.
+
+431
+00:43:22.855 --> 00:43:28.397
+Out there, some fraction could break the
+ceiling 3, then another, much further on,
+
+432
+00:43:28.397 --> 00:43:34.075
+and another, again and again, forever.
+Nothing we can check rules that out. In fact,
+
+433
+00:43:34.075 --> 00:43:38.130
+there are numbers that look
+exactly like π and do just that.
+
+434
+00:43:38.672 --> 00:43:44.714
+Here's one, π's twin. Take every digit of
+π ever computed, trillions of them, and
+
+435
+00:43:44.714 --> 00:43:50.979
+write the digits of Liouville's number after
+them. As far as anyone has ever looked,
+
+436
+00:43:50.979 --> 00:43:57.244
+the twin's picture is exactly π's. And if
+computers ever get further, just copy more
+
+437
+00:43:57.244 --> 00:44:03.435
+digits first. Further out, it's Liouville's
+number in disguise: its scores shoot up
+
+438
+00:44:03.435 --> 00:44:06.717
+without bound, and its
+exponent is infinity.
+
+439
+00:44:07.259 --> 00:44:13.399
+So checking fractions, however many, can
+never settle μ of π. Dirichlet's floor came
+
+440
+00:44:13.399 --> 00:44:19.393
+from a reason that works for every irrational
+number, the twin included. A ceiling
+
+441
+00:44:19.393 --> 00:44:25.241
+needs more: a reason that works for π,
+but not for its twin. It must come from π
+
+442
+00:44:25.241 --> 00:44:28.092
+itself, not from the digits we can see.
+
+443
+00:44:28.626 --> 00:44:34.370
+So how could anyone prove that no fraction
+ever comes too close to π? Here's a hint.
+
+444
+00:44:34.370 --> 00:44:39.977
+We've already seen one way to keep fractions
+away from a number: a rational number
+
+445
+00:44:39.977 --> 00:44:45.721
+repels them, because of the integer principle:
+a nonzero whole number is at least 1.
+
+446
+00:44:46.859 --> 00:44:53.551
+What we have now: the ruler bound, the score,
+the floor 2 from Dirichlet, and μ, the
+
+447
+00:44:53.551 --> 00:45:00.003
+height where the ceilings start to hold.
+For π, μ lies between 2 and 6.0446. Next
+
+448
+00:45:00.003 --> 00:45:06.615
+time, we borrow the trick that keeps fractions
+away from rational numbers, and make
+
+449
+00:45:06.615 --> 00:45:12.670
+π pretend to be a fraction, just for a
+while. See you in episode 2: Shields.

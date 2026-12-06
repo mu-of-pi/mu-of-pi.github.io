@@ -1,0 +1,2206 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:07.567
+Previously: our integral Jₙ produces π.
+Jₙ equals uₙ plus vₙ times π, with two
+
+2
+00:00:07.567 --> 00:00:15.231
+rational numbers uₙ and vₙ. In the last
+episode we measured two rates. Over the
+
+3
+00:00:15.231 --> 00:00:23.380
+mountain passes, Jₙ shrinks at least like
+e to the minus 6.53 n. And vₙ grows like e
+
+4
+00:00:23.380 --> 00:00:25.029
+to about 10.54 n.
+
+5
+00:00:25.567 --> 00:00:32.348
+Those were the rates s and r. The third
+rate, C, is about denominators. uₙ and vₙ
+
+6
+00:00:32.348 --> 00:00:38.627
+are fractions, but a shield needs whole
+numbers. So we multiply by a common
+
+7
+00:00:38.627 --> 00:00:45.241
+denominator Dₙ: qₙ is Dₙ times vₙ, and
+pₙ is minus Dₙ times uₙ. This episode is
+
+8
+00:00:45.241 --> 00:00:52.023
+about Dₙ: how big it has to be, and why
+some of its primes are not needed at all.
+
+9
+00:00:58.367 --> 00:01:04.707
+The map of the series: episodes 1 and 2
+turned the question about π into a question
+
+10
+00:01:04.707 --> 00:01:10.666
+about small linear forms. Episodes 3 and
+4 built the integral and measured it.
+
+11
+00:01:10.666 --> 00:01:16.778
+Today: primes. At the end of this episode,
+all the pieces come together into the
+
+12
+00:01:16.778 --> 00:01:17.847
+number 6.0446.
+
+13
+00:01:23.683 --> 00:01:30.367
+Hata's lemma gives the bound 1 plus σ over
+τ, where σ is r plus C, and τ is s minus
+
+14
+00:01:30.367 --> 00:01:37.051
+C. Picture them as bars: σ over τ counts
+how many short bars fit into the long one.
+
+15
+00:01:37.051 --> 00:01:43.815
+A bigger C makes the long bar longer and
+the short bar shorter: it hurts twice. If C
+
+16
+00:01:43.815 --> 00:01:49.935
+ever reached s, the short bar would
+vanish, and the bound would say nothing.
+
+17
+00:01:51.883 --> 00:01:59.421
+So where do denominators come from? From
+integration. z to the j integrates to z to
+
+18
+00:01:59.421 --> 00:02:04.416
+the j plus 1, divided by j
+plus 1. Integration divides.
+
+19
+00:02:04.950 --> 00:02:12.445
+A toy example: integrate 1 plus z plus z
+squared, and so on, up to z to the fifth.
+
+20
+00:02:12.445 --> 00:02:19.939
+Term by term: z, plus z squared over 2,
+plus z cubed over 3, and so on, up to z to
+
+21
+00:02:19.939 --> 00:02:25.058
+the sixth over 6. Six divisions:
+by 1, 2, 3, 4, 5 and 6.
+
+22
+00:02:25.600 --> 00:02:32.357
+To clear all six fractions at once, we
+need a number that 1, 2, 3, 4, 5 and 6 all
+
+23
+00:02:32.357 --> 00:02:39.197
+divide. The smallest one is their least
+common multiple, from episode 3: here, 60.
+
+24
+00:02:39.197 --> 00:02:42.283
+Times 60, every coefficient is whole.
+
+25
+00:02:45.200 --> 00:02:51.785
+With the factor minus i in front, as in
+Jₙ, this toy integral along our path comes
+
+26
+00:02:51.785 --> 00:02:58.531
+out as 16 over 15: the true denominator can
+be even smaller. But 60 is guaranteed in
+
+27
+00:02:58.531 --> 00:03:02.707
+advance, and a proof needs
+a guarantee, for every n.
+
+28
+00:03:04.450 --> 00:03:12.449
+Powers of z make us divide by j plus 1.
+Poles make us divide too. One over z minus
+
+29
+00:03:12.449 --> 00:03:20.448
+√2, to the power k, integrates to minus
+one over k minus 1, times one over z minus
+
+30
+00:03:20.448 --> 00:03:28.155
+√2 to the power k minus 1. So the term
+with the k-th power makes us divide by k
+
+31
+00:03:28.155 --> 00:03:28.935
+minus 1.
+
+32
+00:03:29.483 --> 00:03:36.651
+One exception: k equals 1. One over z minus
+√2 integrates to a logarithm. In episode
+
+33
+00:03:36.651 --> 00:03:43.648
+3, the logarithm at 0 made our π, and the
+symmetry removed those terms at plus and
+
+34
+00:03:43.648 --> 00:03:50.132
+minus √2. Every other term integrates
+to a power, divided by a whole number.
+
+35
+00:03:51.867 --> 00:03:58.100
+So a denominator of uₙ or vₙ can come from
+three places: the numbers we divide by
+
+36
+00:03:58.100 --> 00:04:04.256
+when we integrate, the coefficients in
+front of these terms, and the end points,
+
+37
+00:04:04.256 --> 00:04:08.488
+where we plug in 1 plus or
+minus i. We check all three.
+
+38
+00:04:09.400 --> 00:04:16.918
+Our integrand is f to the n over z. Call it
+hₙ for short. As in episode 3, it splits
+
+39
+00:04:16.918 --> 00:04:24.346
+into partial fractions: a polynomial, and
+powers of one over z, of one over z minus
+
+40
+00:04:24.346 --> 00:04:31.416
+√2, and of one over z plus √2. Episode 3
+also counted how high these powers go.
+
+41
+00:04:33.633 --> 00:04:41.304
+Now the divisions. z to the j makes us
+divide by j plus 1, so the polynomial, up to
+
+42
+00:04:41.304 --> 00:04:49.067
+z to the 4n minus 1, divides by at most 4n.
+The k-th power of a pole makes us divide
+
+43
+00:04:49.067 --> 00:04:56.646
+by k minus 1: at 0 the powers go up to 4n
+plus 1, so again at most 4n. At plus and
+
+44
+00:04:56.646 --> 00:05:01.174
+minus √2 they go up to 4n,
+so at most 4n minus 1.
+
+45
+00:05:01.717 --> 00:05:09.589
+So integrating hₙ divides only by numbers
+up to 4n. Dalzell's family divided by
+
+46
+00:05:09.589 --> 00:05:12.080
+numbers up to 8n minus 1.
+
+47
+00:05:13.917 --> 00:05:20.605
+One more ingredient: the coefficients
+themselves. Splitting into partial fractions
+
+48
+00:05:20.605 --> 00:05:27.457
+only ever divides by the distances between
+the poles, √2 and 2√2, and that brings in
+
+49
+00:05:27.457 --> 00:05:34.228
+only √2 and powers of one half. So no odd
+prime ever appears in a denominator: that
+
+50
+00:05:34.228 --> 00:05:36.349
+is Lemma 5.4 of the paper.
+
+51
+00:05:36.883 --> 00:05:43.911
+Plugging in the end points 1 ± i adds only
+more powers of 2. So for odd primes, the
+
+52
+00:05:43.911 --> 00:05:48.738
+only denominators come from
+dividing by numbers up to 4n.
+
+53
+00:05:50.583 --> 00:05:57.800
+The least common multiple of 1 through 4n
+is divisible by every number up to 4n, so
+
+54
+00:05:57.800 --> 00:06:05.016
+it clears every odd prime from the denominators
+of uₙ and vₙ. For n equals 1 we saw
+
+55
+00:06:05.016 --> 00:06:12.145
+it in episode 3: the least common multiple
+of 1, 2, 3 and 4 is 12, and 12 times u₁
+
+56
+00:06:12.145 --> 00:06:15.102
+and 12 times v₁ are whole numbers.
+
+57
+00:06:15.650 --> 00:06:21.411
+The prime 2 is a special case; we will
+come back to it. So Dₙ can be the least
+
+58
+00:06:21.411 --> 00:06:26.655
+common multiple of 1 through 4n. Next
+question: how big is that number?
+
+59
+00:06:32.700 --> 00:06:39.515
+In episode 3 we met the least common
+multiple of 1 through 10, 2520, and saw that
+
+60
+00:06:39.515 --> 00:06:46.583
+these numbers grow roughly like e to the N.
+Now: why? First, how is it built? Take N
+
+61
+00:06:46.583 --> 00:06:49.192
+equals 10, one prime at a time.
+
+62
+00:06:49.733 --> 00:06:56.427
+Which powers of 2 must it contain? 8 is on
+the list, so 2 cubed must divide it. 16
+
+63
+00:06:56.427 --> 00:07:03.284
+is not on the list, so 2 cubed is enough.
+For 3: 9 is on the list, so 3 squared. For
+
+64
+00:07:03.284 --> 00:07:06.549
+5 and for 7, just the primes themselves.
+
+65
+00:07:07.083 --> 00:07:14.811
+So the least common multiple of 1 through
+10 is 2 cubed, times 3 squared, times 5,
+
+66
+00:07:14.811 --> 00:07:22.632
+times 7: 2520. The rule: for each prime p
+up to N, take the largest power of p that
+
+67
+00:07:22.632 --> 00:07:27.438
+is still at most N, and
+multiply them all together.
+
+68
+00:07:27.983 --> 00:07:36.391
+The logarithm turns this product into a sum:
+log 2520 is 3 log 2, plus 2 log 3, plus
+
+69
+00:07:36.391 --> 00:07:44.698
+log 5, plus log 7. Why 2 cubed? Because the
+powers of 2 on the list are 2, 4 and 8:
+
+70
+00:07:44.698 --> 00:07:50.603
+three of them. The exponent
+counts the powers of p up to N.
+
+71
+00:07:51.150 --> 00:07:58.974
+So 3 log 2 is log 2, plus log 2, plus log
+2: one log 2 under each of 2, 4 and 8.
+
+72
+00:07:58.974 --> 00:08:07.189
+Likewise, 2 log 3 is one log 3 under 3, and
+one under 9. Log 5 goes under 5, and log
+
+73
+00:08:07.189 --> 00:08:08.167
+7 under 7.
+
+74
+00:08:09.217 --> 00:08:16.155
+So: write log p under every prime power
+on the list, and nothing under the other
+
+75
+00:08:16.155 --> 00:08:23.439
+numbers. Their sum is the log of the least
+common multiple. For any N, this sum over
+
+76
+00:08:23.439 --> 00:08:30.291
+the prime powers up to N is called
+Chebyshev's function, ψ of N. ψ of 10 is log
+
+77
+00:08:30.291 --> 00:08:31.765
+2520, about 7.83.
+
+78
+00:08:32.300 --> 00:08:38.804
+Picture it as a staircase: its height at
+N is the log of the least common multiple
+
+79
+00:08:38.804 --> 00:08:45.466
+of 1 through N. Walk along the numbers 1,
+2, 3, and so on. At each prime power, step
+
+80
+00:08:45.466 --> 00:08:51.970
+up by log p; at every other number, stay
+level. Now zoom out, all the way to 2000.
+
+81
+00:08:53.417 --> 00:09:00.578
+Most of the steps are at primes. Higher
+prime powers, like 4, 8, 9 or 25, are rare
+
+82
+00:09:00.578 --> 00:09:07.478
+and get rarer, so ψ of N is almost the
+same as the sum of log p over the primes
+
+83
+00:09:07.478 --> 00:09:14.203
+alone. Now: how fast does the staircase
+climb? Look at the picture and guess.
+
+84
+00:09:14.750 --> 00:09:22.382
+It climbs along the diagonal, the line
+where ψ of N equals N. The least common
+
+85
+00:09:22.382 --> 00:09:30.504
+multiple of 1 through 2000 is about e to
+the 1994, and 1994 is close to 2000. Slope
+
+86
+00:09:30.504 --> 00:09:32.657
+1. Why should that be?
+
+87
+00:09:34.400 --> 00:09:41.809
+Here is the reason, in two observations.
+First: primes thin out. Near 100, about one
+
+88
+00:09:41.809 --> 00:09:48.424
+number in 4 is prime; near a million,
+only about one in 14. And the natural
+
+89
+00:09:48.424 --> 00:09:55.656
+logarithm grows the same way: log 100 is
+about 4.6, and the log of a million about
+
+90
+00:09:55.656 --> 00:09:56.097
+13.8.
+
+91
+00:09:56.633 --> 00:10:02.937
+The pattern: near a number x, the gap from
+one prime to the next is about log x, on
+
+92
+00:10:02.937 --> 00:10:09.166
+average. In other words, about one number
+in every log x is prime: near a million,
+
+93
+00:10:09.166 --> 00:10:15.394
+log x is about 14, and about one number in
+14 is prime. Gauss and Legendre guessed
+
+94
+00:10:15.394 --> 00:10:21.318
+this more than two hundred years ago.
+Second: a prime near x adds log p to the
+
+95
+00:10:21.318 --> 00:10:24.052
+staircase, and log p is about log x.
+
+96
+00:10:24.600 --> 00:10:31.018
+Put the two observations together. Per unit
+of length, the staircase meets about one
+
+97
+00:10:31.018 --> 00:10:36.901
+over log x primes, and climbs log x at
+each one. One over log x, times log x:
+
+98
+00:10:36.901 --> 00:10:43.014
+exactly 1. The thinning of the primes and
+the growth of their logarithms cancel.
+
+99
+00:10:44.833 --> 00:10:51.440
+Check it on the real staircase: zoom in
+between 1000 and 1200, with both axes at the
+
+100
+00:10:51.440 --> 00:10:57.733
+same scale. The steps come at irregular
+places, but on average they are about as
+
+101
+00:10:57.733 --> 00:11:02.137
+wide as they are tall. Steps
+like that climb at slope 1.
+
+102
+00:11:05.883 --> 00:11:12.763
+This is the prime number theorem: ψ of N,
+the log of the least common multiple of 1
+
+103
+00:11:12.763 --> 00:11:19.726
+through N, divided by N, tends to 1. It was
+proved in 1896, by Hadamard and by de la
+
+104
+00:11:19.726 --> 00:11:26.524
+Vallée Poussin, independently, with complex
+analysis: the same kind of mathematics
+
+105
+00:11:26.524 --> 00:11:27.850
+as our integral.
+
+106
+00:11:28.383 --> 00:11:34.870
+Here is the ratio ψ of N over N, for N from
+10 up to a million. It closes in on 1:
+
+107
+00:11:34.870 --> 00:11:38.825
+at a million, it is off by
+less than a thousandth.
+
+108
+00:11:39.817 --> 00:11:46.066
+One caution: in this form, the theorem says
+only that the ratio tends to 1, not how
+
+109
+00:11:46.066 --> 00:11:52.315
+fast. That will matter in the last episode.
+For now: ψ of N is the log of the least
+
+110
+00:11:52.315 --> 00:11:58.263
+common multiple, so ψ of N close to N
+means that the least common multiple of 1
+
+111
+00:11:58.263 --> 00:12:00.521
+through N is about e to the N.
+
+112
+00:12:02.967 --> 00:12:10.179
+Ours runs to 4n. So, as episode 3 announced,
+the least common multiple of 1 through
+
+113
+00:12:10.179 --> 00:12:14.350
+4n is about e to the 4n:
+its rate is C equals 4.
+
+114
+00:12:15.350 --> 00:12:23.126
+Put C equals 4 into the bars: the short
+bar now fits into the long one almost 6
+
+115
+00:12:23.126 --> 00:12:30.902
+times, so the bound is about 6.75. Already
+better than Zeilberger and Zudilin's
+
+116
+00:12:30.902 --> 00:12:31.591
+7.1032.
+
+117
+00:12:33.441 --> 00:12:40.737
+Now the prime 2, which we skipped. We just
+saw where it hides: every division by √2,
+
+118
+00:12:40.737 --> 00:12:46.816
+by 2√2, or by the end points 1 ± i
+can smuggle a 2 into a denominator.
+
+119
+00:12:47.354 --> 00:12:53.329
+And it does, piece by piece. For n
+equals 2, one of the partial-fraction
+
+120
+00:12:53.329 --> 00:13:00.134
+coefficients at √2 has the denominator
+1024, that is 2 to the tenth. Yet u₂ itself
+
+121
+00:13:00.134 --> 00:13:06.855
+has the denominator 14: a single factor
+2. The big powers of 2 cancel in the sum.
+
+122
+00:13:06.855 --> 00:13:10.009
+But how do you prove that for every n?
+
+123
+00:13:10.553 --> 00:13:16.470
+To prove it for every n, the paper changes
+the variable so that the symmetry becomes
+
+124
+00:13:16.470 --> 00:13:22.388
+simple, and then counts the powers of 2 term
+by term: the most technical part of the
+
+125
+00:13:22.388 --> 00:13:26.333
+paper, Section 5.4, checked
+by the Lean proof assistant.
+
+126
+00:13:26.869 --> 00:13:33.943
+The result: multiply uₙ by 2 to the L,
+the largest power of 2 up to 4n. That is
+
+127
+00:13:33.943 --> 00:13:41.196
+exactly the power of 2 inside the least
+common multiple. Then no 2 is left in the
+
+128
+00:13:41.196 --> 00:13:48.718
+denominator. For n equals 2: 4n is 8, so 2
+to the L is 8, and the denominator of u₂,
+
+129
+00:13:48.718 --> 00:13:53.821
+14, has just one 2: 8 times
+u₂ has the odd denominator 7.
+
+130
+00:13:54.369 --> 00:14:00.659
+And vₙ is half of the whole number cₙ,
+from episode 4, so it has at most one 2
+
+131
+00:14:00.659 --> 00:14:07.432
+anyway. So the least common multiple of 1
+through 4n clears every prime, 2 included.
+
+132
+00:14:09.269 --> 00:14:15.983
+So far: the least common multiple of 1
+through 4n is a common denominator of about e
+
+133
+00:14:15.983 --> 00:14:22.537
+to the 4n; C equals 4, and the bound is
+about 6.75. But remember the toy: the true
+
+134
+00:14:22.537 --> 00:14:28.612
+denominator can be smaller than the
+guarantee. For our integrals, it is much
+
+135
+00:14:28.612 --> 00:14:30.290
+smaller. Let us look.
+
+136
+00:14:36.283 --> 00:14:42.325
+Here is the experiment. We can compute
+uₙ exactly, as a fraction, with a
+
+137
+00:14:42.325 --> 00:14:49.290
+step-by-step formula from the paper's Section
+4.2, and compare its true denominator
+
+138
+00:14:49.290 --> 00:14:56.255
+with the least common multiple. Start with
+n equals 2. The least common multiple of
+
+139
+00:14:56.255 --> 00:15:00.871
+1 through 8 is 840: 2 cubed,
+times 3, times 5, times 7.
+
+140
+00:15:01.417 --> 00:15:08.967
+And u₂? A ten-digit numerator, over the
+denominator 14. 14 is 2 times 7. No 3, no 5,
+
+141
+00:15:08.967 --> 00:15:16.337
+and only one of the three twos. The least
+common multiple was 60 times bigger than
+
+142
+00:15:16.337 --> 00:15:17.236
+necessary.
+
+143
+00:15:17.783 --> 00:15:23.328
+Could we have predicted that? The paper
+has a rule that picks out in advance, for
+
+144
+00:15:23.328 --> 00:15:29.078
+every n, some primes that are not needed,
+and proves that they are not. For n equals
+
+145
+00:15:29.078 --> 00:15:34.828
+2, the rule picks out the 3. It says nothing
+about the 5: some primes go missing for
+
+146
+00:15:34.828 --> 00:15:39.415
+reasons the rule does not capture,
+and the proof does not use them.
+
+147
+00:15:40.750 --> 00:15:46.620
+Is the rule reliable? We checked every n
+up to 200. More than a thousand times the
+
+148
+00:15:46.620 --> 00:15:52.561
+rule predicted a missing prime, and every
+single time the prime was missing. So the
+
+149
+00:15:52.561 --> 00:15:56.999
+rule works, as the paper proves
+it must. But why does it work?
+
+150
+00:15:57.533 --> 00:16:03.865
+The answer starts with something from your
+first calculus class. The derivative of x
+
+151
+00:16:03.865 --> 00:16:09.895
+cubed is 3 x squared. The derivative of
+x to the fifth is 5 x to the fourth. The
+
+152
+00:16:09.895 --> 00:16:15.322
+derivative of x to the p is p times
+x to the p minus 1: a multiple of p.
+
+153
+00:16:15.867 --> 00:16:22.148
+Now something less obvious. Take x squared
+plus x plus 1, and cube it. Here it is,
+
+154
+00:16:22.148 --> 00:16:28.276
+multiplied out: not every coefficient is
+a multiple of 3. The 7 in the middle is
+
+155
+00:16:28.276 --> 00:16:31.186
+not, and neither is the 1 at each end.
+
+156
+00:16:31.733 --> 00:16:37.791
+Now differentiate, one term at a time:
+the exponent comes down in front and
+
+157
+00:16:37.791 --> 00:16:44.091
+multiplies the coefficient, and the
+exponent drops by one. Look at the six new
+
+158
+00:16:44.091 --> 00:16:47.483
+coefficients. What do they have in common?
+
+159
+00:16:48.017 --> 00:16:54.664
+They are all multiples of 3. The reason is
+the chain rule. For any function g, like
+
+160
+00:16:54.664 --> 00:17:01.391
+our x squared plus x plus 1, the derivative
+of g cubed is 3 times g squared, times g
+
+161
+00:17:01.391 --> 00:17:05.155
+prime. The 3 comes down
+in front of everything.
+
+162
+00:17:05.700 --> 00:17:12.228
+In general, the derivative of g to the p
+is p times g to the p minus 1, times g
+
+163
+00:17:12.228 --> 00:17:19.004
+prime. The derivative of any p-th power is
+divisible by p. Keep this line in mind:
+
+164
+00:17:19.004 --> 00:17:21.979
+it is the whole secret of this part.
+
+165
+00:17:22.517 --> 00:17:28.151
+Look at how each coefficient earned its
+3. Where the exponent is 3 or 6, the
+
+166
+00:17:28.151 --> 00:17:34.156
+exponent brought it: that is how the 7 at
+x cubed became 21. Everywhere else, the
+
+167
+00:17:34.156 --> 00:17:39.864
+coefficient already had it, and the
+constant 1 simply disappeared. Either the
+
+168
+00:17:39.864 --> 00:17:43.497
+exponent supplies the 3,
+or the coefficient does.
+
+169
+00:17:45.833 --> 00:17:52.567
+Now run it backwards, as an integral: each
+term is divided by its new exponent, from
+
+170
+00:17:52.567 --> 00:17:59.221
+6 down to 1. The divisions by 3 and by 6
+are the dangerous ones. But exactly there,
+
+171
+00:17:59.221 --> 00:18:05.875
+the coefficients are 21 and 6, multiples
+of 3: the 3 in what we divide by meets a 3
+
+172
+00:18:05.875 --> 00:18:08.761
+in the coefficient, and they cancel.
+
+173
+00:18:11.150 --> 00:18:17.806
+That is the mechanism. Now let's fix the
+question. Take one prime p from the least
+
+174
+00:18:17.806 --> 00:18:24.544
+common multiple, say p equals 3 when n is
+2. Can p be missing from the denominators
+
+175
+00:18:24.544 --> 00:18:31.363
+of uₙ and vₙ? Those denominators come from
+integrating our integrand, hₙ, which is f
+
+176
+00:18:31.363 --> 00:18:32.743
+to the n, over z.
+
+177
+00:18:33.283 --> 00:18:40.309
+A word first: call a number p-integral if
+p does not divide its denominator. For p
+
+178
+00:18:40.309 --> 00:18:47.248
+equals 3, three quarters is 3-integral,
+and one sixth is not. The same idea works
+
+179
+00:18:47.248 --> 00:18:54.102
+for numbers with √2 in them. So our question
+is: are uₙ and vₙ p-integral? For n
+
+180
+00:18:54.102 --> 00:19:01.213
+equals 2 and p equals 3, the experiment
+said yes: u₂ has the denominator 14, and v₂
+
+181
+00:19:01.213 --> 00:19:01.727
+has 2.
+
+182
+00:19:02.267 --> 00:19:08.868
+Integrating hₙ divides only by numbers up
+to 4n: we saw that at the start of this
+
+183
+00:19:08.868 --> 00:19:15.713
+episode. A prime p can only get into a
+denominator when that number is a multiple of
+
+184
+00:19:15.713 --> 00:19:22.151
+p. Call that number m. For n equals 2,
+we divide by the numbers 1 to 8, and the
+
+185
+00:19:22.151 --> 00:19:25.248
+multiples of 3 among them are 3 and 6.
+
+186
+00:19:25.783 --> 00:19:31.791
+If at all those places the coefficient
+is p times some p-integral number, the
+
+187
+00:19:31.791 --> 00:19:38.268
+division does no harm, as long as m contains
+p only once. More on that in a moment.
+
+188
+00:19:38.268 --> 00:19:44.588
+That is what happened in the cube: there
+we divided 21 by 3, and 6 by 6, and both
+
+189
+00:19:44.588 --> 00:19:46.148
+were multiples of 3.
+
+190
+00:19:47.783 --> 00:19:54.658
+Our integrand is not a p-th power, though.
+But it can be close to one: a p-th power,
+
+191
+00:19:54.658 --> 00:20:01.533
+g to the p, for some g we still have to
+find, multiplied by a small leftover factor,
+
+192
+00:20:01.533 --> 00:20:08.408
+which we call ω. For n equals 2 and p equals
+3, h₂ is g cubed, times ω. In our cube,
+
+193
+00:20:08.408 --> 00:20:13.973
+there was no leftover at all: it
+was x squared plus x plus 1, cubed.
+
+194
+00:20:14.517 --> 00:20:21.071
+Now suppose the leftover is itself a
+derivative: ω equals capital G prime, where
+
+195
+00:20:21.071 --> 00:20:27.543
+capital G has p-integral coefficients.
+Then integrating the leftover just gives
+
+196
+00:20:27.543 --> 00:20:34.425
+capital G back: no division by p. Later in
+this episode we find such a capital G for
+
+197
+00:20:34.425 --> 00:20:38.194
+n equals 2, with only an
+8 in its denominator.
+
+198
+00:20:38.733 --> 00:20:46.053
+Now the product rule, for small g to the
+p, times capital G. Its derivative is the
+
+199
+00:20:46.053 --> 00:20:53.372
+derivative of g to the p, times capital G,
+plus g to the p, times capital G prime.
+
+200
+00:20:53.917 --> 00:21:00.041
+Look at the first piece: it has the derivative
+of g to the p in it. By the rule in
+
+201
+00:21:00.041 --> 00:21:06.165
+the red box, that is p times g to the p
+minus 1, times g prime. So the first piece
+
+202
+00:21:06.165 --> 00:21:11.020
+carries a factor p, just as the 3
+came down in front of the cube.
+
+203
+00:21:11.567 --> 00:21:18.844
+Now the last piece: g to the p, times
+capital G prime. Capital G prime is the
+
+204
+00:21:18.844 --> 00:21:26.593
+leftover ω, so this is g to the p times ω:
+our integrand, hₙ. Move the first piece
+
+205
+00:21:26.593 --> 00:21:34.532
+to the other side: hₙ equals the derivative
+of the product, minus p times g to the p
+
+206
+00:21:34.532 --> 00:21:38.312
+minus 1, times g prime, times capital G.
+
+207
+00:21:38.850 --> 00:21:45.747
+In words: our integrand is a derivative,
+minus p times something. For n equals 2: h₂
+
+208
+00:21:45.747 --> 00:21:52.480
+is a derivative, minus 3 times something.
+This is integration by parts, written as
+
+209
+00:21:52.480 --> 00:21:53.465
+an identity.
+
+210
+00:21:54.900 --> 00:22:01.325
+Now compare the two sides, one term at a
+time. First: what does differentiating do
+
+211
+00:22:01.325 --> 00:22:07.751
+to a single term? z to the sixth becomes
+6 times z to the fifth, and integrating z
+
+212
+00:22:07.751 --> 00:22:09.788
+to the fifth divides by 6.
+
+213
+00:22:10.333 --> 00:22:16.824
+One over z minus √2, cubed, becomes minus
+3 over the fourth power, and integrating
+
+214
+00:22:16.824 --> 00:22:23.314
+that divides by 3. Either way, differentiating
+brings down exactly the number that
+
+215
+00:22:23.314 --> 00:22:29.646
+integrating divides by, just as the exponent
+3 came down onto the 7 in the cube.
+
+216
+00:22:30.183 --> 00:22:36.973
+That number is our m from before: what
+integrating a term divides by. For z to the
+
+217
+00:22:36.973 --> 00:22:43.681
+j, m is j plus 1, and for a pole to the
+power k, m is k minus 1. Integrating puts
+
+218
+00:22:43.681 --> 00:22:50.553
+the coefficient of the term over m. So p
+can only get into a denominator where m is
+
+219
+00:22:50.553 --> 00:22:54.776
+a multiple of p, like 6 and
+3 here, for p equals 3.
+
+220
+00:22:55.317 --> 00:23:02.985
+For n equals 2, h₂ has many terms. Take
+one of the dangerous kind, where m is a
+
+221
+00:23:02.985 --> 00:23:10.945
+multiple of 3: the term 873 times z to the
+fifth. Integrating it gives 873 over 6,
+
+222
+00:23:10.945 --> 00:23:17.934
+times z to the sixth. So here m is 6,
+and the 3 in 6 could end up in the
+
+223
+00:23:17.934 --> 00:23:22.399
+denominator. Unless 873
+brings a 3 of its own.
+
+224
+00:23:22.933 --> 00:23:30.221
+Where does 873 come from? From the two
+pieces on the right, both built from small g
+
+225
+00:23:30.221 --> 00:23:37.597
+and capital G, so their own coefficients
+are 3-integral. Small g cubed times capital
+
+226
+00:23:37.597 --> 00:23:43.831
+G has the term minus 8743 over 2,
+times z to the sixth: only a 2 below.
+
+227
+00:23:43.831 --> 00:23:50.943
+Differentiating brings down the 6. In the
+other piece, the z to the fifth term is
+
+228
+00:23:50.943 --> 00:23:54.719
+minus 9034, and the
+piece has a 3 in front.
+
+229
+00:23:55.267 --> 00:24:03.282
+So 873 is 6 times one 3-integral number,
+minus 3 times another. And 6 is a multiple
+
+230
+00:24:03.282 --> 00:24:11.007
+of 3, so 873 is 3 times 291. In general:
+the derivative piece brings down m, the
+
+231
+00:24:11.007 --> 00:24:19.023
+other piece has p in front, and m is a
+multiple of p. So the coefficient is p times
+
+232
+00:24:19.023 --> 00:24:21.051
+something p-integral.
+
+233
+00:24:22.400 --> 00:24:31.814
+Now divide by m: 873 over 6 is 3 times 291,
+over 3 times 2. The 3 cancels, and 291
+
+234
+00:24:31.814 --> 00:24:41.458
+over 2 has no 3 below. In general, dividing
+by m cancels that p, provided m contains
+
+235
+00:24:41.458 --> 00:24:42.836
+p only once.
+
+236
+00:24:43.383 --> 00:24:50.121
+And it does: we only ever divide by numbers
+up to 4n, so if p squared is bigger than
+
+237
+00:24:50.121 --> 00:24:56.858
+4n, none of them is a multiple of p squared.
+For n equals 2: 9 is bigger than 8. The
+
+238
+00:24:56.858 --> 00:25:03.034
+same happens at z squared, where m is
+3. Then p never enters the denominator.
+
+239
+00:25:04.983 --> 00:25:11.359
+Time to recap, and to tick off our card.
+uₙ and vₙ come from integrating hₙ, and p
+
+240
+00:25:11.359 --> 00:25:17.734
+can only enter where we divide by a multiple
+of p. Suppose the integrand is a p-th
+
+241
+00:25:17.734 --> 00:25:24.187
+power, multiplied by a leftover, and the
+leftover integrates without dividing by p.
+
+242
+00:25:24.187 --> 00:25:29.940
+Then the product rule turns the integrand
+into a derivative, minus p times
+
+243
+00:25:29.940 --> 00:25:30.717
+something.
+
+244
+00:25:31.267 --> 00:25:37.431
+And that p pays for every division by p,
+since p squared is bigger than 4n: for n
+
+245
+00:25:37.431 --> 00:25:43.520
+equals 2, 9 is bigger than 8. So the answer
+to our question is yes, whenever the
+
+246
+00:25:43.520 --> 00:25:48.163
+integrand splits like that. What
+is left: when does it split?
+
+247
+00:25:54.200 --> 00:26:03.192
+Recall the coordinates of episode 3: W
+equals z plus 2 over z, and Y equals z minus
+
+248
+00:26:03.192 --> 00:26:12.077
+2 over z. In them, hₙ is W minus 3 to the
+5n, times W minus 2 to the 3n, over Y to
+
+249
+00:26:12.077 --> 00:26:14.785
+the 4n, times one over z.
+
+250
+00:26:15.333 --> 00:26:22.651
+To split off a p-th power, try it first
+with numbers: n equals 2 and p equals 3.
+
+251
+00:26:22.651 --> 00:26:30.242
+Then h₂ has 10 factors W minus 3, 6 factors
+W minus 2, and 8 factors Y below, times
+
+252
+00:26:30.242 --> 00:26:31.248
+one over z.
+
+253
+00:26:31.783 --> 00:26:39.386
+Deal each kind into 3 equal rows, as far as
+it goes. The 10 factors W minus 3 make 3
+
+254
+00:26:39.386 --> 00:26:46.627
+rows of 3, with 1 left over. The 6 factors
+W minus 2 make 3 rows of 2, with none
+
+255
+00:26:46.627 --> 00:26:52.600
+left over. And the 8 factors Y make
+3 rows of 2, with 2 left over.
+
+256
+00:26:53.150 --> 00:26:59.823
+The 3 rows come out identical. Each row is
+the same fraction, and that is the g we
+
+257
+00:26:59.823 --> 00:27:06.414
+were looking for: three rows make g cubed.
+What does not fit stays outside: one W
+
+258
+00:27:06.414 --> 00:27:11.948
+minus 3 on top, two Y below, and
+the one over z. That leftover is ω.
+
+259
+00:27:14.483 --> 00:27:21.934
+In general, deal the same way into p rows.
+The row lengths are 5n, 3n and 4n over p,
+
+260
+00:27:21.934 --> 00:27:29.118
+rounded down to whole numbers: here, 10
+over 3 is 3 and a third, rounded down, 3.
+
+261
+00:27:29.118 --> 00:27:36.125
+What is left over is the remainder, smaller
+than p. So g has the row lengths as
+
+262
+00:27:36.125 --> 00:27:38.875
+exponents, and ω the leftovers.
+
+263
+00:27:40.017 --> 00:27:46.155
+Then hₙ equals g to the p, times ω. This
+split works for every prime. The question
+
+264
+00:27:46.155 --> 00:27:51.844
+is whether the leftover is the derivative
+of some p-integral function. Three
+
+265
+00:27:51.844 --> 00:27:57.907
+requirements do the job: one makes sure
+that one factor p is enough, and two make
+
+266
+00:27:57.907 --> 00:28:01.201
+sure that the leftover
+is such a derivative.
+
+267
+00:28:01.750 --> 00:28:07.272
+The first we know from the last part: p
+squared must be bigger than 4n, so that one
+
+268
+00:28:07.272 --> 00:28:08.536
+factor p is enough.
+
+269
+00:28:09.083 --> 00:28:17.009
+The second: δ must be even. The reason is
+the symmetry of episode 3: replace z by 2
+
+270
+00:28:17.009 --> 00:28:24.648
+over z. W is z plus 2 over z. It becomes
+2 over z plus z: the same W, unchanged.
+
+271
+00:28:25.183 --> 00:28:32.542
+Y is z minus 2 over z. It becomes 2 over
+z minus z, which is minus Y: one minus
+
+272
+00:28:32.542 --> 00:28:33.007
+sign.
+
+273
+00:28:33.550 --> 00:28:42.433
+Now dz over z. Write z as 2 over w. Then dz
+is minus 2 over w squared, times dw, and
+
+274
+00:28:42.433 --> 00:28:51.105
+one over z is w over 2. Multiply them: dz
+over z is minus dw over w. Another minus
+
+275
+00:28:51.105 --> 00:28:59.989
+sign. It comes from dz and one over z
+together: one over z alone just becomes w over
+
+276
+00:28:59.989 --> 00:29:00.200
+2.
+
+277
+00:29:00.750 --> 00:29:07.656
+Now count the minus signs in the leftover
+times dz. Each of the δ factors Y at the
+
+278
+00:29:07.656 --> 00:29:13.130
+bottom gives one: minus 1 to the
+δ. And dz over z gives one more.
+
+279
+00:29:14.167 --> 00:29:21.437
+In our example, δ is 2, since 8 is 3 times
+2, plus 2. The two signs from Y cancel,
+
+280
+00:29:21.437 --> 00:29:28.531
+the one from dz over z remains, and the
+leftover times dz flips its sign. With δ
+
+281
+00:29:28.531 --> 00:29:35.624
+equals 1, the sign from Y and the sign
+from dz over z cancel: nothing flips. Our
+
+282
+00:29:35.624 --> 00:29:43.072
+integrand has Y to the 4n, an even power,
+so it flips, just like the leftover with δ
+
+283
+00:29:43.072 --> 00:29:43.870
+equals 2.
+
+284
+00:29:45.017 --> 00:29:51.618
+Why does the flip matter? It is what kept
+logarithms away from plus and minus √2 in
+
+285
+00:29:51.618 --> 00:29:57.822
+episode 3: the loop integral around √2
+equals its own negative, so it is zero.
+
+286
+00:30:00.167 --> 00:30:06.940
+With an odd power of Y, a logarithm can
+appear: one over Y z is one over z squared
+
+287
+00:30:06.940 --> 00:30:13.631
+minus 2, and that integrates to a logarithm.
+Since 4n is even, and p is odd, as 2
+
+288
+00:30:13.631 --> 00:30:20.405
+never passes the first test, δ is even
+exactly when the whole part of 4n over p is
+
+289
+00:30:20.405 --> 00:30:20.818
+even.
+
+290
+00:30:25.667 --> 00:30:33.168
+The third test is about the leftovers. In
+our example, one W minus 3 and no W minus
+
+291
+00:30:33.168 --> 00:30:40.760
+2 are left over on top, and two Y below:
+fewer leftover factors on top than below, 1
+
+292
+00:30:40.760 --> 00:30:45.640
+against 2. In general, α₁
+plus α₂ must be less than δ.
+
+293
+00:30:46.183 --> 00:30:53.638
+Why? Count the powers of z near z equals 0,
+where 2 over z is huge. There, W minus 3
+
+294
+00:30:53.638 --> 00:31:01.003
+is about 2 over z, and so is W minus 2:
+each leftover on top brings a one over z. Y
+
+295
+00:31:01.003 --> 00:31:08.457
+is about minus 2 over z, so each Y below
+brings back a z. And there is the extra one
+
+296
+00:31:08.457 --> 00:31:09.079
+over z.
+
+297
+00:31:09.617 --> 00:31:17.632
+In our example: one over z from the W
+minus 3, z squared from the two Y, and the
+
+298
+00:31:17.632 --> 00:31:25.847
+extra one over z. Together, z to the 0: no
+pole at 0. In general, ω behaves like z
+
+299
+00:31:25.847 --> 00:31:34.263
+to the power δ, minus α₁, minus α₂, minus
+1. No pole at 0 exactly when α₁ plus α₂ is
+
+300
+00:31:34.263 --> 00:31:35.466
+less than δ.
+
+301
+00:31:37.400 --> 00:31:43.611
+Why does that matter, when the logarithm
+at 0 gave us π? Because the product rule
+
+302
+00:31:43.611 --> 00:31:49.821
+trick needs capital G to be a fraction of
+polynomials, and a one over z term in ω
+
+303
+00:31:49.821 --> 00:31:56.185
+would integrate to a logarithm. So no
+logarithm anywhere: not at plus and minus √2,
+
+304
+00:31:56.185 --> 00:31:57.182
+and not at 0.
+
+305
+00:31:58.317 --> 00:32:05.136
+The same test has a second job: integrating
+ω never divides by p. The paper
+
+306
+00:32:05.136 --> 00:32:12.592
+integrates ω with the step-by-step formula
+of the last part. It divides only by 8,
+
+307
+00:32:12.592 --> 00:32:19.866
+by odd numbers below δ, and by whole
+numbers up to α₁ plus α₂. p is odd, so 8 is
+
+308
+00:32:19.866 --> 00:32:27.504
+harmless. δ is a remainder, so it is below
+p. And the test keeps α₁ plus α₂ below δ.
+
+309
+00:32:27.504 --> 00:32:30.686
+So none of them is a multiple of p.
+
+310
+00:32:31.233 --> 00:32:39.139
+Together, this is the paper's Definition
+1.4. A prime p is removable for n if: p
+
+311
+00:32:39.139 --> 00:32:47.143
+squared is bigger than 4n; the whole part
+of 4n over p is even; and α₁ plus α₂ is
+
+312
+00:32:47.143 --> 00:32:55.444
+less than δ. Here α₁, α₂ and δ are the
+remainders of 5n, 3n and 4n divided by p: our
+
+313
+00:32:55.444 --> 00:33:02.855
+leftover counts. For every removable
+prime, uₙ has no p in its denominator.
+
+314
+00:33:03.400 --> 00:33:09.691
+So we can divide the removable primes out
+of the least common multiple. Dₙ equals
+
+315
+00:33:09.691 --> 00:33:16.061
+the least common multiple of 1 through 4n,
+divided by the product of the removable
+
+316
+00:33:16.061 --> 00:33:22.274
+primes up to 4n. Each of them appears in
+the least common multiple exactly once,
+
+317
+00:33:22.274 --> 00:33:27.401
+since its square is bigger than
+4n, so Dₙ is still a whole number.
+
+318
+00:33:29.750 --> 00:33:36.714
+Now read the three tests off the rows of
+our example: 3 squared, 9, is bigger than
+
+319
+00:33:36.714 --> 00:33:43.847
+8; each row holds 2 factors Y, an even
+number; and 1 leftover on top is fewer than 2
+
+320
+00:33:43.847 --> 00:33:47.584
+below. All three tests
+pass: 3 is removable.
+
+321
+00:33:48.133 --> 00:33:55.420
+So the split is the one we dealt: g is W
+minus 3 cubed, times W minus 2 squared,
+
+322
+00:33:55.420 --> 00:34:01.705
+over Y squared, and ω is W minus 3,
+over Y squared, times one over z.
+
+323
+00:34:02.750 --> 00:34:09.907
+In terms of z, the leftover is z minus 1,
+times z minus 2, over z squared minus 2,
+
+324
+00:34:09.907 --> 00:34:17.064
+squared. And it is the derivative of
+something simple: 3W minus 8, over 8Y, as the
+
+325
+00:34:17.064 --> 00:34:23.610
+quotient rule confirms. Its only
+denominator is 8: no 3 in any denominator.
+
+326
+00:34:24.950 --> 00:34:31.482
+Now the payoff: expand h₂ into partial
+fractions. These are the three kinds of
+
+327
+00:34:31.482 --> 00:34:38.516
+pieces from the start of this episode: powers
+of z, powers of one over z, and powers
+
+328
+00:34:38.516 --> 00:34:41.614
+of one over z minus √2 and z plus √2.
+
+329
+00:34:42.150 --> 00:34:49.026
+Integrating each piece divides by a number:
+z to the j by j plus 1, and a pole to
+
+330
+00:34:49.026 --> 00:34:55.987
+the power k by k minus 1. So give each
+piece a tile, in the column of that number.
+
+331
+00:34:55.987 --> 00:35:03.118
+One over z to the fourth divides by 3: column
+3. z to the fifth divides by 6: column
+
+332
+00:35:03.118 --> 00:35:03.288
+6.
+
+333
+00:35:03.833 --> 00:35:09.550
+The first powers of the poles get no tile:
+they integrate to logarithms, without
+
+334
+00:35:09.550 --> 00:35:12.765
+dividing. All the other
+pieces fill 30 tiles.
+
+335
+00:35:13.300 --> 00:35:19.901
+Now tick a tile when its coefficient is a
+multiple of 3. In the two columns where we
+
+336
+00:35:19.901 --> 00:35:25.324
+divide by 3 and by 6, all 8 are;
+elsewhere only 4 of 22, by accident.
+
+337
+00:35:26.367 --> 00:35:32.845
+It is the pattern of the cube from the
+last part: there, the divisions by 3 and 6
+
+338
+00:35:32.845 --> 00:35:39.563
+met the coefficients 21 and 6, and cancelled.
+Here too, every coefficient in columns
+
+339
+00:35:39.563 --> 00:35:46.202
+3 and 6 brings its own 3, as the product
+rule promised, so every division by 3 or 6
+
+340
+00:35:46.202 --> 00:35:49.481
+cancels. No 3 is left in any denominator.
+
+341
+00:35:52.017 --> 00:35:58.382
+Recap: a prime is removable when the integrand
+splits into a p-th power, multiplied
+
+342
+00:35:58.382 --> 00:36:04.670
+by a leftover with small exponents, an even
+power of Y, and no pole at 0. Then the
+
+343
+00:36:04.670 --> 00:36:10.959
+product rule makes p cancel. Next: how many
+primes pass the tests, and how much do
+
+344
+00:36:10.959 --> 00:36:11.725
+they save?
+
+345
+00:36:17.767 --> 00:36:25.593
+Take a large prime, one whose square is
+bigger than 4n. The other two tests use the
+
+346
+00:36:25.593 --> 00:36:33.042
+whole part of 4n over p and the remainders,
+but they depend on a single number.
+
+347
+00:36:33.042 --> 00:36:40.963
+Split n over p into its whole part, k, and
+its fractional part, x; the single number
+
+348
+00:36:40.963 --> 00:36:48.695
+is x. For n equals 21 and p equals 17: 21
+over 17 is about 1.235, so k is 1, and x
+
+349
+00:36:48.695 --> 00:36:50.110
+is about 0.235.
+
+350
+00:36:50.650 --> 00:36:59.503
+Why? n over p is k, plus x, with k a whole
+number. Then 5n over p is 5 times k, plus
+
+351
+00:36:59.503 --> 00:37:08.039
+5x. So the remainder of 5n, as a fraction
+of p, is the fractional part of 5x. The
+
+352
+00:37:08.039 --> 00:37:10.042
+same for 3n and 4n.
+
+353
+00:37:10.583 --> 00:37:17.363
+And the whole part of 4n over p is 4 times
+k, plus the whole part of 4x. 4 times k
+
+354
+00:37:17.363 --> 00:37:24.060
+is even, so whether the whole part of 4n
+over p is even depends only on the whole
+
+355
+00:37:24.060 --> 00:37:24.969
+part of 4x.
+
+356
+00:37:25.517 --> 00:37:32.780
+So the two tests become: the whole part
+of 4x is even; and the fractional part of
+
+357
+00:37:32.780 --> 00:37:40.133
+5x, plus the fractional part of 3x, is less
+than the fractional part of 4x. Let us
+
+358
+00:37:40.133 --> 00:37:43.271
+draw both sides, for x from 0 to 1.
+
+359
+00:37:43.817 --> 00:37:50.254
+The solid sawtooth is the fractional part
+of 5x plus that of 3x. The dashed one is
+
+360
+00:37:50.254 --> 00:37:56.849
+the fractional part of 4x. Grey marks where
+the whole part of 4x is odd. Solid below
+
+361
+00:37:56.849 --> 00:38:03.443
+dashed, outside the grey: that happens in
+exactly two windows. From one fifth to one
+
+362
+00:38:03.443 --> 00:38:07.133
+quarter, and from two
+thirds to three quarters.
+
+363
+00:38:07.667 --> 00:38:14.129
+Between two fifths and one half, solid is
+below dashed as well, but that stretch is
+
+364
+00:38:14.129 --> 00:38:20.358
+grey: there the whole part of 4n over p
+is odd. Is that just a technicality? Our
+
+365
+00:38:20.358 --> 00:38:26.431
+experiment says no. Up to n equals 200,
+primes that failed only this test were
+
+366
+00:38:26.431 --> 00:38:29.000
+missing just 6 times out of 2085.
+
+367
+00:38:29.550 --> 00:38:37.021
+Check the examples. n equals 2 and p equals
+3: two thirds, right at the start of the
+
+368
+00:38:37.021 --> 00:38:44.403
+second window. A bigger one: n equals 21.
+Of the primes between √84, about 9.2, and
+
+369
+00:38:44.403 --> 00:38:51.607
+84, exactly three land in a window: 17 in
+the first, 29 and 31 in the second. And
+
+370
+00:38:51.607 --> 00:38:57.566
+the computer confirms: none of them
+divides the denominator of u₂₁.
+
+371
+00:38:58.900 --> 00:39:05.108
+Now turn it around. For a fixed n, which
+primes fall into a window? Start with the
+
+372
+00:39:05.108 --> 00:39:11.316
+whole part k equals 0: n over p itself lies
+between two thirds and three quarters.
+
+373
+00:39:11.316 --> 00:39:17.600
+Flip the fraction: then p lies between n
+over three quarters and n over two thirds,
+
+374
+00:39:17.600 --> 00:39:21.840
+that is, between four thirds
+of n and three halves of n.
+
+375
+00:39:24.283 --> 00:39:30.893
+For k equals 1, n over p lies between 1
+plus two thirds and 1 plus three quarters,
+
+376
+00:39:30.893 --> 00:39:37.342
+so p lies between four sevenths of n and
+three fifths of n. So each whole part k
+
+377
+00:39:37.342 --> 00:39:43.629
+gives its own band, by the same flip.
+The first window gives bands too, from k
+
+378
+00:39:43.629 --> 00:39:49.836
+equals 1 on: its band for k equals 0
+lies above 4n, where there is nothing to
+
+379
+00:39:49.836 --> 00:39:53.867
+remove. Larger k give
+smaller bands, further left.
+
+380
+00:39:55.200 --> 00:40:02.252
+Here are the primes up to 2000, for n equals
+500, one tick each. Now mark the bands
+
+381
+00:40:02.252 --> 00:40:09.050
+in gold: a prime in a band would be
+removable. The biggest band, for k equals 0,
+
+382
+00:40:09.050 --> 00:40:16.018
+runs from about 667 to 750. Then come
+smaller and smaller bands, closer and closer
+
+383
+00:40:16.018 --> 00:40:22.900
+together. The primes inside the bands turn
+gold: 11 in the biggest band, a few in
+
+384
+00:40:22.900 --> 00:40:28.338
+the smaller ones. Most of the
+narrow bands hold no prime at all.
+
+385
+00:40:28.883 --> 00:40:34.656
+How much do they save? Remember the
+staircase: by the prime number theorem, the
+
+386
+00:40:34.656 --> 00:40:40.209
+primes in any stretch of the axis add
+about the length of the stretch to the
+
+387
+00:40:40.209 --> 00:40:46.347
+logarithm. The whole axis, from 0 to 4n,
+gives the least common multiple, about e to
+
+388
+00:40:46.347 --> 00:40:50.220
+the 4n. So each band saves
+its length, in units of n.
+
+389
+00:40:50.767 --> 00:40:56.333
+The band for k equals 0, from four thirds
+to three halves of n, has length one
+
+390
+00:40:56.333 --> 00:41:01.900
+sixth. The two bands for k equals 1 are
+much shorter, one thirty-fifth and one
+
+391
+00:41:01.900 --> 00:41:05.611
+thirtieth, and as k grows,
+the bands keep shrinking.
+
+392
+00:41:08.650 --> 00:41:15.459
+Now cut all the bands out and slide them
+together. The first three are the big ones;
+
+393
+00:41:15.459 --> 00:41:22.269
+after them the pieces get tiny fast. All
+together they make about 0.294, in units of
+
+394
+00:41:22.269 --> 00:41:27.132
+n: the paper calls this number
+ϖ, a variant of the letter π.
+
+395
+00:41:27.667 --> 00:41:34.483
+So the removable primes multiply to about
+e to the ϖ n, and what is left of the axis
+
+396
+00:41:34.483 --> 00:41:41.218
+is Dₙ: about e to the 4 minus ϖ, times n.
+The rate drops from 4 to about 3.706. The
+
+397
+00:41:41.218 --> 00:41:47.710
+formal proof counts only the bands with
+k below a hundred thousand; they all lie
+
+398
+00:41:47.710 --> 00:41:53.959
+above n over a hundred thousand. Leaving
+out the tiny bands further left, and
+
+399
+00:41:53.959 --> 00:41:58.097
+rounding, costs less than
+3 millionths in the rate.
+
+400
+00:41:58.633 --> 00:42:05.609
+Does the real Dₙ follow? The paper reports
+one over n times the log of Dₙ for n from
+
+401
+00:42:05.609 --> 00:42:12.336
+ten thousand to ten million. All four
+values lie within about a thousandth of the
+
+402
+00:42:12.336 --> 00:42:18.399
+limit, 3.706. How they wobble on the
+way is a story for the last episode.
+
+403
+00:42:18.933 --> 00:42:26.058
+Removing primes with windows is a classical
+trick: Hata used a window in 1993, and
+
+404
+00:42:26.058 --> 00:42:32.575
+Zeilberger and Zudilin used one too.
+What is new here is which windows this
+
+405
+00:42:32.575 --> 00:42:39.787
+integrand allows: two families of them,
+worth ϖ, about 0.294. With that, the ledger
+
+406
+00:42:39.787 --> 00:42:40.829
+is complete.
+
+407
+00:42:47.050 --> 00:42:53.521
+Time to put everything together. qₙπ minus
+pₙ is Dₙ times Jₙ: a linear form in π
+
+408
+00:42:53.521 --> 00:42:59.587
+with whole numbers. Whole numbers,
+because every shield runs on the integer
+
+409
+00:42:59.587 --> 00:43:06.300
+principle: a nonzero whole number is at
+least 1. That is why this whole episode had
+
+410
+00:43:06.300 --> 00:43:08.484
+to clear every denominator.
+
+411
+00:43:09.833 --> 00:43:18.335
+The ledger, now as bars. vₙ grows at rate
+r, about 10.54: the log of f at its lowest
+
+412
+00:43:18.335 --> 00:43:26.635
+point between minus √2 and 0. Jₙ shrinks
+at rate s, at least 6.53: the two passes.
+
+413
+00:43:26.635 --> 00:43:31.493
+And Dₙ grows at rate C,
+about 3.706: the primes.
+
+414
+00:43:32.033 --> 00:43:41.587
+qₙ is Dₙ times vₙ, so its bar is r with C
+added on: σ, about 14.25. The forms are Dₙ
+
+415
+00:43:41.587 --> 00:43:48.184
+times Jₙ, so their bar is s
+with C cut off: τ, about 2.82.
+
+416
+00:43:48.733 --> 00:43:54.878
+Hata's lemma asks how many short bars
+fit into the long one: about 5.04.
+
+417
+00:43:57.317 --> 00:44:05.661
+Hata's lemma needs the growth rate as a
+genuine limit, and it is one: r by Fekete's
+
+418
+00:44:05.661 --> 00:44:13.804
+lemma, C by the prime number theorem. So
+μ of π is at most 1 plus σ over τ, which
+
+419
+00:44:13.804 --> 00:44:20.038
+with the exact bounds is 6.04459
+and so on: just below 6.0446.
+
+420
+00:44:22.083 --> 00:44:30.231
+That is the main theorem of the paper: μ of
+π is at most 6.0446. Every ceiling above
+
+421
+00:44:30.231 --> 00:44:38.087
+6.0446 is broken by only finitely many
+fractions. Two famous results come in from
+
+422
+00:44:38.087 --> 00:44:46.040
+outside: π is irrational, as Lambert showed
+in 1761, and the prime number theorem,
+
+423
+00:44:46.040 --> 00:44:48.853
+used only for the size of Dₙ.
+
+424
+00:44:50.200 --> 00:44:57.635
+We can watch it happen. These are the actual
+integers qₙ and pₙ, for n from 1 to 60,
+
+425
+00:44:57.635 --> 00:45:04.982
+computed exactly. On the left, the logarithm
+of qₙ: it climbs with a slope of about
+
+426
+00:45:04.982 --> 00:45:09.319
+14.26, very close to σ,
+which is a long-run rate.
+
+427
+00:45:09.867 --> 00:45:16.808
+On the right, the logarithm of the size
+of qₙπ minus pₙ: it falls with a slope of
+
+428
+00:45:16.808 --> 00:45:19.721
+about minus 2.8, close to minus τ.
+
+429
+00:45:21.267 --> 00:45:27.815
+The wiggles have two sources: the irregular
+primes in Dₙ, and Jₙ itself, whose two
+
+430
+00:45:27.815 --> 00:45:34.283
+strides, one over each pass, sometimes
+nearly cancel. These are real shields. The
+
+431
+00:45:34.283 --> 00:45:40.511
+one for n equals 60 alone protects every
+denominator up to about 10 to the 71,
+
+432
+00:45:40.511 --> 00:45:42.428
+except its own fraction.
+
+433
+00:45:42.967 --> 00:45:49.532
+And they hand over to each other, as in
+the relay of episode 2: each new shield
+
+434
+00:45:49.532 --> 00:45:56.512
+reaches, on average, about 1.2 digits further,
+and the relay never ends. In the long
+
+435
+00:45:56.512 --> 00:46:03.493
+run, it keeps every fraction with a large
+denominator farther from π than about b to
+
+436
+00:46:03.493 --> 00:46:04.906
+the minus 6.0446.
+
+437
+00:46:06.250 --> 00:46:13.026
+What did each ingredient buy? Let us switch
+them off, one at a time, and watch the
+
+438
+00:46:13.026 --> 00:46:19.801
+bound move. Without the removable primes,
+it jumps back to about 6.75. Without the
+
+439
+00:46:19.801 --> 00:46:26.412
+mountain passes, walking straight across
+instead, it jumps to about 7.02: barely
+
+440
+00:46:26.412 --> 00:46:29.800
+better than the published record, 7.1032.
+
+441
+00:46:30.340 --> 00:46:34.104
+With everything together: 6.0446.
+
+442
+00:46:35.854 --> 00:46:41.622
+The dashed line is 2π. Only the full
+combination lands to its left: the
+
+443
+00:46:41.622 --> 00:46:48.365
+irrationality exponent of π is now known
+to be less than 2π. The primes that cancel
+
+444
+00:46:48.365 --> 00:46:55.026
+are worth seven tenths, and the passes
+about a whole unit. Why so much? C is taken
+
+445
+00:46:55.026 --> 00:47:01.688
+away from the small rate s, so shaving
+0.294 off C makes the short bar more than a
+
+446
+00:47:01.688 --> 00:47:02.744
+tenth longer.
+
+447
+00:47:04.087 --> 00:47:11.166
+What we have now: the integrals Jₙ, made
+whole by Dₙ, are a factory of shields, and
+
+448
+00:47:11.166 --> 00:47:17.392
+μ of π is at most 6.0446. But read the
+definition of μ once more. It says
+
+449
+00:47:17.392 --> 00:47:24.556
+'eventually': for any ν above 6.0446, every
+fraction with a large enough denominator
+
+450
+00:47:24.556 --> 00:47:31.379
+stays farther from π than b to the minus
+ν. How large is large enough? The proof
+
+451
+00:47:31.379 --> 00:47:32.488
+does not say.
+
+452
+00:47:33.032 --> 00:47:39.534
+Next time, in the last episode: how to make
+every constant explicit, how the paper
+
+453
+00:47:39.534 --> 00:47:46.194
+shows that every fraction, from denominator
+2 on, stays farther from π than b to the
+
+454
+00:47:46.194 --> 00:47:50.635
+minus 6.0455, and how we know
+that all of this is right.

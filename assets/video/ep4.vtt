@@ -1,0 +1,2338 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:07.478
+Previously: we built an integral that makes
+π. Jₙ is minus i times the integral of f
+
+2
+00:00:07.478 --> 00:00:14.690
+to the n, times dz over z, along the
+straight path from 1 minus i to 1 plus i. It
+
+3
+00:00:14.690 --> 00:00:21.901
+always comes out as a rational number plus
+a rational multiple of π: Jₙ equals uₙ
+
+4
+00:00:21.901 --> 00:00:23.325
+plus vₙ times π.
+
+5
+00:00:23.867 --> 00:00:33.092
+For n equals 1, it reproduced Zu Chongzhi's
+fraction: J₁ is 7345 halves, times the
+
+6
+00:00:33.092 --> 00:00:42.317
+difference π minus 355/113. Multiplying by
+a common denominator Dₙ turns uₙ and vₙ
+
+7
+00:00:42.317 --> 00:00:51.430
+into whole numbers, and Dₙ times Jₙ becomes
+a linear form qₙπ minus pₙ: a shield.
+
+8
+00:00:53.800 --> 00:01:01.002
+How good the shields are depends on three
+rates: r, how fast vₙ grows; s, how fast
+
+9
+00:01:01.002 --> 00:01:08.117
+Jₙ shrinks; and C, how fast the denominators
+Dₙ grow. The forms shrink at rate τ,
+
+10
+00:01:08.117 --> 00:01:15.495
+which is s minus C; their coefficients grow
+at rate σ, which is r plus C; and μ of π
+
+11
+00:01:15.495 --> 00:01:17.866
+is at most 1 plus σ over τ.
+
+12
+00:01:25.100 --> 00:01:31.162
+This episode measures two of the three
+rates, s and r. Both are decided by the same
+
+13
+00:01:31.162 --> 00:01:35.691
+picture: a landscape with pits,
+volcanoes and mountain passes.
+
+14
+00:01:38.833 --> 00:01:45.055
+We start with s. How small is Jₙ? We can
+compute it exactly for small n, but we need
+
+15
+00:01:45.055 --> 00:01:51.202
+a bound that holds for every n. For that
+we need one simple tool: a way to estimate
+
+16
+00:01:51.202 --> 00:01:53.646
+an integral without computing it.
+
+17
+00:01:55.483 --> 00:02:02.589
+Here's the tool, first on a real integral
+from episode 3: the area under x times 1
+
+18
+00:02:02.589 --> 00:02:09.522
+minus x, to the 4th power, from 0 to 1.
+x times 1 minus x is never more than one
+
+19
+00:02:09.522 --> 00:02:16.628
+quarter, so the curve never rises above
+one quarter to the fourth, which is 1 over
+
+20
+00:02:16.628 --> 00:02:23.560
+256. So the whole area fits inside a
+rectangle of width 1 and height 1 over 256.
+
+21
+00:02:24.100 --> 00:02:30.764
+So the integral is at most 1 over 256. Its
+true value is 1 over 630: the rectangle
+
+22
+00:02:30.764 --> 00:02:37.509
+overestimates, but it's in the right ballpark.
+In words: an integral is at most the
+
+23
+00:02:37.509 --> 00:02:42.791
+length of the interval, times the
+largest value of the integrand.
+
+24
+00:02:45.133 --> 00:02:50.610
+The same rule holds along a path in the
+complex plane. Chop the path into small
+
+25
+00:02:50.610 --> 00:02:56.433
+steps. Each piece of the integral, the
+integrand times a step, has a size of at most
+
+26
+00:02:56.433 --> 00:03:00.940
+the largest size of the integrand,
+times the length of that step.
+
+27
+00:03:01.483 --> 00:03:06.944
+And the size of a sum is at most the sum
+of the sizes, as in episode 2. Adding up
+
+28
+00:03:06.944 --> 00:03:10.046
+the step lengths gives
+the length of the path.
+
+29
+00:03:12.517 --> 00:03:18.413
+So: the size of an integral along a path
+is at most the length of the path, times
+
+30
+00:03:18.413 --> 00:03:24.455
+the largest size of the integrand on it.
+This simple rule will carry us through the
+
+31
+00:03:24.455 --> 00:03:26.420
+first half of this episode.
+
+32
+00:03:29.167 --> 00:03:36.100
+Apply it to Jₙ: the straight path has length
+2, and on it, z is at least 1 in size,
+
+33
+00:03:36.100 --> 00:03:42.949
+so one over z is at most 1. What's left is
+f to the n. So the absolute value of Jₙ
+
+34
+00:03:42.949 --> 00:03:49.632
+is at most 2, times the largest size of
+f on the path, raised to the n-th power.
+
+35
+00:03:52.368 --> 00:03:59.317
+Everything now hangs on one number: the
+highest value of the size of f along the
+
+36
+00:03:59.317 --> 00:04:06.612
+path. Here is the size of f along the segment
+from 1 minus i to 1 plus i. It is zero
+
+37
+00:04:06.612 --> 00:04:13.213
+at both ends and in the middle, where
+f has zeros, and rises to two humps in
+
+38
+00:04:13.213 --> 00:04:16.601
+between. The top is tiny: about 0.0023.
+
+39
+00:04:17.749 --> 00:04:24.450
+Now raise it to the n-th power, and rescale
+each curve so that its top is at height
+
+40
+00:04:24.450 --> 00:04:31.231
+1. n equals 1: two broad humps. n equals
+10: narrower. n equals 30: two thin spikes.
+
+41
+00:04:34.071 --> 00:04:41.342
+Why does that happen? Compare 0.9 and 0.8:
+not very different. But 0.9 to the 60 is
+
+42
+00:04:41.342 --> 00:04:48.175
+more than a thousand times bigger than
+0.8 to the 60. Under an n-th power, the
+
+43
+00:04:48.175 --> 00:04:53.081
+larger number wins by a factor
+that grows exponentially.
+
+44
+00:04:55.421 --> 00:05:01.532
+So every point lower than the top fades
+away. At n equals 30, almost all of the area
+
+45
+00:05:01.532 --> 00:05:07.570
+under the size curve sits within a thin
+sliver around the two peaks. So even adding
+
+46
+00:05:07.570 --> 00:05:13.607
+up the sizes exactly, instead of using a
+rectangle, would give the same rate as the
+
+47
+00:05:13.607 --> 00:05:19.645
+highest point alone. For large n, only the
+highest point matters: the highest point
+
+48
+00:05:19.645 --> 00:05:21.173
+decides the estimate.
+
+49
+00:05:24.023 --> 00:05:30.184
+One convention makes the rates easy to
+read: we measure height by the logarithm of
+
+50
+00:05:30.184 --> 00:05:36.419
+the size of f. Then f to the n simply has
+n times the height. So the absolute value
+
+51
+00:05:36.419 --> 00:05:42.730
+of Jₙ is at most 2 times e to the power n
+times the height of the highest point. The
+
+52
+00:05:42.730 --> 00:05:46.937
+decay rate this estimate can
+prove is minus that height.
+
+53
+00:05:53.883 --> 00:06:02.117
+Here are the heights along our straight
+path, the log of the size of f, from 1 minus
+
+54
+00:06:02.117 --> 00:06:10.057
+i up to 1 plus i. The two humps top out
+at minus 6.0709, the log of the 0.0023 we
+
+55
+00:06:10.057 --> 00:06:18.193
+just saw. So the absolute value of Jₙ is
+at most 2 times e to the minus 6.07 n: the
+
+56
+00:06:18.193 --> 00:06:22.604
+straight path proves
+that s is at least 6.07.
+
+57
+00:06:24.950 --> 00:06:32.998
+Is that good enough? Let's see where it
+would lead. Take the values of r and C that
+
+58
+00:06:32.998 --> 00:06:40.948
+we'll find later, in this episode and the
+next, and put s equal to 6.0709 into the
+
+59
+00:06:40.948 --> 00:06:48.996
+bound. We'd get μ of π at most 7.0241:
+barely better than the published record from
+
+60
+00:06:48.996 --> 00:06:52.293
+2020, 7.1032, and far from 6.0446.
+
+61
+00:06:54.633 --> 00:07:00.818
+But this estimate is far too pessimistic.
+Here are the true values of Jₙ, computed
+
+62
+00:07:00.818 --> 00:07:07.003
+exactly, for n up to 60, on a log scale.
+Next to them, the estimate. The dots fall
+
+63
+00:07:07.003 --> 00:07:10.699
+faster than the line, and
+the gap keeps widening.
+
+64
+00:07:11.233 --> 00:07:17.348
+Zoom in at n equals 60. There the estimate
+is too big by a factor of about 17
+
+65
+00:07:17.348 --> 00:07:18.063
+trillion.
+
+66
+00:07:20.600 --> 00:07:26.804
+Where does the difference go? Let's look
+at the values we're adding up. Write the
+
+67
+00:07:26.804 --> 00:07:33.238
+path as z equals 1 plus i t, with t running
+from minus 1 to 1; then Jₙ is simply the
+
+68
+00:07:33.238 --> 00:07:39.595
+integral over t of f to the n over z. Pick
+one point z on the path. There, f to the
+
+69
+00:07:39.595 --> 00:07:45.645
+n over z is one complex number, and we
+draw it as an arrow, with a length and a
+
+70
+00:07:45.645 --> 00:07:46.411
+direction.
+
+71
+00:07:46.950 --> 00:07:53.176
+Now do this at 501 evenly spaced points,
+from one end of the path to the other, for
+
+72
+00:07:53.176 --> 00:07:59.103
+n equals 10, and attach each arrow to its
+own point. The values are tiny, so we
+
+73
+00:07:59.103 --> 00:08:05.329
+enlarge all the arrows by the same factor.
+Their lengths rise and fall with the two
+
+74
+00:08:05.329 --> 00:08:05.779
+humps.
+
+75
+00:08:06.367 --> 00:08:11.434
+But look at their directions: they spin.
+Even in the short stretch where the arrows
+
+76
+00:08:11.434 --> 00:08:15.708
+are longer than half the longest one,
+the direction makes a full turn.
+
+77
+00:08:18.550 --> 00:08:23.774
+The integral adds them up. So how do you
+add complex numbers? As arrows: put the
+
+78
+00:08:23.774 --> 00:08:29.259
+tail of the second arrow on the head of the
+first, then the tail of the third on the
+
+79
+00:08:29.259 --> 00:08:34.614
+head of the second. The sum is the arrow
+from the very first tail to the very last
+
+80
+00:08:34.614 --> 00:08:34.941
+head.
+
+81
+00:08:35.483 --> 00:08:42.688
+And the integral is such a sum. As at the
+start of this episode, chop the path into
+
+82
+00:08:42.688 --> 00:08:49.979
+small steps. Our 501 points do the chopping.
+Lay the path on its side and number the
+
+83
+00:08:49.979 --> 00:08:57.270
+points: point 1 sits at 1 minus i, and point
+501 at 1 plus i. Step 1 runs from point
+
+84
+00:08:57.270 --> 00:09:04.474
+1 to point 2, step 2 from point 2 to point
+3, and so on, up to step 500, from point
+
+85
+00:09:04.474 --> 00:09:11.591
+500 to point 501. So there is one step
+fewer than points: 500 steps. The path is 2
+
+86
+00:09:11.591 --> 00:09:18.622
+long, since t runs from minus 1 to 1. So
+each step is 2 over 500, which is 1 over
+
+87
+00:09:18.622 --> 00:09:25.392
+250. Each piece of the integral is the
+arrow at the start of a step, times the
+
+88
+00:09:25.392 --> 00:09:32.683
+length of the step. The last point starts
+no step, but its arrow is 0 anyway: f is 0
+
+89
+00:09:32.683 --> 00:09:39.800
+at both ends of the path. So the integral
+is very nearly 1 over 250, times the sum
+
+90
+00:09:39.800 --> 00:09:41.363
+of all the arrows.
+
+91
+00:09:41.900 --> 00:09:47.791
+Now put the arrows head to tail, in order
+along the path from 1 minus i up to 1 plus
+
+92
+00:09:47.791 --> 00:09:53.682
+i, like the steps of a walk, each shrunk by
+the same factor so that the walk fits on
+
+93
+00:09:53.682 --> 00:09:59.363
+the screen. The tiny arrows barely move
+the walk. The long ones in the first hump
+
+94
+00:09:59.363 --> 00:10:05.114
+carry it far, each turned about a thirtieth
+of a turn further than the one before.
+
+95
+00:10:06.317 --> 00:10:12.662
+So the walk swings out in big loops and
+curls back. The second hump does the same in
+
+96
+00:10:12.662 --> 00:10:18.630
+mirror image, and the walk ends almost
+exactly where it started. The arrow from
+
+97
+00:10:18.630 --> 00:10:24.446
+start to finish is the sum of all the
+arrows. Times 1 over 250, it gives J₁₀.
+
+98
+00:10:24.983 --> 00:10:30.667
+How much cancels? Turn all the arrows to
+point the same way, and the walk goes
+
+99
+00:10:30.667 --> 00:10:36.569
+straight. Then its length is the total
+length of the arrows. It's about 195 times
+
+100
+00:10:36.569 --> 00:10:39.047
+the distance from start to finish.
+
+101
+00:10:39.583 --> 00:10:45.422
+Almost all of it cancels, and more so as
+n grows. If the sum were one millimetre
+
+102
+00:10:45.422 --> 00:10:51.479
+long, the arrows laid end to end would be
+about 20 centimetres at n equals 10, more
+
+103
+00:10:51.479 --> 00:10:56.880
+than a kilometre at n equals 30, and
+farther than the Moon at n equals 60.
+
+104
+00:11:00.967 --> 00:11:06.157
+Why does so much cancel, and why more
+as n grows? Take two arrows of the same
+
+105
+00:11:06.157 --> 00:11:11.483
+length, pointing opposite ways. Head to
+tail, the second walks straight back to
+
+106
+00:11:11.483 --> 00:11:15.190
+where the first began: together
+they add up to nothing.
+
+107
+00:11:15.733 --> 00:11:21.438
+Now eight equal arrows, each turned an eighth
+of a turn further than the one before.
+
+108
+00:11:21.438 --> 00:11:26.871
+Head to tail, they go once around and land
+back on the start. Each has a partner
+
+109
+00:11:26.871 --> 00:11:31.693
+half a turn later that points the
+opposite way: the whole turn cancels.
+
+110
+00:11:32.233 --> 00:11:37.584
+But our arrows don't all have the same
+length: they rise and fall with the hump.
+
+111
+00:11:37.584 --> 00:11:42.934
+Here's a made-up example. While the arrows
+grow, each is longer than its partner
+
+112
+00:11:42.934 --> 00:11:48.352
+half a turn before, so each loop ends
+farther out than it began: the walk spirals
+
+113
+00:11:48.352 --> 00:11:52.164
+out. While they shrink, it
+spirals back in, to its start.
+
+114
+00:11:54.667 --> 00:12:00.124
+Now our own arrows, one hump at a time.
+At n equals 10, they make only about one
+
+115
+00:12:00.124 --> 00:12:05.718
+turn while they're longer than half the
+longest. Their lengths change a lot within
+
+116
+00:12:05.718 --> 00:12:11.175
+that turn, so the walk doesn't quite get
+back to its start: a small gap is left.
+
+117
+00:12:12.633 --> 00:12:19.301
+For bigger n, the hump gets narrower, but
+the arrows also turn faster: the angle of
+
+118
+00:12:19.301 --> 00:12:25.969
+f to the n is n times the angle of f. At n
+equals 40, the hump is half as wide, and
+
+119
+00:12:25.969 --> 00:12:32.476
+the arrows turn four times as fast: about
+two turns. Now the walk spirals out and
+
+120
+00:12:32.476 --> 00:12:38.662
+back in so exactly that no gap is visible.
+At n equals 90, about three turns.
+
+121
+00:12:41.050 --> 00:12:46.232
+So the bigger n, the more turns fit under
+the hump, the less the lengths change
+
+122
+00:12:46.232 --> 00:12:51.677
+within each turn, and the more exactly the
+walk comes back. That's why more cancels
+
+123
+00:12:51.677 --> 00:12:52.399
+as n grows.
+
+124
+00:12:55.233 --> 00:13:00.879
+That's where the estimate goes wrong. It
+sees only the longest arrow and the length
+
+125
+00:13:00.879 --> 00:13:06.321
+of the path; it has no idea that the arrows
+will cancel. And proving exactly how
+
+126
+00:13:06.321 --> 00:13:11.899
+much they cancel, for every n at once,
+would be hard. So the question becomes: can
+
+127
+00:13:11.899 --> 00:13:14.688
+we avoid needing the cancellation at all?
+
+128
+00:13:17.233 --> 00:13:23.975
+The key fact goes back to episode 3, where
+we integrated f to the n over z term by
+
+129
+00:13:23.975 --> 00:13:30.880
+term. All the terms integrate to a rational
+function, a fraction of two polynomials,
+
+130
+00:13:30.880 --> 00:13:37.704
+call it G, except the single term cₙ over
+z, which integrates to cₙ times log z. So
+
+131
+00:13:37.704 --> 00:13:44.610
+the integrand has an antiderivative: F equals
+G plus cₙ log z. The paper calls G and
+
+132
+00:13:44.610 --> 00:13:46.254
+cₙ a primitive pair.
+
+133
+00:13:48.600 --> 00:13:54.831
+And an antiderivative is all we need. Along
+any path from 1 minus i to 1 plus i on
+
+134
+00:13:54.831 --> 00:14:01.139
+which F makes sense, the integral is F at
+the end, minus F at the start. That's the
+
+135
+00:14:01.139 --> 00:14:07.522
+fundamental theorem of calculus, and it
+works along complex paths just as it does on
+
+136
+00:14:07.522 --> 00:14:08.586
+the real line.
+
+137
+00:14:09.133 --> 00:14:15.129
+So every such path gives the same value.
+Picture it with the walk of arrows. However
+
+138
+00:14:15.129 --> 00:14:20.911
+the walk wanders on the way, it always
+ends at Jₙ, which depends only on F at the
+
+139
+00:14:20.911 --> 00:14:26.907
+two end points. A different path gives a
+different walk, but every walk lands on the
+
+140
+00:14:26.907 --> 00:14:27.692
+same point.
+
+141
+00:14:30.033 --> 00:14:37.350
+But F has to make sense all along the path.
+Which points must the path avoid? First,
+
+142
+00:14:37.350 --> 00:14:44.144
+0: recall that log z is the log of the
+size of z, plus i times the angle of z.
+
+143
+00:14:44.144 --> 00:14:51.286
+Circle once around 0, and the angle grows
+by a full turn: log z changes by 2πi and
+
+144
+00:14:51.286 --> 00:14:54.334
+doesn't come back to its old value.
+
+145
+00:14:54.879 --> 00:15:00.983
+The simplest way never to circle 0 is to
+stay in the right half of the plane, where
+
+146
+00:15:00.983 --> 00:15:07.013
+the angle, and with it log z, has one clear
+value. Second, root two, where G has a
+
+147
+00:15:07.013 --> 00:15:12.675
+pole: the path must not run into it. But
+it may pass root two on either side,
+
+148
+00:15:12.675 --> 00:15:17.823
+because G has no logarithm there,
+thanks to the symmetry of episode 3.
+
+149
+00:15:19.563 --> 00:15:26.495
+So the allowed region is the right
+half-plane, minus the single point root two.
+
+150
+00:15:26.495 --> 00:15:33.867
+Every path inside it, from 1 minus i to 1
+plus i, gives exactly the same Jₙ. A check
+
+151
+00:15:33.867 --> 00:15:41.063
+with n equals 1: a path around the far side
+of root two gives J₁ again, but a path
+
+152
+00:15:41.063 --> 00:15:48.083
+around the far side of 0 gives about minus
+46150, which is J₁ minus 2π times c₁.
+
+153
+00:15:50.929 --> 00:15:56.789
+Now the punchline of the whole episode. The
+value of the integral does not depend on
+
+154
+00:15:56.789 --> 00:16:02.509
+the path. But our estimate does: the length
+of the path, times the largest size of
+
+155
+00:16:02.509 --> 00:16:08.230
+the integrand along it. So let's choose
+the path that makes the estimate smallest:
+
+156
+00:16:08.230 --> 00:16:11.718
+one on which the size of
+f stays as low as it can.
+
+157
+00:16:15.063 --> 00:16:20.801
+Here is that difference in pictures, at n
+equals 10. On the left, the straight path
+
+158
+00:16:20.801 --> 00:16:26.400
+and its walk of arrows. On the right, the
+route we'll find later in this episode,
+
+159
+00:16:26.400 --> 00:16:31.931
+over two mountain passes. Along it, the
+size of f stays lower, so its arrows are
+
+160
+00:16:31.931 --> 00:16:36.770
+about a hundred times shorter, and
+on the same scale its walk is tiny.
+
+161
+00:16:37.311 --> 00:16:42.821
+So let's magnify it twenty times. It is
+built the same way: the pieces of the
+
+162
+00:16:42.821 --> 00:16:48.832
+integral along this route, head to tail.
+This walk makes no wild loops. It takes two
+
+163
+00:16:48.832 --> 00:16:54.556
+strides, one over each pass, and lands on
+exactly the same point as the straight
+
+164
+00:16:54.556 --> 00:16:55.701
+one, as it must.
+
+165
+00:16:56.478 --> 00:17:02.902
+How much has to cancel here? Straighten
+this walk, as before. Its arrows add up to
+
+166
+00:17:02.902 --> 00:17:09.405
+only about 2.8 times the sum, instead of
+about 195 on the straight path. Little has
+
+167
+00:17:09.405 --> 00:17:13.401
+to cancel: only the up and
+down of the two strides.
+
+168
+00:17:13.961 --> 00:17:19.576
+And now we see why the straight path had to
+cancel so perfectly: its integral is the
+
+169
+00:17:19.576 --> 00:17:25.124
+same as along the low route, where all the
+arrows are short. Our estimate sees only
+
+170
+00:17:25.124 --> 00:17:30.739
+the lengths of the arrows, never their
+directions, so it can only be good on a route
+
+171
+00:17:30.739 --> 00:17:36.288
+where little has to cancel. So which route
+is low? To find it, we need a map of the
+
+172
+00:17:36.288 --> 00:17:36.956
+size of f.
+
+173
+00:17:44.467 --> 00:17:50.203
+So far: every allowed path gives the same
+value, and our estimate is ruled by the
+
+174
+00:17:50.203 --> 00:17:56.080
+highest point of the size of f on the path.
+We want the path whose highest point is
+
+175
+00:17:56.080 --> 00:18:01.817
+as low as possible. So let's build a
+landscape: over each point z of the plane, a
+
+176
+00:18:01.817 --> 00:18:04.720
+height equal to the log of the size of f.
+
+177
+00:18:07.133 --> 00:18:12.749
+One warning: this landscape is not about
+the value of the integral, which is fixed.
+
+178
+00:18:12.749 --> 00:18:18.228
+It shows how long the arrows are, the size
+of the integrand, and that is what our
+
+179
+00:18:18.228 --> 00:18:19.176
+estimate sees.
+
+180
+00:18:21.600 --> 00:18:27.483
+Where f is zero, its logarithm plunges
+to minus infinity: the landscape has
+
+181
+00:18:27.483 --> 00:18:34.072
+bottomless pits. There are four of them: at
+1 and 2, and at our end points, 1 plus i
+
+182
+00:18:34.072 --> 00:18:35.170
+and 1 minus i.
+
+183
+00:18:37.500 --> 00:18:43.566
+Where f has a pole, its size shoots up
+to infinity: volcanoes. One at root two,
+
+184
+00:18:43.566 --> 00:18:49.249
+right next to our path; one at 0; and
+one at minus root two, further left.
+
+185
+00:18:51.567 --> 00:18:57.526
+Pits and volcanoes both go on forever, so
+the picture cuts them off: the pits at a
+
+186
+00:18:57.526 --> 00:19:03.558
+floor, the volcanoes at a flat red top.
+Dark colours are low ground, bright colours
+
+187
+00:19:03.558 --> 00:19:08.791
+are high ground. Our path lives down
+in the dark part, between the pits.
+
+188
+00:19:11.167 --> 00:19:17.097
+Between them, the ground rises and falls.
+And here's a remarkable fact: apart from
+
+189
+00:19:17.097 --> 00:19:22.883
+the volcanoes, this landscape has no
+summits at all. And apart from the pits, no
+
+190
+00:19:22.883 --> 00:19:28.090
+hollows either. No point is higher,
+or lower, than everything around it.
+
+191
+00:19:30.467 --> 00:19:35.878
+Why? The log of the size of f has a
+special property, inherited from complex
+
+192
+00:19:35.878 --> 00:19:41.716
+differentiability: away from the pits and
+volcanoes, its value at any point is the
+
+193
+00:19:41.716 --> 00:19:47.270
+average of its values around any small
+circle centred there. A summit would be
+
+194
+00:19:47.270 --> 00:19:53.109
+higher than every point of a small circle
+around it, so higher than their average:
+
+195
+00:19:53.109 --> 00:19:58.876
+impossible. Such functions are called
+harmonic; we'll take this classical fact on
+
+196
+00:19:58.876 --> 00:19:59.303
+trust.
+
+197
+00:20:01.700 --> 00:20:07.631
+So walk once around a small circle and watch
+the height. On a slope, you go up once
+
+198
+00:20:07.631 --> 00:20:13.562
+and down once. At a few special points, you
+go up, down, up, down: these are saddle
+
+199
+00:20:13.562 --> 00:20:19.207
+points, shaped like a horse's saddle, or
+like a mountain pass. Besides pits and
+
+200
+00:20:19.207 --> 00:20:23.423
+volcanoes, those are the only
+landmarks this landscape has.
+
+201
+00:20:25.800 --> 00:20:31.511
+Now put our straight path into the landscape.
+It starts at the bottom of the pit at
+
+202
+00:20:31.511 --> 00:20:37.291
+1 minus i and ends at the bottom of the pit
+at 1 plus i. So it must climb out of the
+
+203
+00:20:37.291 --> 00:20:43.071
+first pit, and somewhere in between it must
+cross the high ground that separates the
+
+204
+00:20:43.071 --> 00:20:44.034
+pits: a ridge.
+
+205
+00:20:46.400 --> 00:20:53.206
+In fact it crosses two ridges: one between
+the pit at 1 minus i and the pit at 1,
+
+206
+00:20:53.206 --> 00:21:00.263
+and one between the pit at 1 and the pit at
+1 plus i. It crosses each ridge wherever
+
+207
+00:21:00.263 --> 00:21:05.220
+it happens to meet it, and there
+it climbs to minus 6.0709.
+
+208
+00:21:07.600 --> 00:21:13.478
+So here is our question in a hiker's words.
+Among all routes from the pit at 1 minus
+
+209
+00:21:13.478 --> 00:21:18.866
+i to the pit at 1 plus i, which one has
+the lowest highest point? Because the
+
+210
+00:21:18.866 --> 00:21:22.854
+highest point of the route is
+all that our estimate sees.
+
+211
+00:21:25.233 --> 00:21:30.931
+If you had to hike from one pit to the next,
+would you go straight over the ridge? A
+
+212
+00:21:30.931 --> 00:21:36.560
+hiker wouldn't. She'd look for the lowest
+point of the ridge, and cross there: at a
+
+213
+00:21:36.560 --> 00:21:37.510
+mountain pass.
+
+214
+00:21:39.900 --> 00:21:45.309
+Follow the upper ridge. From where the
+straight path crosses it, its crest falls
+
+215
+00:21:45.309 --> 00:21:50.988
+away to the right, reaches a lowest point,
+and then rises again, up the flank of the
+
+216
+00:21:50.988 --> 00:21:56.599
+volcano at root two. That lowest point of
+the crest is the pass. It lies inside the
+
+217
+00:21:56.599 --> 00:21:59.371
+allowed region, so our path may go there.
+
+218
+00:22:01.867 --> 00:22:07.721
+So here's the plan: from the pit at 1 minus
+i, cross the lower ridge at its pass,
+
+219
+00:22:07.721 --> 00:22:13.720
+drop into the pit at 1, cross the upper
+ridge at its pass, and drop into the pit at
+
+220
+00:22:13.720 --> 00:22:19.213
+1 plus i. How low are the passes, exactly?
+Let's look at the map from above.
+
+221
+00:22:25.500 --> 00:22:31.279
+Here's the landscape from straight above,
+as a map: dark is low, bright is high. The
+
+222
+00:22:31.279 --> 00:22:36.990
+thin lines are contour lines, as on a hiking
+map: each one joins points of the same
+
+223
+00:22:36.990 --> 00:22:37.471
+height.
+
+224
+00:22:38.517 --> 00:22:43.939
+A pass, or saddle point, has a precise
+description. Along the ridge, it is the
+
+225
+00:22:43.939 --> 00:22:49.778
+lowest point. Along the route that crosses
+the ridge there, it is the highest point.
+
+226
+00:22:49.778 --> 00:22:55.131
+And right at the pass the ground is
+level: the derivative of f is zero there.
+
+227
+00:22:55.667 --> 00:23:02.191
+Solving for the points where the derivative
+of f is zero, we find our pass here, a
+
+228
+00:23:02.191 --> 00:23:08.556
+little to the right of the straight path.
+Call it z₁. Its mirror image below the
+
+229
+00:23:08.556 --> 00:23:15.001
+real axis is the second pass. At both, the
+height is minus 6.5301: lower than the
+
+230
+00:23:15.001 --> 00:23:19.218
+highest point of the straight
+path, about minus 6.07.
+
+231
+00:23:19.767 --> 00:23:25.548
+There are a few more passes. The symmetry
+that swaps z and 2 over z gives each of
+
+232
+00:23:25.548 --> 00:23:31.543
+ours a twin near root two, at exactly the
+same height; they will show up again later
+
+233
+00:23:31.543 --> 00:23:37.324
+in this part. And two more sit far out on
+the negative real axis, much higher up;
+
+234
+00:23:37.324 --> 00:23:43.248
+one of them returns at the end of this
+episode. That's all: six passes in the whole
+
+235
+00:23:43.248 --> 00:23:43.676
+plane.
+
+236
+00:23:46.017 --> 00:23:52.498
+Now the new route. The paper uses a polygon
+of four straight segments: from 1 minus
+
+237
+00:23:52.498 --> 00:23:58.900
+i to a point next to the lower pass, then
+to the pit at 1, then to a point next to
+
+238
+00:23:58.900 --> 00:24:05.303
+the upper pass, then to 1 plus i. It's
+barely longer than the straight path: about
+
+239
+00:24:05.303 --> 00:24:06.709
+2.17 instead of 2.
+
+240
+00:24:08.650 --> 00:24:16.132
+Here are the heights along both routes,
+on one graph. The straight path climbs to
+
+241
+00:24:16.132 --> 00:24:23.522
+minus 6.0709; the polygon climbs only to
+minus 6.5301, and it reaches that level
+
+242
+00:24:23.522 --> 00:24:31.281
+only at the two passes. The difference is
+about 0.46, almost half a unit. It sits in
+
+243
+00:24:31.281 --> 00:24:38.393
+the exponent, so every step of n adds
+it again: that 0.46 is the whole story.
+
+244
+00:24:40.533 --> 00:24:46.836
+Back to the plot of the true values.
+Here's the new estimate, from the polygon:
+
+245
+00:24:46.836 --> 00:24:53.378
+about 4 times e to the minus 6.53 n, with
+a 4 because the polygon has four pieces,
+
+246
+00:24:53.378 --> 00:24:59.920
+each shorter than 1. It hugs the dots. At
+n equals 60 it is too big by a factor of
+
+247
+00:24:59.920 --> 00:25:02.872
+less than 40, instead of 17 trillion.
+
+248
+00:25:05.417 --> 00:25:12.668
+Now follow the 0.46 to the final bound,
+link by link. First, the estimate: the size
+
+249
+00:25:12.668 --> 00:25:19.919
+of Jₙ is at most the length of the path,
+times e to the power n times the height of
+
+250
+00:25:19.919 --> 00:25:27.082
+its highest point. So s, the decay rate we
+can prove for Jₙ, is minus that height:
+
+251
+00:25:27.082 --> 00:25:34.246
+in the long run, the factor in front fades.
+Picture each rate as a bar: s is about
+
+252
+00:25:34.246 --> 00:25:41.322
+6.07 on the straight path, 6.53 over the
+passes. The lower the highest point, the
+
+253
+00:25:41.322 --> 00:25:43.769
+longer the bar: 0.46 longer.
+
+254
+00:25:44.317 --> 00:25:52.475
+Next, the forms. The form, qₙπ minus pₙ,
+is the common denominator Dₙ times Jₙ, and
+
+255
+00:25:52.475 --> 00:26:00.437
+Dₙ grows at rate C, about 3.71. Multiplying
+by Dₙ takes C off the decay rate: the
+
+256
+00:26:00.437 --> 00:26:08.399
+form shrinks at rate τ, which is s minus
+C. Dₙ doesn't depend on the path, so the
+
+257
+00:26:08.399 --> 00:26:16.558
+same C comes off both bars. What is left,
+τ, is longer by the same 0.46: about 2.36
+
+258
+00:26:16.558 --> 00:26:24.225
+on the straight path, about 2.82 over
+the passes. On such a short bar, that is
+
+259
+00:26:24.225 --> 00:26:26.191
+almost a fifth more.
+
+260
+00:26:26.733 --> 00:26:33.957
+Last, Hata's lemma: the bound is 1 plus σ
+over τ, where σ is the growth rate of the
+
+261
+00:26:33.957 --> 00:26:41.268
+whole numbers qₙ. qₙ is Dₙ times vₙ, so σ
+is r, the growth rate of vₙ, plus the same
+
+262
+00:26:41.268 --> 00:26:48.492
+C: about 14.25, with no path in it either.
+σ over τ counts how many τ bars fit into
+
+263
+00:26:48.492 --> 00:26:55.454
+it. Lay them end to end. The straight
+path's τ fits a bit more than 6 times. The
+
+264
+00:26:55.454 --> 00:27:00.589
+longer τ over the passes fits
+only a bit more than 5 times.
+
+265
+00:27:01.133 --> 00:27:09.017
+So the bound for μ of π, 1 plus that count,
+drops by about a whole unit: from 7.0241
+
+266
+00:27:09.017 --> 00:27:16.808
+to 6.0446. In one line: the pass is lower,
+so the estimate of Jₙ is smaller, so the
+
+267
+00:27:16.808 --> 00:27:24.598
+decay rate we can prove is larger, so τ is
+longer, so fewer of them fit into σ, and
+
+268
+00:27:24.598 --> 00:27:26.569
+the bound is smaller.
+
+269
+00:27:30.717 --> 00:27:37.009
+So that's why the detour helps. It doesn't
+change Jₙ: the value is the same on every
+
+270
+00:27:37.009 --> 00:27:43.227
+allowed path. It changes our bound for Jₙ,
+which sees only the highest point of the
+
+271
+00:27:43.227 --> 00:27:49.519
+path. A lower highest point proves a faster
+decay, and a faster decay gives a better
+
+272
+00:27:49.519 --> 00:27:50.793
+bound for μ of π.
+
+273
+00:27:52.133 --> 00:27:57.284
+And that's the fifth reason for our path,
+promised at the end of episode 3, and the
+
+274
+00:27:57.284 --> 00:28:01.504
+most surprising one: we don't have
+to walk the straight line at all.
+
+275
+00:28:03.950 --> 00:28:09.752
+Could some other path do even better? The
+paper explains why not in a remark, rather
+
+276
+00:28:09.752 --> 00:28:15.417
+than a theorem, and here is a way to see
+it. Imagine flooding the landscape: water
+
+277
+00:28:15.417 --> 00:28:20.459
+seeps into the pits from below, and
+as it rises, each pit becomes a lake.
+
+278
+00:28:20.993 --> 00:28:26.749
+Just below the height of the passes, the
+lakes around 1 minus i, 1 and 1 plus i are
+
+279
+00:28:26.749 --> 00:28:32.506
+still separate. A route that stays below
+that height is stuck in its lake: it can't
+
+280
+00:28:32.506 --> 00:28:34.586
+get from one end to the other.
+
+281
+00:28:35.134 --> 00:28:41.399
+Let the water rise a little more, and the
+lakes first touch, exactly at the passes,
+
+282
+00:28:41.399 --> 00:28:47.664
+at minus 6.5301: at our two, and at their
+twins near root two. So no route can stay
+
+283
+00:28:47.664 --> 00:28:53.476
+lower than the passes, and our polygon,
+which reaches that height only at the
+
+284
+00:28:53.476 --> 00:28:56.193
+passes, is as low as a route can be.
+
+285
+00:28:58.337 --> 00:29:03.459
+There's a second argument, and it goes
+further. Over the passes there are no wild
+
+286
+00:29:03.459 --> 00:29:08.582
+loops, so the integral itself should be
+about as big as its largest values, which
+
+287
+00:29:08.582 --> 00:29:09.720
+sit at the passes.
+
+288
+00:29:11.561 --> 00:29:18.757
+The saddle-point method, a classical tool
+of analysis, makes this precise: for large
+
+289
+00:29:18.757 --> 00:29:25.867
+n, the absolute value of Jₙ is about e to
+the minus 6.53 n, apart from a power of n
+
+290
+00:29:25.867 --> 00:29:32.377
+and a slow wobble. If so, no estimate
+along any path can beat the rate 6.53.
+
+291
+00:29:34.315 --> 00:29:40.526
+The data agree. Here is one over n times
+the log of the size of Jₙ, for n up to 60.
+
+292
+00:29:40.526 --> 00:29:46.736
+The dots creep up towards the pass line,
+far below the straight path's line, with a
+
+293
+00:29:46.736 --> 00:29:52.497
+dip near n equals 17, where the two
+strides nearly cancel. It's a prediction,
+
+294
+00:29:52.497 --> 00:29:58.558
+confirmed by numbers but not proved in the
+paper; the proof needs only the bound.
+
+295
+00:30:00.492 --> 00:30:05.794
+So the detour is not a lucky trick. The
+integral really is about as small as the
+
+296
+00:30:05.794 --> 00:30:11.228
+passes say; on the straight path, that was
+hidden behind cancellation. What's left
+
+297
+00:30:11.228 --> 00:30:13.679
+is to turn this picture into a proof.
+
+298
+00:30:19.700 --> 00:30:25.255
+A picture is not a proof. We drew the
+heights along the polygon from about 800
+
+299
+00:30:25.255 --> 00:30:30.880
+sample points, but between two samples
+the size of f could, in principle, sneak
+
+300
+00:30:30.880 --> 00:30:34.512
+higher. We need a guarantee
+for every single point.
+
+301
+00:30:36.450 --> 00:30:42.217
+Here's the precise claim. Let ρ be a simple
+fraction just a hair above the size of f
+
+302
+00:30:42.217 --> 00:30:47.984
+at the pass: the number on the screen. Claim:
+on the whole polygon, the size of f is
+
+303
+00:30:47.984 --> 00:30:53.408
+at most ρ. Since the lower half of the
+polygon is the mirror image of the upper
+
+304
+00:30:53.408 --> 00:30:56.840
+half, it's enough to check
+the two upper segments.
+
+305
+00:30:59.583 --> 00:31:05.031
+This is why the paper's route is made of
+straight pieces, with corners at simple
+
+306
+00:31:05.031 --> 00:31:10.547
+fractions next to the passes rather than
+exactly on them. Along such a piece, the
+
+307
+00:31:10.547 --> 00:31:16.199
+claim turns into a question about polynomials
+with exact fractions as coefficients,
+
+308
+00:31:16.199 --> 00:31:17.833
+and those we can settle.
+
+309
+00:31:19.667 --> 00:31:26.620
+On a straight segment, the points are z of
+t: the start, plus t times a step, with t
+
+310
+00:31:26.620 --> 00:31:33.407
+running from 0 to 1. Write z as x plus i
+times y: x is how far right the point is,
+
+311
+00:31:33.407 --> 00:31:40.029
+and y how high. The step from 1 to the
+corner is a fraction plus i times another
+
+312
+00:31:40.029 --> 00:31:46.733
+fraction. So x is 1 plus the first fraction
+times t, and y is the second fraction
+
+313
+00:31:46.733 --> 00:31:51.451
+times t. Both change evenly
+with t: they are linear in t.
+
+314
+00:31:51.1000 --> 00:31:58.997
+Now the size of f along this segment. Start
+with one factor, z minus 1. Its size is
+
+315
+00:31:58.997 --> 00:32:05.656
+the distance from z to the point 1, and
+by Pythagoras, its square is x minus 1,
+
+316
+00:32:05.656 --> 00:32:12.569
+squared, plus y squared. Now put in x and
+y: x minus 1 is the first fraction times
+
+317
+00:32:12.569 --> 00:32:19.566
+t, and y is the second fraction times t.
+Squared and added, that's a fixed fraction
+
+318
+00:32:19.566 --> 00:32:23.528
+times t squared: a
+polynomial of degree 2 in t.
+
+319
+00:32:24.667 --> 00:32:30.904
+Every other factor of f works the same way.
+z minus 2 is the distance to the point
+
+320
+00:32:30.904 --> 00:32:37.142
+2, and z the distance to 0: their squares
+are polynomials of degree 2 in t, too. z
+
+321
+00:32:37.142 --> 00:32:43.304
+squared minus 2 is not a distance to one
+point, but the same idea works. Put in x
+
+322
+00:32:43.304 --> 00:32:49.390
+plus i times y and multiply out: the part
+without i is x squared minus y squared
+
+323
+00:32:49.390 --> 00:32:55.703
+minus 2, and the part with i is 2 x y. By
+Pythagoras again, its size squared is the
+
+324
+00:32:55.703 --> 00:33:02.017
+first part squared plus the second part
+squared: a polynomial of degree 4 in t. The
+
+325
+00:33:02.017 --> 00:33:08.407
+last factor, z squared minus 2 z plus 2,
+works the same way. And sizes multiply: the
+
+326
+00:33:08.407 --> 00:33:14.721
+size of a product is the product of the
+sizes. So the size of f squared is the same
+
+327
+00:33:14.721 --> 00:33:20.807
+fraction, with each factor replaced by
+its size squared. The top is a product of
+
+328
+00:33:20.807 --> 00:33:26.132
+polynomials in t: call it Num. The
+bottom is another one: call it Den.
+
+329
+00:33:28.817 --> 00:33:34.708
+Now the claim. The size of f is at most
+ρ exactly when its square is at most ρ
+
+330
+00:33:34.708 --> 00:33:40.902
+squared, that is, when Num over Den is at
+most ρ squared. Den is positive, because
+
+331
+00:33:40.902 --> 00:33:47.020
+the segment stays away from the poles. So
+we may multiply by it: Num is at most ρ
+
+332
+00:33:47.020 --> 00:33:48.379
+squared times Den.
+
+333
+00:33:49.917 --> 00:33:57.448
+Bring everything to one side. The polynomial
+Q of t, ρ squared times Den, minus Num,
+
+334
+00:33:57.448 --> 00:34:04.890
+must be at least 0 for every t between 0
+and 1. What is the degree of Q? The top of
+
+335
+00:34:04.890 --> 00:34:12.421
+f has degree 16 in z, and squaring its size
+doubles that, so Num has degree 32 in t.
+
+336
+00:34:12.421 --> 00:34:17.891
+The bottom has degree 12, so Den
+has 24, and Q has degree 32.
+
+337
+00:34:19.433 --> 00:34:25.321
+Here is Q along the two upper segments, on
+a log scale. It is positive everywhere,
+
+338
+00:34:25.321 --> 00:34:31.352
+but tiny at the corner next to the pass,
+where the size of f comes closest to ρ. But
+
+339
+00:34:31.352 --> 00:34:35.731
+a picture of Q is not a proof,
+for the same reason as before.
+
+340
+00:34:38.067 --> 00:34:43.554
+How do you prove that a polynomial is
+never negative on an interval, without
+
+341
+00:34:43.554 --> 00:34:49.619
+checking infinitely many points? There's a
+neat trick, named after the mathematician
+
+342
+00:34:49.619 --> 00:34:55.539
+Sergei Bernstein: use different building
+blocks. Instead of 1, t, t squared and so
+
+343
+00:34:55.539 --> 00:34:59.727
+on, use products of a power of
+t and a power of 1 minus t.
+
+344
+00:35:01.867 --> 00:35:08.012
+For degree 2 the blocks are: 1 minus t,
+squared; t times 1 minus t; and t squared.
+
+345
+00:35:08.012 --> 00:35:14.082
+Between 0 and 1, each block is at least
+0, because it's a product of numbers that
+
+346
+00:35:14.082 --> 00:35:20.077
+are at least 0. So a sum of blocks with
+coefficients that are all at least 0 can
+
+347
+00:35:20.077 --> 00:35:21.875
+never be negative there.
+
+348
+00:35:24.717 --> 00:35:30.665
+How do we find the coefficients? Write the
+number 1 as t plus 1 minus t, raise that
+
+349
+00:35:30.665 --> 00:35:36.613
+to the right power, multiply it into each
+term, and expand. Everything turns into a
+
+350
+00:35:36.613 --> 00:35:42.203
+sum of blocks. It's pure bookkeeping,
+done with exact fractions, so there's no
+
+351
+00:35:42.203 --> 00:35:43.493
+rounding anywhere.
+
+352
+00:35:45.433 --> 00:35:52.057
+Try it on 1 minus 3t plus 3t squared. Its
+lowest value is one quarter, so it is
+
+353
+00:35:52.057 --> 00:35:58.931
+positive. Now turn each term into blocks
+of degree 2, one row per term. The 1 is t
+
+354
+00:35:58.931 --> 00:36:05.974
+plus 1 minus t, squared: two factors, to
+reach degree 2. Multiplied out, that's 1 of
+
+355
+00:36:05.974 --> 00:36:13.016
+the first block, 2 of the second, and 1 of
+the third. Minus 3t needs just one factor
+
+356
+00:36:13.016 --> 00:36:19.807
+of t plus 1 minus t: that's minus 3 of the
+second block and minus 3 of the third.
+
+357
+00:36:19.807 --> 00:36:26.765
+And 3t squared is already a block. Now add
+up each column: 1 times the first, minus
+
+358
+00:36:26.765 --> 00:36:33.473
+1 times the second, plus 1 times the third.
+One coefficient is negative, so this
+
+359
+00:36:33.473 --> 00:36:35.736
+time the test says nothing.
+
+360
+00:36:38.283 --> 00:36:44.140
+The fix: cut the interval in half, stretch
+each half back to the interval from 0 to
+
+361
+00:36:44.140 --> 00:36:49.856
+1, and redo the blocks. On the left half
+the coefficients are 1, one half and one
+
+362
+00:36:49.856 --> 00:36:55.784
+quarter; on the right half, one quarter,
+one half and 1. All positive: certified, on
+
+363
+00:36:55.784 --> 00:37:01.429
+both halves. For a polynomial that really
+is positive, cutting into short enough
+
+364
+00:37:01.429 --> 00:37:03.475
+pieces always ends like this.
+
+365
+00:37:06.317 --> 00:37:12.881
+Now the real thing: degree 32, so 33 blocks.
+On the segment from 1 to the pass, all
+
+366
+00:37:12.881 --> 00:37:18.812
+33 coefficients are positive. On the
+segment from the pass to 1 plus i, one
+
+367
+00:37:18.812 --> 00:37:25.297
+coefficient is negative, about minus one
+hundred-millionth. So that segment is cut
+
+368
+00:37:25.297 --> 00:37:30.280
+in half, as in the toy, and then
+every coefficient is positive.
+
+369
+00:37:32.017 --> 00:37:38.348
+That's 99 exact fractions. The proof assistant
+Lean, a program that accepts a proof
+
+370
+00:37:38.348 --> 00:37:44.450
+only if every single step checks out,
+verifies the polynomial identities and the
+
+371
+00:37:44.450 --> 00:37:50.780
+signs of all 99; we'll meet it properly in
+episode 6. The tightest margin is at the
+
+372
+00:37:50.780 --> 00:37:57.034
+corner next to the pass: tiny, because ρ
+is only about one part in a million above
+
+373
+00:37:57.034 --> 00:37:59.017
+the size of f at the pass.
+
+374
+00:38:01.367 --> 00:38:08.320
+Now the estimate. Four segments, each shorter
+than 1. On the polygon, the real part
+
+375
+00:38:08.320 --> 00:38:15.189
+of z is at least 1, so z is at least 1 in
+size, and the size of f is at most ρ. So
+
+376
+00:38:15.189 --> 00:38:19.797
+the absolute value of Jₙ is
+at most 4 times ρ to the n.
+
+377
+00:38:22.834 --> 00:38:30.117
+That's the decay rate we can now prove:
+s is at least 6.530134. The s row of our
+
+378
+00:38:30.117 --> 00:38:31.938
+ledger is filled in.
+
+379
+00:38:38.900 --> 00:38:47.340
+Now the second rate, r: how fast the
+coefficient of π grows. Recall: vₙ is half of
+
+380
+00:38:47.340 --> 00:38:55.883
+cₙ, and cₙ is the constant term of f to the
+n, expanded around 0. c₁ is 7345, c₂ is
+
+381
+00:38:55.883 --> 00:39:04.117
+about 197 million, c₃ is about 6 trillion:
+exponential growth, but at what rate?
+
+382
+00:39:06.267 --> 00:39:12.857
+First, what is a constant term? Let's see
+it in a toy example. Take g of z equal to
+
+383
+00:39:12.857 --> 00:39:19.367
+z plus one over z, squared: that's z squared,
+plus 2, plus one over z squared. Its
+
+384
+00:39:19.367 --> 00:39:23.575
+constant term, the part with
+no z in it at all, is 2.
+
+385
+00:39:24.117 --> 00:39:31.139
+Square g: z to the fourth, plus 4 z squared,
+plus 6, plus 4 over z squared, plus one
+
+386
+00:39:31.139 --> 00:39:36.657
+over z to the fourth. The constant
+term is 6; cube g, and it's 20.
+
+387
+00:39:38.617 --> 00:39:44.993
+Why these numbers? g to the n is z plus
+one over z, multiplied by itself 2n times.
+
+388
+00:39:44.993 --> 00:39:51.525
+To get no z at all, you must pick z from
+exactly half of the factors, and one over z
+
+389
+00:39:51.525 --> 00:39:57.979
+from the other half. So the constant term
+is the number of ways to choose n factors
+
+390
+00:39:57.979 --> 00:40:02.877
+out of 2n, called 2n choose n:
+the middle of Pascal's triangle.
+
+391
+00:40:06.300 --> 00:40:12.010
+Here's how to bound these numbers without
+computing them. All the coefficients are
+
+392
+00:40:12.010 --> 00:40:15.840
+positive. So plug in a positive
+number, say z equals 2.
+
+393
+00:40:16.383 --> 00:40:22.567
+At 2, the five terms add up to about 39.
+Every term is positive, so any single one
+
+394
+00:40:22.567 --> 00:40:27.092
+of them, like the constant term
+6, is at most the whole sum.
+
+395
+00:40:29.933 --> 00:40:36.974
+The same works for every n and every
+positive x. Take g to the n at x: x plus one
+
+396
+00:40:36.974 --> 00:40:44.102
+over x, to the power 2n. Multiplied out,
+its powers of x run from 2n down to minus
+
+397
+00:40:44.102 --> 00:40:51.404
+2n, and the constant term among them is 2n
+choose n. For x bigger than 0, every term
+
+398
+00:40:51.404 --> 00:40:58.444
+is positive: a count of ways, times a power
+of a positive number. So the constant
+
+399
+00:40:58.444 --> 00:41:05.485
+term alone is at most the whole sum: 2n
+choose n is at most x plus one over x, to
+
+400
+00:41:05.485 --> 00:41:12.787
+the power 2n. That is an upper bound for 2n
+choose n, one for every positive x. At n
+
+401
+00:41:12.787 --> 00:41:19.828
+equals 2, x equals 2 gave 39, far above
+the true value, 6. Which x gives the best
+
+402
+00:41:19.828 --> 00:41:27.129
+bound, the smallest one? The bound is x plus
+one over x, raised to a fixed power, so
+
+403
+00:41:27.129 --> 00:41:34.257
+it is smallest where x plus one over x is
+smallest: at x equals 1, where it equals
+
+404
+00:41:34.257 --> 00:41:39.473
+2. So 2n choose n is at most 2
+to the power 2n, which is 4ⁿ.
+
+405
+00:41:41.617 --> 00:41:48.589
+Is that a good bound? Step by step, 2n
+choose n gets multiplied by 2, 3, 3 and a
+
+406
+00:41:48.589 --> 00:41:55.909
+third, 3 and a half: always less than 4,
+but closer every time. So 4ⁿ is too big, at
+
+407
+00:41:55.909 --> 00:42:02.707
+n equals 100 by a factor of about 18.
+But spread over 100 steps, that's only 3
+
+408
+00:42:02.707 --> 00:42:09.941
+percent per step, and less as n grows. In
+the long run each step is a factor 4: the
+
+409
+00:42:09.941 --> 00:42:11.858
+rate is exactly log 4.
+
+410
+00:42:14.200 --> 00:42:20.145
+There's a second way to read this bound,
+and it shows what x equals 1 means once z
+
+411
+00:42:20.145 --> 00:42:25.945
+is complex. As in episode 3, a loop around
+0 picks out one coefficient, here the
+
+412
+00:42:25.945 --> 00:42:31.891
+constant term, and on a circle centred at
+0 that loop integral is just the average
+
+413
+00:42:31.891 --> 00:42:34.211
+of g to the n around the circle.
+
+414
+00:42:35.950 --> 00:42:41.534
+All the other powers of z spin around the
+circle and average out to zero, just like
+
+415
+00:42:41.534 --> 00:42:46.849
+the spinning arrows of the straight path.
+And an average is at most the largest
+
+416
+00:42:46.849 --> 00:42:47.252
+value.
+
+417
+00:42:48.1000 --> 00:42:54.937
+Where on the circle is the size of g largest?
+Its coefficients are positive, so its
+
+418
+00:42:54.937 --> 00:43:00.802
+terms add up fully only where they all
+point the same way: on the real axis, where
+
+419
+00:43:00.802 --> 00:43:06.738
+the size is x plus one over x, squared. So
+plugging in x takes the highest point of
+
+420
+00:43:06.738 --> 00:43:12.317
+the circle of radius x, and the best x
+picks the circle whose highest point is
+
+421
+00:43:12.317 --> 00:43:18.254
+lowest. On a map of the size of g, that
+point, 1, is lowest along the real axis and
+
+422
+00:43:18.254 --> 00:43:21.759
+highest around its circle:
+a mountain pass again.
+
+423
+00:43:24.100 --> 00:43:30.787
+Back to f: we want r, how fast cₙ, the
+constant term of f to the n, grows. For g,
+
+424
+00:43:30.787 --> 00:43:37.721
+plugging in a positive number worked because
+every coefficient was positive. But the
+
+425
+00:43:37.721 --> 00:43:44.408
+expansion of f around 0 has coefficients
+of both signs: plus, minus, plus, minus,
+
+426
+00:43:44.408 --> 00:43:51.095
+all the way. Here's a trick that happens
+to work for our f: replace z by minus z.
+
+427
+00:43:51.095 --> 00:43:57.287
+That doesn't change the constant term,
+7345, and for this f, it makes every
+
+428
+00:43:57.287 --> 00:43:59.020
+coefficient positive.
+
+429
+00:44:00.967 --> 00:44:08.244
+Why? Multiply out the numerator of f: a
+polynomial of degree 16. Its 17 coefficients
+
+430
+00:44:08.244 --> 00:44:15.348
+alternate in sign too. Replacing z by minus
+z flips the sign of every odd power of
+
+431
+00:44:15.348 --> 00:44:20.893
+z. So here, every coefficient of
+the numerator becomes positive.
+
+432
+00:44:22.233 --> 00:44:29.295
+That's a lucky feature of our f, not a
+rule. It happens because every zero of the
+
+433
+00:44:29.295 --> 00:44:36.182
+numerator, 1, 2, and 1 plus or minus i,
+lies to the right of 0. With minus z, z
+
+434
+00:44:36.182 --> 00:44:43.244
+minus 1 becomes minus z minus 1, and z
+minus 2 becomes minus z minus 2: the minus
+
+435
+00:44:43.244 --> 00:44:50.479
+signs pair up and cancel. And z squared
+minus 2 z plus 2 becomes z squared plus 2 z
+
+436
+00:44:50.479 --> 00:44:51.090
+plus 2.
+
+437
+00:44:52.433 --> 00:44:58.119
+The denominator doesn't change: z to the
+fourth, times z squared minus 2, to the
+
+438
+00:44:58.119 --> 00:45:02.597
+fourth, which we may write as 2
+minus z squared, to the fourth.
+
+439
+00:45:04.533 --> 00:45:10.687
+And one over 2 minus z squared is one
+half, plus z squared over 4, plus z to the
+
+440
+00:45:10.687 --> 00:45:17.071
+fourth, over 8, and so on. All positive.
+And when you multiply series with positive
+
+441
+00:45:17.071 --> 00:45:20.532
+coefficients, the
+coefficients stay positive.
+
+442
+00:45:22.667 --> 00:45:29.188
+So the toy argument works for f. For
+every x between 0 and root two, where the
+
+443
+00:45:29.188 --> 00:45:36.211
+series converges, cₙ is at most f of minus
+x, to the n. Here's the log of f of minus
+
+444
+00:45:36.211 --> 00:45:42.733
+x. It shoots up at both ends, at the
+volcanoes 0 and minus root two, and it is
+
+445
+00:45:42.733 --> 00:45:46.913
+lowest at one point, which
+we call x₀, about 0.39.
+
+446
+00:45:48.650 --> 00:45:57.355
+At its lowest, f of minus x is just under
+37811. So cₙ is at most 37811 to the n: on
+
+447
+00:45:57.355 --> 00:46:05.956
+average, each step multiplies cₙ by at most
+that much. The growth rate r is at most
+
+448
+00:46:05.956 --> 00:46:14.349
+its log, about 10.54, and the paper makes
+this exact at a simple fraction next to
+
+449
+00:46:14.349 --> 00:46:14.660
+x₀.
+
+450
+00:46:17.500 --> 00:46:24.057
+One catch: Hata's lemma needs r to be a true
+limit, an exact long-run rate, not just
+
+451
+00:46:24.057 --> 00:46:27.570
+an upper bound. Positivity
+gives us that too.
+
+452
+00:46:29.517 --> 00:46:37.004
+Use f of minus z again: same constant terms,
+only positive coefficients. Its power m
+
+453
+00:46:37.004 --> 00:46:44.314
+plus n is its power m times its power n.
+In the toy, g times g cubed: its constant
+
+454
+00:46:44.314 --> 00:46:51.801
+term is 15, plus 2 times 20, plus 15, a sum
+of matching products, none negative, one
+
+455
+00:46:51.801 --> 00:46:58.308
+of them 2 times 20. So in general, c
+of m plus n is at least cₘ times cₙ.
+
+456
+00:47:00.950 --> 00:47:07.693
+Take logarithms, and the logs at least add
+up. Watch what that does for our own cₙ:
+
+457
+00:47:07.693 --> 00:47:14.273
+here is the rate, one over n times the log
+of cₙ, at n equals 1, 2, 4 and 8. Each
+
+458
+00:47:14.273 --> 00:47:16.628
+doubling can only push it up.
+
+459
+00:47:18.583 --> 00:47:24.043
+A rate that can only ratchet up, but never
+passes the ceiling of our upper bound,
+
+460
+00:47:24.043 --> 00:47:29.436
+must settle down. With a little care for
+the numbers in between, that's Fekete's
+
+461
+00:47:29.436 --> 00:47:32.672
+lemma: so r exists, and
+our bound for it stands.
+
+462
+00:47:35.617 --> 00:47:41.571
+And the point minus x₀? It's one of the six
+passes of our landscape, on the negative
+
+463
+00:47:41.571 --> 00:47:47.455
+real axis between the volcanoes at 0 and
+minus root two, and its height is the best
+
+464
+00:47:47.455 --> 00:47:53.268
+bound for r this argument gives. The circle
+through it is the best circle, exactly
+
+465
+00:47:53.268 --> 00:47:58.939
+as in the toy, and the saddle-point method
+predicts that the bound has the right
+
+466
+00:47:58.939 --> 00:47:59.932
+rate here too.
+
+467
+00:48:01.871 --> 00:48:08.773
+This time the paper proves it, in its
+effective part: r is exactly the log of that
+
+468
+00:48:08.773 --> 00:48:15.759
+minimum value, which the paper calls λ₃,
+about 10.54. Here are the actual values of
+
+469
+00:48:15.759 --> 00:48:22.745
+one over n times log cₙ, for n up to 300.
+They creep up towards it, slowly, because
+
+470
+00:48:22.745 --> 00:48:25.859
+of a correction of size log n over n.
+
+471
+00:48:28.009 --> 00:48:34.451
+So the coefficients grow at rate r, about
+10.54. The r row of the ledger is filled
+
+472
+00:48:34.451 --> 00:48:36.887
+in too: two of the three rates.
+
+473
+00:48:39.429 --> 00:48:45.500
+Let's take stock. We can prove that the
+integral shrinks at a rate of at least 6.53
+
+474
+00:48:45.500 --> 00:48:51.643
+per step, because we're allowed to walk over
+the mountain passes instead of straight
+
+475
+00:48:51.643 --> 00:48:57.128
+across the ridges. And the coefficient
+of π grows at a rate of about 10.54,
+
+476
+00:48:57.128 --> 00:49:00.712
+controlled by another pass
+of the same landscape.
+
+477
+00:49:02.861 --> 00:49:09.669
+One rate is left: C, the growth of the
+denominators Dₙ. It counts twice: it is added
+
+478
+00:49:09.669 --> 00:49:16.476
+to r and subtracted from s. Next time: where
+the denominators come from, why a first
+
+479
+00:49:16.476 --> 00:49:23.203
+choice is about e to the 4n, and why many
+primes quietly cancel. Episode 5: Primes.
