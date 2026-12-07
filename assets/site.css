@@ -366,7 +366,7 @@ input[type=range]::-moz-range-thumb { width: 24px; height: 24px; border-radius: 
 .logslider .scale { position: absolute; left: 12px; right: 12px; bottom: 0; height: 13px; font-size: 11px; color: var(--muted); }
 .logslider .scale span { position: absolute; left: calc(var(--p) / 6 * 100%); transform: translateX(-50%); line-height: 1; }
 .ruler .readout { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-top: 8px; }
-.ruler .readout div { display: flex; flex-direction: column; justify-content: space-between; gap: 4px; background: rgba(255, 255, 255, 0.62); border: 1px solid rgba(255, 255, 255, 0.8); border-radius: 14px; padding: 8px 12px; }
+.ruler .readout div { display: flex; flex-direction: column; justify-content: flex-start; gap: 4px; background: rgba(255, 255, 255, 0.62); border: 1px solid rgba(255, 255, 255, 0.8); border-radius: 14px; padding: 8px 12px; }
 .ruler .readout .l { font-size: 12px; color: var(--muted); display: block; }
 .ruler .readout .v { font-size: 17px; color: var(--ink); font-variant-numeric: tabular-nums; }
 @media (max-width: 700px) { .ruler .readout { grid-template-columns: repeat(2, 1fr); } }
@@ -394,6 +394,8 @@ input[type=range]::-moz-range-thumb { width: 24px; height: 24px; border-radius: 
 .sfrac .n { border-bottom: 1px solid currentColor; padding: 0 3px 1px; }
 .sfrac .d { padding: 1px 3px 0; }
 .sfrac i { font-family: KaTeX_Math, "Times New Roman", serif; }
+.sfrac.strut { visibility: hidden; margin: 0; }
+.sfrac.strut > span { padding-left: 0; padding-right: 0; }
 .tooltip .v .sfrac { font-size: 1.15em; }
 .ruler .readout .v .sfrac { font-size: 1.05em; }
 .ruler .note .sfrac, .status .sfrac, .mine-out .sfrac { font-size: .98em; }

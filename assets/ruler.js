@@ -91,16 +91,37 @@
     txt(W - padX + 6, H - 8, (PI + w).toFixed(dec), { 'font-size': 11, fill: css('--muted'), 'text-anchor': 'end' });
   }
 
+  var rErr = document.getElementById('r-err'), rHalf = document.getElementById('r-half'), rNote = document.getElementById('r-note');
+  // an invisible fraction of zero width at the start of each value and of the note: their first lines are always
+  // as tall as a line with a fraction, so the text stays at the same height whether a fraction is shown or not
+  var STRUT = '<span class="sfrac strut" aria-hidden="true"><span class="n">​</span><span class="d">​</span></span>';
+  function noteHtml(bb, a, ratio, tiny) {
+    if (bb === 1) return 'With b = 1 the marks are the whole numbers, and π is 0.1415… away from 3.';
+    if (ratio >= 3) return sfrac(a, bb) + ' is ' + (ratio >= 100 ? Math.floor(ratio).toLocaleString('en-US') : ratio.toFixed(1)) + ' times closer to π than the ruler guarantees.' +
+      (tiny ? ' At this scale you can’t tell the two apart.' : '');
+    return 'About what the ruler guarantees.';
+  }
   function readout() {
     var nr = nearest(b), a = nr.a, d = Math.abs(nr.d) / b, half = 1 / (2 * b);
-    document.getElementById('r-err').innerHTML = sci(d);
-    document.getElementById('r-half').innerHTML = sfrac(1, 2 * b) + ' = ' + sci(half);
-    var ratio = half / d, note;
-    if (b === 1) note = 'With b = 1 the marks are the whole numbers, and π is 0.1415… away from 3.';
-    else if (ratio >= 3) note = sfrac(a, b) + ' is ' + (ratio >= 100 ? Math.floor(ratio).toLocaleString('en-US') : ratio.toFixed(1)) + ' times closer to π than the ruler guarantees.' +
-      (d < LOGW / b / 400 ? ' At this scale you can’t tell the two apart.' : '');
-    else note = 'About what the ruler guarantees.';
-    document.getElementById('r-note').innerHTML = note;
+    rErr.innerHTML = STRUT + sci(d);
+    rHalf.innerHTML = STRUT + sfrac(1, 2 * b) + ' = ' + sci(half);
+    rNote.innerHTML = STRUT + noteHtml(b, a, half / d, d < LOGW / b / 400);
+  }
+  // Hold the two values and the note at the height of the longest text they can show at this width, so the
+  // widget and the page below do not jump as b changes. For b ≤ 10^6: a has at most 7 digits, the ratio is at
+  // most 850,658 (b = 364913), the distance at least 1.14·10^-12 (b = 995207), 2b < 10^7. The digits of this
+  // font are all equally wide, so 8s stand in for any digits.
+  function reserve() {
+    [[rErr, [sci(8.88888e-88)]],
+     [rHalf, [sfrac(1, 8888888) + ' = ' + sci(8.88888e-8)]],
+     [rNote, [noteHtml(2, 8888888, 888888, true), noteHtml(1)]]
+    ].forEach(function (p) {
+      var e = p[0], keep = e.innerHTML, h = 0;
+      e.style.minHeight = '';
+      p[1].forEach(function (s) { e.innerHTML = STRUT + s; h = Math.max(h, e.getBoundingClientRect().height); });
+      e.innerHTML = keep;
+      e.style.minHeight = Math.ceil(h) + 'px';
+    });
   }
 
   function animate() {
@@ -137,8 +158,16 @@
   field.addEventListener('input', function () { var v = parseInt(field.value, 10); if (v >= 1) setB(v, 'field'); });
   field.addEventListener('change', function () { field.value = b; });
   host.querySelectorAll('[data-b]').forEach(function (c) { c.addEventListener('click', function () { setB(+c.getAttribute('data-b')); }); });
-  window.addEventListener('resize', draw);
-  document.addEventListener('themechange', draw);
-  setB(7); lw = lwTarget; draw();
+  var lastW = 0;
+  window.addEventListener('resize', function () {
+    draw();
+    if (host.clientWidth !== lastW) { lastW = host.clientWidth; reserve(); }
+  });
+  document.addEventListener('themechange', function () { draw(); reserve(); });
+  if (document.fonts) {                              // the heights depend on the fonts, which may arrive later
+    document.fonts.ready.then(reserve);
+    document.fonts.addEventListener('loadingdone', reserve);
+  }
+  setB(7); lw = lwTarget; draw(); lastW = host.clientWidth; reserve();
   window.__ruler = { setB: setB, get b() { return b; } };
 })();
